@@ -182697,90 +182697,425 @@ locations = {
     define_pop = { type = owb_robot_workers size = 0.003 culture = malayali religion = sunni }
   }
   kohala = {
-    define_pop = { type = owb_ghoul_sailors size = 0.009 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_human_sailors size = 0.050 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = burghers size = 0.063 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.138 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = laborers size = 0.339 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = tribesmen size = 0.466 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = peasants size = 0.804 culture = kanaka_maoli_culture religion = tapu_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.009
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.05
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.063
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.138
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.339
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.466
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.804
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+}
   kona = {
-    define_pop = { type = owb_ghoul_workers size = 0.035 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_human_sailors size = 0.041 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = burghers size = 0.052 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = laborers size = 0.280 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = tribesmen size = 0.357 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = peasants size = 0.529 culture = kanaka_maoli_culture religion = tapu_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.035
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.041
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.052
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.28
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.357
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.529
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+}
   ka_u = {
-    define_pop = { type = owb_ghoul_sailors size = 0.005 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.067 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = burghers size = 0.071 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_human_sailors size = 0.114 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = laborers size = 0.384 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = tribesmen size = 0.540 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = peasants size = 0.910 culture = kanaka_maoli_culture religion = tapu_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.005
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.067
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.071
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.114
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.384
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.54
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.91
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+}
   hilo = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.002 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_ghoul_sailors size = 0.002 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = soldiers size = 0.032 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_human_sailors size = 0.034 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.038 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = burghers size = 0.042 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = tribesmen size = 0.301 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = laborers size = 0.304 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = peasants size = 0.431 culture = kanaka_maoli_culture religion = tapu_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.002
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.002
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.032
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.034
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.038
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.042
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.301
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.304
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.431
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+}
   maui = {
-    define_pop = { type = owb_ghoul_sailors size = 0.005 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_human_sailors size = 0.069 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.074 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = burghers size = 0.087 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = laborers size = 0.467 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = tribesmen size = 0.611 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = peasants size = 0.883 culture = kanaka_maoli_culture religion = tapu_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.005
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.069
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.074
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.087
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.467
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.611
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.883
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+}
   lahaina = {
-    define_pop = { type = owb_ghoul_sailors size = 0.006 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = burghers size = 0.062 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.082 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_human_sailors size = 0.099 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = laborers size = 0.335 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = tribesmen size = 0.459 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = peasants size = 0.793 culture = kanaka_maoli_culture religion = tapu_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.006
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.062
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.082
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.099
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.335
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.459
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.793
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+}
   moloka_i = {
-    define_pop = { type = owb_ghoul_sailors size = 0.004 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.057 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_human_sailors size = 0.058 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = burghers size = 0.073 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = laborers size = 0.394 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = tribesmen size = 0.526 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = peasants size = 0.934 culture = kanaka_maoli_culture religion = tapu_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.004
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.057
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.058
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.073
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.394
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.526
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.934
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+}
   o_ahu = {
-    define_pop = { type = owb_ghoul_sailors size = 0.004 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.052 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = burghers size = 0.106 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_human_sailors size = 0.170 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = laborers size = 0.574 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = tribesmen size = 0.744 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = peasants size = 1.361 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_robot_workers size = 0.013 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_robot_sailors size = 0.001 culture = kanaka_maoli_culture religion = tapu_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.004
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.052
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.106
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.17
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.574
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.744
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 1.361
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.013
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_robot_sailors
+		size = 0.001
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+}
   kaua_i = {
-    define_pop = { type = owb_ghoul_workers size = 0.033 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_human_sailors size = 0.059 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = burghers size = 0.074 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = laborers size = 0.398 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = tribesmen size = 0.513 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = peasants size = 0.943 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_robot_workers size = 0.019 culture = kanaka_maoli_culture religion = tapu_religion }
-    define_pop = { type = owb_robot_sailors size = 0.002 culture = kanaka_maoli_culture religion = tapu_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.033
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.059
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.074
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.398
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.513
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.943
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.019
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_robot_sailors
+		size = 0.002
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+}
   guahan = {
     define_pop = { type = owb_ghoul_sailors size = 0.014 culture = chamoru_culture religion = puntan_religion }
     define_pop = { type = owb_human_sailors size = 0.076 culture = chamoru_culture religion = puntan_religion }
@@ -183142,15 +183477,55 @@ locations = {
     define_pop = { type = owb_robot_workers size = 0.007 culture = enana_culture religion = tapu_religion }
   }
   tabuaeran = {
-    define_pop = { type = owb_ghoul_sailors size = 0.002 culture = enana_culture religion = tapu_religion }
-    define_pop = { type = burghers size = 0.020 culture = enana_culture religion = tapu_religion }
-    define_pop = { type = owb_human_sailors size = 0.032 culture = enana_culture religion = tapu_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.036 culture = enana_culture religion = tapu_religion }
-    define_pop = { type = laborers size = 0.110 culture = enana_culture religion = tapu_religion }
-    define_pop = { type = tribesmen size = 0.175 culture = enana_culture religion = tapu_religion }
-    define_pop = { type = peasants size = 0.260 culture = enana_culture religion = tapu_religion }
-    define_pop = { type = owb_robot_workers size = 0.007 culture = enana_culture religion = tapu_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.002
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.02
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.032
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.036
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.11
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.175
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.26
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.007
+		culture = Enclave_culture
+		religion = tapu_religion
+	}
+}
   tongareva = {
     define_pop = { type = owb_human_sailors size = 0.005 culture = enana_culture religion = tapu_religion }
     define_pop = { type = burghers size = 0.006 culture = enana_culture religion = tapu_religion }

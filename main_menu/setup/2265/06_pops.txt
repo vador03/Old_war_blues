@@ -224236,16 +224236,61 @@ locations = {
     define_pop = { type = owb_robot_sailors size = 0.002 culture = chumash_culture religion = pomo_shamanism }
   }
   ineseno = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.012 culture = chumash_culture religion = pomo_shamanism }
-    define_pop = { type = owb_ghoul_sailors size = 0.017 culture = chumash_culture religion = pomo_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.253 culture = chumash_culture religion = pomo_shamanism }
-    define_pop = { type = soldiers size = 0.309 culture = chumash_culture religion = pomo_shamanism }
-    define_pop = { type = owb_human_sailors size = 0.872 culture = chumash_culture religion = pomo_shamanism }
-    define_pop = { type = tribesmen size = 1.417 culture = chumash_culture religion = pomo_shamanism }
-    define_pop = { type = burghers size = 1.634 culture = chumash_culture religion = pomo_shamanism }
-    define_pop = { type = peasants size = 4.576 culture = chumash_culture religion = pomo_shamanism }
-    define_pop = { type = laborers size = 4.685 culture = chumash_culture religion = pomo_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.012
+		culture = chumash_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.017
+		culture = chumash_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.253
+		culture = chumash_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.309
+		culture = chumash_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.872
+		culture = chumash_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = tribesmen
+		size = 1.417
+		culture = chumash_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = burghers
+		size = 1.634
+		culture = chumash_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = peasants
+		size = 4.576
+		culture = chumash_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = laborers
+		size = 4.685
+		culture = chumash_culture
+		religion = OWB_Master
+	}
+}
   pimuu_nga = {
     define_pop = { type = soldiers size = 0.278 culture = chumash_culture religion = pomo_shamanism }
     define_pop = { type = owb_human_sailors size = 0.692 culture = chumash_culture religion = pomo_shamanism }
@@ -224255,19 +224300,79 @@ locations = {
     define_pop = { type = laborers size = 3.718 culture = chumash_culture religion = pomo_shamanism }
   }
   tepotahal = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.014 culture = salinan_culture religion = pomo_shamanism }
-    define_pop = { type = owb_ghoul_sailors size = 0.020 culture = salinan_culture religion = pomo_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.298 culture = salinan_culture religion = pomo_shamanism }
-    define_pop = { type = soldiers size = 0.402 culture = salinan_culture religion = pomo_shamanism }
-    define_pop = { type = owb_human_sailors size = 0.770 culture = salinan_culture religion = pomo_shamanism }
-    define_pop = { type = tribesmen size = 1.251 culture = salinan_culture religion = pomo_shamanism }
-    define_pop = { type = burghers size = 1.444 culture = salinan_culture religion = pomo_shamanism }
-    define_pop = { type = peasants size = 4.043 culture = salinan_culture religion = pomo_shamanism }
-    define_pop = { type = laborers size = 4.140 culture = salinan_culture religion = pomo_shamanism }
-    define_pop = { type = owb_robot_workers size = 0.031 culture = salinan_culture religion = pomo_shamanism }
-    define_pop = { type = owb_robot_soldiers size = 0.006 culture = salinan_culture religion = pomo_shamanism }
-    define_pop = { type = owb_robot_sailors size = 0.005 culture = salinan_culture religion = pomo_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.014
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.02
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.298
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.402
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_human_sailors
+		size = 0.77
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = tribesmen
+		size = 1.251
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = burghers
+		size = 1.444
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = peasants
+		size = 4.043
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = laborers
+		size = 4.14
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.031
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_robot_soldiers
+		size = 0.006
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_robot_sailors
+		size = 0.005
+		culture = salinan_culture
+		religion = OWB_Master
+	}
+}
   mutsun = {
     define_pop = { type = owb_ghoul_soldiers size = 0.025 culture = ohlone_culture religion = pomo_shamanism }
     define_pop = { type = owb_ghoul_sailors size = 0.037 culture = ohlone_culture religion = pomo_shamanism }
@@ -224351,16 +224456,61 @@ locations = {
     define_pop = { type = peasants size = 2.557 culture = foothill_yokut_culture religion = pomo_shamanism }
   }
   tachi = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.133 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 1.285 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = soldiers size = 1.940 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = tribesmen size = 2.417 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = burghers size = 2.789 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = peasants size = 6.694 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = laborers size = 7.996 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = owb_robot_workers size = 0.111 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = owb_robot_soldiers size = 0.019 culture = south_valley_yokut_culture religion = pomo_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.133
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 1.285
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = soldiers
+		size = 1.94
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = tribesmen
+		size = 2.417
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = burghers
+		size = 2.789
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = peasants
+		size = 6.694
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = laborers
+		size = 7.996
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.111
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_robot_soldiers
+		size = 0.019
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+}
   pitkachi = {
     define_pop = { type = owb_ghoul_soldiers size = 0.017 culture = south_valley_yokut_culture religion = pomo_shamanism }
     define_pop = { type = owb_ghoul_workers size = 0.364 culture = south_valley_yokut_culture religion = pomo_shamanism }
@@ -224371,43 +224521,193 @@ locations = {
     define_pop = { type = peasants size = 5.191 culture = south_valley_yokut_culture religion = pomo_shamanism }
   }
   koyeti = {
-    define_pop = { type = owb_ghoul_workers size = 0.029 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = burghers size = 0.090 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = laborers size = 0.484 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = tribesmen size = 0.770 culture = south_valley_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = peasants size = 0.913 culture = south_valley_yokut_culture religion = pomo_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.029
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = burghers
+		size = 0.09
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = laborers
+		size = 0.484
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.77
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = peasants
+		size = 0.913
+		culture = south_valley_yokut_culture
+		religion = OWB_Master
+	}
+}
   yawdanshi = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.003 culture = foothill_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.068 culture = foothill_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = burghers size = 0.096 culture = foothill_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = soldiers size = 0.139 culture = foothill_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = laborers size = 0.522 culture = foothill_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = tribesmen size = 0.831 culture = foothill_yokut_culture religion = pomo_shamanism }
-    define_pop = { type = peasants size = 0.986 culture = foothill_yokut_culture religion = pomo_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.003
+		culture = foothill_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.068
+		culture = foothill_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = burghers
+		size = 0.096
+		culture = foothill_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.139
+		culture = foothill_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = laborers
+		size = 0.522
+		culture = foothill_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.831
+		culture = foothill_yokut_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = peasants
+		size = 0.986
+		culture = foothill_yokut_culture
+		religion = OWB_Master
+	}
+}
   tulumni = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.806 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = soldiers size = 1.279 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = tribesmen size = 1.583 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = burghers size = 1.826 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = peasants size = 3.531 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = laborers size = 5.235 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 7.796 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = owb_robot_workers size = 0.032 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = owb_robot_soldiers size = 0.005 culture = tulumni_culture religion = pomo_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.806
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = soldiers
+		size = 1.279
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = tribesmen
+		size = 1.583
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = burghers
+		size = 1.826
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = peasants
+		size = 3.531
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = laborers
+		size = 5.235
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 7.796
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.032
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_robot_soldiers
+		size = 0.005
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+}
   hometwoli = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.012 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = soldiers size = 0.060 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = burghers size = 0.067 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.256 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = tribesmen size = 0.578 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = peasants size = 0.685 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = laborers size = 0.753 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = owb_robot_workers size = 0.014 culture = tulumni_culture religion = pomo_shamanism }
-    define_pop = { type = owb_robot_soldiers size = 0.002 culture = tulumni_culture religion = pomo_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.012
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.06
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = burghers
+		size = 0.067
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.256
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.578
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = peasants
+		size = 0.685
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = laborers
+		size = 0.753
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.014
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+	define_pop = {
+		type = owb_robot_soldiers
+		size = 0.002
+		culture = tulumni_culture
+		religion = OWB_Master
+	}
+}
   mewuk = {
     define_pop = { type = owb_ghoul_soldiers size = 0.020 culture = miwok_culture religion = pomo_shamanism }
     define_pop = { type = owb_ghoul_sailors size = 0.030 culture = miwok_culture religion = pomo_shamanism }
