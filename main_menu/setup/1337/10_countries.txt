@@ -1,5 +1,26 @@
 # Old War Blues - neutralisation du contenu historique.
 current_age = age_1_traditions
 countries = {
-    countries = {}
+    countries = {
+
+	HEN = {
+		culture = Enclave_culture
+		country_rank = rank_county
+		own_control_core = {
+			hilo       ka_u       kaua_i     kohala     kona       lahaina
+			maui       moloka_i   o_ahu      tabuaeran
+		}
+		capital = kohala
+		include = "enclave"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			Enclave_culture
+		}
+		discovered_regions = {
+			polynesia_region
+		}
+	}
+}
 }
