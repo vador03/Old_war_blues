@@ -1,0 +1,81 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+enable_situation_effect = {
+	custom_description = {
+		text = enable_situation_effect
+		value = situation:$type$
+		set_global_variable = {
+			name = enabled_situation_$type$
+			value = yes
+		}
+	}
+}
+disable_situation_effect = {
+	custom_description = {
+		text = disable_situation_effect
+		value = situation:$type$
+		remove_global_variable = enabled_situation_$type$
+	}
+}
+flag_situation_event = {
+	$situation$ = {
+		set_variable = situation_event_$event$_fired
+	}
+}
+join_situation_faction = {
+	$international_organization$ = {
+		add_country_to_international_organization = $target$
+	}
+	hidden_effect = {
+		$target$ = {
+			set_variable = {
+				name = $join_variable$
+				value = $international_organization$
+				years = $join_years$
+			}
+			if = {
+				limit = {
+					has_variable = $leave_variable$
+					var:$leave_variable$ ?= $international_organization$
+				}
+				remove_variable = $leave_variable$
+			}
+		}
+	}
+}
+leave_situation_faction = {
+	if = {
+		limit = { $target$ = { is_member_of_international_organization = $international_organization$ } }
+		$international_organization$ = {
+			if = {
+				limit = {
+					international_organization_has_leader = yes
+					exists = leader_country
+					leader_country = $target$
+				}
+				set_local_variable = io_revote
+			}
+			remove_country_from_international_organization = $target$
+			if = {
+				limit = { has_local_variable = io_revote }
+				update_leader_country = yes
+				remove_local_variable = io_revote
+			}
+		}
+	}
+	hidden_effect = {
+		$target$ = {
+			set_variable = {
+				name = $leave_variable$
+				value = $international_organization$
+				years = $leave_years$
+			}
+			if = {
+				limit = {
+					has_variable = $join_variable$
+					var:$join_variable$ ?= $international_organization$
+				}
+				remove_variable = $join_variable$
+			}
+		}
+	}
+}

@@ -1,0 +1,230 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+on_country_formation_effect = {
+	hidden_effect = {
+		set_variable = { name = formed_tag_$tag$ }
+	}
+}
+four_yearly_country_pulse_50_percent_effect = {
+}
+raid_set_up_effect = {
+	change_prosperity = {
+		value = $scale$
+		add = {
+			value = modifier:local_monthly_prosperity
+			add = owner.modifier:global_monthly_prosperity
+			multiply = 4
+		}
+	}
+}
+set_up_patriarch_for_io = {
+	save_temporary_scope_as = organization_scope
+	leader_country = { save_temporary_scope_as = leader_country_scope }
+	set_up_patriarch = { organization = scope:organization_scope leader = scope:leader_country_scope }
+}
+set_patriarch_variables = {
+	$organization$ = {
+		var:patriarch ?= { remove_variable = is_patriarch }
+		set_variable = {
+			name = patriarch
+			value = $character$
+		}
+	}
+	$character$ = {
+		set_variable = {
+			name = is_patriarch
+			value = $organization$
+		}
+	}
+}
+set_pentarch_variable = {
+	set_variable = {
+		name = is_pentarch
+		value = $location$
+	}
+}
+select_suitable_patriarch = {
+	if = {
+		limit = {
+			any_character = {
+				is_adult = yes
+				is_female = no
+				has_estate = estate_type:clergy_estate
+				religion = prev.religion
+				is_artist = no
+				trigger_if = {
+					limit = { $pentarchy$ = yes }
+					trigger_if = {
+						limit = {
+							prev = {
+								is_leader_of_international_organization_of_type = { type = autocephalous_patriarchate }
+							}
+						}
+						has_variable = is_patriarch
+					}
+					NOT = { has_variable = is_pentarch }
+				}
+				trigger_else = {
+					NOT = { has_variable = is_patriarch }
+				}
+			}
+		}
+		random_character = {
+			limit = {
+				is_adult = yes
+				is_female = no
+				has_estate = estate_type:clergy_estate
+				religion = prev.religion
+				is_artist = no
+				trigger_if = {
+					limit = { $pentarchy$ = yes }
+					trigger_if = {
+						limit = {
+							prev = {
+								is_leader_of_international_organization_of_type = { type = autocephalous_patriarchate }
+							}
+						}
+						has_variable = is_patriarch
+					}
+					NOT = { has_variable = is_pentarch }
+				}
+				trigger_else = {
+					NOT = { has_variable = is_patriarch }
+				}
+			}
+			save_scope_as = target_patriarch
+		}
+	}
+	else = {
+		create_character = {
+			religion = this.religion
+			estate = estate_type:clergy_estate
+			age = { 40 50 }
+			save_scope_as = target_patriarch
+		}
+	}
+}
+set_up_patriarch = {
+	$leader$ = {
+		select_suitable_patriarch = { pentarchy = no }
+	}
+	set_patriarch_variables = { organization = $organization$ character = scope:target_patriarch }
+}
+update_cloth_silk_guild_industry_variable = {
+	if = {
+		limit = {
+			any_owned_location = {
+				any_buildings_in_location = {
+					OR = {
+						building_produced_goods = goods:fine_cloth
+						building_produced_goods = goods:silk
+					}
+				}
+			}
+		}
+		set_variable = {
+			name = produces_fine_cloth_or_silk_variable
+			value = 1
+			years = 1
+		}
+	}
+	else = {
+		remove_variable = produces_fine_cloth_or_silk_variable
+	}
+}
+on_ibadi_ruler_change = {
+	if = {
+		limit = {
+			OR = {
+				$character$ = {
+					NOT = { has_variable = ibadi_elected_via_action }
+				}
+				$has_policy$ = yes
+			}
+		}
+		remove_variable = weak_imam_penalty
+		if = {
+			limit = {
+				$character$ = {
+					has_variable = shari_imam
+				}
+				has_policy = ibadi_maintain_the_status_of_imam_policy
+			}
+			add_policy = policy:ibadi_shari_imam_policy
+		}
+		else_if = {
+			limit = {
+				$has_policy$ = yes
+			}
+			add_policy = $policy$
+		}
+		else = {
+			add_policy = policy:ibadi_zuhur_imam_policy
+		}
+	}
+}
+remove_cardinal_variables = {
+	reset_character_religious_figure = {}
+	reset_character_location = {}
+}
+set_up_cardinal = {
+	if = {
+		limit = {
+			owner ?= { religion = religion:catholic }
+		}
+		save_temporary_scope_as = cardinal_seat_location
+	    owner = {
+			if = {
+				limit = {
+					any_character = {
+						is_alive = yes
+						is_adult = yes
+						is_female = no
+						has_estate = estate_type:clergy_estate
+						religion = religion:catholic
+						is_artist = no
+						is_religious_order_member = no
+						has_unit = no
+						has_exploration = no
+						is_expedition_leader = no
+						or = {
+							is_religious_figure = no
+							religious_figure != religious_figure:cardinal
+						}
+					}
+				}
+				random_character = {
+					limit = {
+						is_alive = yes
+						is_adult = yes
+						is_female = no
+						has_estate = estate_type:clergy_estate
+						religion = religion:catholic
+						is_artist = no
+						is_religious_order_member = no
+						has_unit = no
+						has_exploration = no
+						is_expedition_leader = no
+						or = {
+							is_religious_figure = no
+							religious_figure != religious_figure:cardinal
+						}
+					}
+					save_temporary_scope_as = target_cardinal
+				}
+			}
+			else = {
+				create_character = {
+					religion = religion:catholic
+					female = no
+					estate = estate_type:clergy_estate
+					age = { 40 65 }
+					save_temporary_scope_as = target_cardinal
+				}
+			}
+	    }
+	    scope:target_cardinal = {
+			set_character_location = scope:cardinal_seat_location
+			set_character_religious_figure = religious_figure:cardinal
+	    }
+	}
+}

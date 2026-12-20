@@ -70,7 +70,7 @@ const names = {
   international_organization_payments: 'italian_league_sponsor_payments',
   parliament_agendas: '10_hre_agendas',
   parliament_issues: '10_hre_issues 01_country_specific_parliament_issues',
-  laws: '20_hre 02_country_specific 10_italian_wars_laws iberian_union_common_laws',
+  laws: '20_hre 02_country_specific 10_italian_wars_laws iberian_union_common_laws 21_jurchen_confederation 22_swiss_confederation',
   government_reforms: 'country_specific d009_golden_century_reforms',
   building_types: 'situation_buildings d009_golden_century_buildings',
   ai_scripted_expansion_target: 'guelphs_and_ghibellines iberia',
@@ -89,6 +89,8 @@ const names = {
   trigger_localization: 'imperial_circle_triggers',
   effect_localization: 'imperial_circle_effects',
   diseases: 'bubonic_plague great_pestilence',
+  cabinet_actions: 'reform_taxation_system',
+  regencies: '00_papal_election',
   biases: '06_free_cities_opinions 07_opinion_from_start_up',
   on_action: 'on_country_specific_pulse migrations treasure_voyage',
 };
@@ -295,6 +297,92 @@ for (const name of mixed) {
   masks.set(key, result);
 }
 
+
+// Fichiers mixtes : retirer les branches historiques, sans neutraliser l'action
+// partagée (bannissement, guerre civile, succession, union ou expédition).
+function editBlocks(key, select) {
+  const data = clean(source(key));
+  const parts = statements(data);
+  const same = x => x.replace(/\s+/g,'');
+  if (same(render(parts)) !== same(data)) throw Error('Format non reconnu : ' + key);
+  select(parts);
+  masks.set(key, render(parts));
+}
+function prune(list, matches) {
+  for (let i = 0; i < list.length; i++) {
+    const item = list[i];
+    if (!Array.isArray(item.val)) continue;
+    if (matches(item)) {
+      if (item.key === 'if' && list[i+1]?.key === 'else') {
+        list.splice(i, 2, ...list[i+1].val);
+      } else {
+        list.splice(i, 1);
+      }
+      i--;
+    } else prune(item.val, matches);
+  }
+}
+function limit(entry) {
+  return render(entry.val.filter(e => e.key === 'limit'));
+}
+for (const name of ['character_interactions/banish_character','disasters/succession_crisis',
+  'international_organizations/union','country_interactions/surrender_civil_war']) {
+  editBlocks('in_game/common/' + name + '.txt', entries => {
+    prune(entries, e => e.key === 'if' && /tamil_rebel_leader|ccw_active|union_flavor_is_spain|iberian_union_active|surrenders_to_revolution_trigger/.test(limit(e)));
+  });
+}
+editBlocks('in_game/events/civil_war.txt', entries => {
+  prune(entries, e => e.key === 'after' && render([e]).includes('revolution_disaster.4')
+    || e.key === 'if' && limit(e).includes('english_civil_war'));
+});
+
+editBlocks('in_game/common/scripted_effects/d009_religious_order_effects.txt', entries => {
+  prune(entries, e => e.key === 'if' && limit(e).includes('crown_masterships_held >= 3'));
+});
+
+// Les effets partagés restent accessibles. Seuls les scénarios retirés perdent leurs effets propres.
+function removeDefinitions(rel, pattern) {
+  const key = 'in_game/common/' + rel + '.txt';
+  const data = clean(source(key));
+  const definitions = data.trim().split(/(?=^\w+\s*=\s*\{)/m);
+  const selected = definitions.filter(part => !pattern.test(part.match(/^(\w+)\s*=/)?.[1] || ''));
+  if (!selected.length || selected.length === definitions.length) throw Error('Sélection à vérifier : ' + key);
+  for (const def of definitions) if ((def.match(/\{/g)||[]).length !== (def.match(/\}/g)||[]).length) throw Error('Découpage à vérifier : ' + key);
+  masks.set(key, selected.join('').trimEnd() + '\n');
+}
+removeDefinitions('building_types/unique_buildings', /^bey_fortress$/);
+removeDefinitions('scripted_effects/character_effects', /^tumu_crisis_restore_emperor$/);
+removeDefinitions('scripted_effects/expedition_effects', /^establish_cape_route_post$/);
+removeDefinitions('scripted_effects/on_action_effects', /^(china_set_up|majapahit_set_up|japan_set_up|byz_set_up|ver_set_up|maghreb_set_up|setup_area_preferences)$/);
+removeDefinitions('scripted_effects/international_organization_effects', /^(hre_|iw_|change_imperial_authority|subtract_imperial_authority|destroy_all_italian_leagues)/);
+removeDefinitions('scripted_effects/situation_effects', /^(?!(?:enable_situation_effect|disable_situation_effect|flag_situation_event|join_situation_faction|leave_situation_faction)$).+/);
+removeDefinitions('generic_actions/church_power', /^summon_the_strojnici_council$/);
+removeDefinitions('generic_actions/canonization', /^propose_canonization$/);
+removeDefinitions('generic_actions/ibadi', /^legacy_of_rustamids$/);
+removeDefinitions('generic_actions/nahuatl', /^ceremonial_festivals$/);
+removeDefinitions('generic_actions/autocephalous_patriarchates', /^relocate_ecumenical_patriarchate$/);
+removeDefinitions('generic_actions/orthodox', /^(orthodox_synod|invite_patriarch_delegation)$/);
+removeDefinitions('generic_actions/catholic', /^(demand_church_tax|request_cardinal_seat)$/);
+removeDefinitions('generic_actions/middle_kingdom', /^conduct_keju_examination$/);
+removeDefinitions('generic_actions/tatar_yoke', /^ask_to_become_tax_collector$/);
+
+// L'IA doit continuer à utiliser les actions restantes dans chaque liste mixte.
+const retired = new Set();
+function definitions(data) {
+  return new Set([...clean(data).matchAll(/^(\w+)\s*=\s*\{/gm)].map(m => m[1]));
+}
+for (const [key, body] of masks) {
+  if (!key.startsWith('in_game/common/generic_actions/')) continue;
+  const active = definitions(body);
+  for (const id of definitions(source(key))) if (!active.has(id)) retired.add(id);
+}
+for (const key of sources.keys()) {
+  if (!key.startsWith('in_game/common/generic_action_ai_lists/') || masks.has(key) || key.endsWith('/readme.txt')) continue;
+  const data = clean(source(key));
+  const filtered = data.split('\n').filter(line => !retired.has(line.trim())).join('\n');
+  if (filtered !== data) masks.set(key, filtered);
+}
+
 // Les deux listes d'exploration doivent garder leurs poids et probabilités exacts.
 const exploration = 'in_game/common/on_action/exploration_mission_monthly.txt';
 function pools(data) {
@@ -304,6 +392,12 @@ if (pools(source(exploration)) !== pools(masks.get(exploration))) throw Error('T
 const required = ['exploration_monthly.38','exploration_success.1','generic_colonial_exploration_events.2',
   'expedition_succession_events.1','cartographic_survey_events.1','mining_survey_events.1','ages_of_eu.1'];
 for (const id of required) if (!ids.has(id)) throw Error('Événement manquant : ' + id);
+for (const rel of ['generic_actions/explorers', 'generic_actions/expeditions',
+  'generic_action_ai_lists/exploration_list', 'generic_action_ai_lists/expedition_list',
+  'scripted_triggers/exploration_triggers', 'advances/0_age_of_traditions', 'advances/0_age_of_discovery']) {
+  const key = 'in_game/common/' + rel + '.txt';
+  if (!sources.has(key) || masks.has(key)) throw Error('Dépendance de l’exploration : ' + rel);
+}
 
 // Ne pas laisser un ancien masque bloquer silencieusement une mécanique rétablie.
 for (const key of sources.keys()) {
@@ -316,6 +410,13 @@ for (const key of sources.keys()) {
   const data = clean(masks.get(key) ?? source(key));
   for (const match of data.matchAll(/\b([A-Za-z_]\w*\.\d+)\b/g)) {
     if (!ids.has(canonical(match[1]))) throw Error(key + ' : ' + match[1]);
+  }
+}
+for (const key of sources.keys()) {
+  if (!/^in_game\/(?:events|common)\//.test(key)) continue;
+  const data = clean(masks.get(key) ?? source(key));
+  for (const m of data.matchAll(/\b(?:trigger_event\w*|fire_event\w*|id)\s*=\s*([A-Za-z_]\w*\.\d+)\b/g)) {
+    if (!ids.has(canonical(m[1]))) throw Error('Appel non résolu : ' + key + ' ' + m[1]);
   }
 }
 let created = 0, problems = 0;

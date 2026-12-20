@@ -1,0 +1,340 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+request_aid = {
+	type = religious
+	sound = UI_action_religion_generic
+	ai_tick = monthly
+	ai_tick_frequency = 60
+	automation_tick = monthly
+	automation_tick_frequency = 6
+	player_automated_category = religiousdoctrines
+	potential = {
+		scope:actor.religion = religion:catholic
+		scope:actor = {
+			NOT = { tag = PAP }
+			has_reform = government_reform:military_order_reform
+		}
+	}
+	allow = {
+		papacy_active = yes
+		scope:actor = {
+			NOR = {
+				is_rival_of = c:PAP
+				is_enemy_of = c:PAP
+			}
+			c:PAP = {
+				this_opinion_of_prev > 100
+			}
+		}
+		country_exists = c:PAP
+	}
+	cooldown = {
+		type = recently_requested_aid
+		years = 20
+	}
+	price = price:request_aid_price
+	select_trigger = {
+		looking_for_a = religion
+		source = actor
+		target_flag = recipient
+		name = "choose_religion"
+		column = {
+			data = name
+		}
+	}
+	effect = {
+		scope:actor = {
+			trigger_event_non_silently = military_order_events.1
+		}
+	}
+	ai_will_do = {
+		value = 100
+	}
+}
+placitum_regium = {
+	ai_tick = never
+	ai_tick_frequency = 60
+	automation_tick = monthly
+	automation_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+	type = religious
+	sound = UI_action_religion_generic
+	potential = {
+		scope:actor.religion = religion:catholic
+		scope:actor = { NOT = { tag = PAP } }
+	}
+	allow = {
+		papacy_active = yes
+		scope:actor = {
+			AND = {
+				has_ruler = yes
+				ruler = { not = { has_character_modifier = enacted_placitum_regium } }
+			}
+			OR = {
+				country_rank = country_rank:rank_kingdom
+				country_rank = country_rank:rank_empire
+				is_emperor = yes
+			}
+			"estate_power(estate_type:clergy_estate)" <= "estate_power(estate_type:crown_estate)"
+		}
+		country_exists = c:PAP
+	}
+	select_trigger = {
+		looking_for_a = religion
+		source = actor
+		target_flag = recipient
+		name = "choose_religion"
+		column = {
+			data = name
+		}
+	}
+	effect = {
+		scope:actor = {
+			add_religious_influence = religious_influence_radical_penalty
+			if = {
+				limit = { has_ruler = yes }
+				ruler = {
+					add_character_modifier = {
+						modifier = enacted_placitum_regium
+						years = -1
+						mode = replace
+					}
+				}
+			}
+			add_estate_satisfaction = {
+				type = estate_type:clergy_estate
+				value = estate_satisfaction_severe_penalty
+			}
+		}
+	}
+	ai_will_do = {
+		value = -30
+		add = {
+			value = "c:PAP.opinion(scope:actor)"
+			multiply = -0.5
+		}
+		if = {
+			limit = {
+				scope:actor = {
+					has_ruler = yes
+					ruler ?= {
+						has_trait = sinner
+					}
+				}
+			}
+			add = 50
+		}
+		if = {
+			limit = {
+				"scope:actor.societal_value:spiritualist_vs_humanist" < 0
+			}
+			add = {
+				value = "scope:actor.societal_value:spiritualist_vs_humanist"
+				multiply = -1
+			}
+		}
+	}
+}
+appoint_dynasty_cardinal = {
+	icon = remove_cardinal_seat
+	ai_tick = monthly
+	ai_tick_frequency = 24
+	automation_tick = monthly
+	automation_tick_frequency = 6
+	player_automated_category = religiousdoctrines
+	type = religious
+	sound = UI_action_religion_generic
+	potential = {
+		scope:actor.religion = religion:catholic
+	}
+	allow = {
+		papacy_active = yes
+		country_exists = c:PAP
+		scope:actor = {
+			total_effective_building_levels:seat_of_cardinal > 0
+			has_ruler = yes
+			ruler = { has_dynasty = yes }
+			any_character = {
+				is_alive = yes
+				is_adult = yes
+				is_female = no
+				has_estate = estate_type:clergy_estate
+				religion = religion:catholic
+				is_artist = no
+				has_dynasty = yes
+				dynasty = prev.ruler.dynasty
+				or = {
+					is_religious_figure = no
+					religious_figure != religious_figure:cardinal
+				}
+			}
+		}
+	}
+	select_trigger = {
+		looking_for_a = religion
+		source = actor
+		target_flag = recipient
+		name = "choose_religion"
+		column = {
+			data = name
+		}
+	}
+	select_trigger = {
+		looking_for_a = character
+		source = actor
+		target_flag = target
+		name = "appoint_dynasty_cardinal_select_character"
+		none_available_msg_key = "no_valid_characters"
+		column = {
+			data = character_info
+		}
+		visible = {
+			is_alive = yes
+			is_adult = yes
+			is_female = no
+			has_estate = estate_type:clergy_estate
+			religion = scope:actor.religion
+			is_artist = no
+			has_dynasty = yes
+			dynasty = scope:actor.ruler.dynasty
+			or = {
+				is_religious_figure = no
+				religious_figure != religious_figure:cardinal
+			}
+		}
+	}
+	select_trigger = {
+		looking_for_a = location
+		interaction_source_list = {
+			scope:actor = {
+				every_owned_location = {
+					limit = {
+						has_building = building_type:seat_of_cardinal
+					}
+					add_to_list = source
+				}
+			}
+		}
+		target_flag = target_location
+		name = "choose_location"
+		none_available_msg_key = "no_locations_available"
+		column = { data = name }
+		column = { data = population }
+		column = { data = rank }
+		visible = {
+			has_owner = yes
+			owner ?= scope:actor
+			has_building = building_type:seat_of_cardinal
+		}
+	}
+	effect = {
+		if = {
+			limit = {
+				exists = scope:target
+				exists = scope:target_location
+			}
+			scope:target_location = {
+				if = {
+					limit = { exists = cardinal }
+					cardinal = { remove_cardinal_variables = yes }
+				}
+			}
+			scope:target = {
+				set_character_location = scope:target_location
+				set_character_religious_figure = religious_figure:cardinal
+			}
+			scope:actor = {
+				add_prestige = prestige_mild_penalty
+			}
+		}
+	}
+	ai_will_do = {
+		value = -100
+		add = {
+			if = {
+				limit = { scope:target = { total_abilities > 60 } }
+				value = 100
+			}
+		}
+	}
+}
+remove_cardinal_seat = {
+	ai_tick = never
+	type = religious
+	sound = UI_action_religion_generic
+	potential = {
+		scope:actor.religion = religion:catholic
+	}
+	allow = {
+		papacy_active = yes
+		country_exists = c:PAP
+		scope:actor = {
+			total_effective_building_levels:seat_of_cardinal > 0
+		}
+		situation:western_schism = {
+			situation_is_active = no
+		}
+	}
+	select_trigger = {
+		looking_for_a = religion
+		source = actor
+		target_flag = recipient
+		name = "choose_religion"
+		column = {
+			data = name
+		}
+	}
+	select_trigger = {
+		looking_for_a = location
+		interaction_source_list = {
+			scope:actor = {
+				every_owned_location = {
+					limit = {
+						has_building = building_type:seat_of_cardinal
+					}
+					add_to_list = source
+				}
+			}
+		}
+		target_flag = target_location
+		name = "choose_location"
+		none_available_msg_key = "no_locations_available"
+		column = { data = name }
+		column = { data = population }
+		column = { data = rank }
+		visible = {
+			has_owner = yes
+			owner ?= scope:actor
+			has_building = building_type:seat_of_cardinal
+		}
+	}
+	effect = {
+		if = {
+			limit = {
+				exists = scope:target_location
+			}
+			scope:target_location = {
+				destroy_building_forcefully = "building(building_type:seat_of_cardinal|owner)"
+			}
+		}
+		else = {
+			custom_tooltip = remove_cardinal_tt
+		}
+		scope:actor = {
+			add_estate_satisfaction = {
+				type = estate_type:clergy_estate
+				value = estate_satisfaction_severe_penalty
+			}
+		}
+	}
+	ai_will_do = {
+		value = -190
+		if = {
+			limit = { scope:actor = { NOT = { tag = PAP } } }
+			add = {
+				value = "c:PAP.opinion(scope:actor)"
+				multiply = -1
+			}
+		}
+	}
+}

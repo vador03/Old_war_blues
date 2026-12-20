@@ -1,0 +1,107 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+surrender_civil_war = {
+	type = diplomacy
+	block_when_at_war = no
+	category = CATEGORY_FRIENDLY_ACTIONS
+	show_message = no
+	show_message_to_target = no
+	potential = {
+		scope:actor = {
+			in_civil_war = yes
+			exists = civil_war_opponent
+			NOT = {
+				has_variable = will_not_surrender
+			}
+		}
+	}
+	allow = {
+		scope:actor = {
+			trigger_if = {
+				limit = {
+					surrenders_to_revolution_trigger = yes
+				}
+			}
+			trigger_else = {
+				civil_war = {
+					war_length >= 12
+				}
+				is_at_war_with = civil_war_opponent
+			}
+		}
+	}
+	select_trigger = {
+		looking_for_a = country
+		target_flag = recipient
+		interaction_source_list = {
+			scope:actor = {
+				civil_war_opponent = {
+					add_to_list = source
+				}
+			}
+		}
+		name = "choose_country"
+		default_sort = will
+		column = {
+			data = country_diplomacy_info
+		}
+		visible = {
+			this = scope:actor.civil_war_opponent
+		}
+		enabled = {
+			OR = {
+				scope:actor = {
+					surrenders_to_revolution_trigger = yes
+				}
+				total_population > {
+					value = scope:actor.total_population
+					multiply = 2
+				}
+			}
+		}
+	}
+	ai_will_do = {
+		add = {
+			if = {
+				limit = {
+					scope:actor = {
+						total_population < {
+							value = scope:recipient.total_population
+							add = total_population
+							multiply = 0.1
+						}
+					}
+				}
+				value = 1000
+			}
+		}
+		add = {
+			if = {
+				limit = {
+					scope:actor = {
+						any_current_war = {
+							scope:actor = {
+								war_enthusiasm = {
+									war = prev
+									value <= 0
+								}
+							}
+							OR = {
+								attacker_leader = scope:recipient
+								defender_leader = scope:recipient
+							}
+						}
+					}
+				}
+				value = 1000
+			}
+		}
+	}
+	effect = {
+		scope:recipient = {
+			annex_country = {
+				country = scope:actor
+				reason = CivilWar
+			}
+		}
+	}
+}
