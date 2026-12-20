@@ -1,0 +1,21 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+in_regency_yearly_pulse = {
+	events = {
+		regencies.8
+	}
+	random_events = {
+		10 = regencies.1
+		10 = regencies.2
+		10 = regencies.3
+		10 = regencies.4
+		10 = regencies.5
+		10 = regencies.6
+		10 = regencies.7
+		10 = regency_estate_events.1
+		10 = regency_estate_events.3
+		10 = regency_estate_events.5
+		10 = regency_estate_events.6
+		10 = regency_estate_events.9
+		chance_to_happen = 10
+	}
+}

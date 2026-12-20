@@ -1,0 +1,6 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+bookmark_2265 = {
+	start_date = 2265.1.1
+	end_date = 2764.12.31
+	setup_folder = "setup/2265"
+}

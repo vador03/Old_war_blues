@@ -1,0 +1,10 @@
+{
+  "name": "Old War Blues",
+  "id": "old_war_blues",
+  "version": "0.1.0",
+  "supported_game_version": "1.4.*",
+  "short_description": "Base de conversion totale Fallout en développement. Aucun pays jouable.",
+  "tags": ["Overhaul"],
+  "relationships": [],
+  "game_custom_data": {}
+}

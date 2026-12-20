@@ -1,0 +1,3 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+on_character_birth = {}
+on_character_created = {}

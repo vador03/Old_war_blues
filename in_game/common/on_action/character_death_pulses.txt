@@ -1,0 +1,274 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+on_character_death = {
+	on_actions = {
+		on_cabinet_death
+		on_horde_pretender_death
+	}
+	effect = {
+		if = {
+			limit = {
+				scope:target = {
+					has_variable = home_country
+				}
+			}
+			if = {
+				limit = {
+					scope:target.var:home_country ?= {
+						NOT = {
+							this = root
+						}
+					}
+				}
+				remove_relation = {
+					type = relation_type:support_heir
+					first = this
+					second = scope:target.var:home_country
+				}
+			}
+		}
+		if = {
+			limit = {
+				scope:target = {
+					has_variable = favored_in_country
+				}
+			}
+			scope:target.var:favored_in_country ?= {
+				remove_list_variable = {
+					name = supported_heirs
+					target = scope:target
+				}
+				if = {
+					limit = {
+						has_variable = favored_heir
+						var:favored_heir = scope:target
+					}
+					remove_variable = favored_heir
+				}
+			}
+		}
+		if = {
+			limit = {
+				scope:target ?= {
+					has_variable = hostage_character_country
+				}
+			}
+			scope:target ?= {
+				var:hostage_character_country ?= {
+					save_scope_as = origin_country
+					if = {
+						limit = {
+							has_trust = {
+								modifier = trust_offered_hostage
+								target = root
+							}
+						}
+						remove_trust_equilibrium = {
+							modifier = trust_offered_hostage
+							target = root
+						}
+					}
+					if = {
+						limit = {
+							has_opinion = {
+								modifier = opinion_offered_hostage
+								target = root
+							}
+						}
+						remove_opinion = {
+							modifier = opinion_offered_hostage
+							target = root
+						}
+					}
+				}
+			}
+			root ?= {
+				if = {
+					limit = {
+						has_trust = {
+							modifier = trust_offered_hostage
+							target = scope:origin_country
+						}
+					}
+					remove_trust_equilibrium = {
+						modifier = trust_offered_hostage
+						target = scope:origin_country
+					}
+				}
+				if = {
+					limit = {
+						has_opinion = {
+							modifier = opinion_offered_hostage
+							target = scope:origin_country
+						}
+					}
+					remove_opinion = {
+						modifier = opinion_offered_hostage
+						target = scope:origin_country
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				any_expedition = {
+					expedition_type = expedition_type:circumnavigation_expedition
+					expedition_leader ?= scope:target
+				}
+			}
+			random_expedition = {
+				limit = {
+					expedition_type = expedition_type:circumnavigation_expedition
+					expedition_leader ?= scope:target
+				}
+				save_scope_as = expedition
+				expedition_owner = {
+					trigger_event_non_silently = expedition_succession_events.1
+				}
+			}
+		}
+		if = {
+			limit = {
+				any_expedition = {
+					expedition_type = expedition_type:pacific_crossing_expedition
+					expedition_leader ?= scope:target
+				}
+			}
+			random_expedition = {
+				limit = {
+					expedition_type = expedition_type:pacific_crossing_expedition
+					expedition_leader ?= scope:target
+				}
+				save_scope_as = expedition
+				expedition_owner = {
+					trigger_event_non_silently = expedition_succession_events.1
+				}
+			}
+		}
+		if = {
+			limit = {
+				scope:target = {
+					has_variable = is_patriarch
+					var:is_patriarch ?= {
+						exists = leader_country
+						var:patriarch ?= {
+							this = scope:target
+						}
+					}
+				}
+			}
+			scope:target = {
+				var:is_patriarch ?= {
+					set_up_patriarch_for_io = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				scope:target = {
+					has_variable = is_pentarch
+				}
+			}
+			religion:orthodox = {
+				every_key_in_variable_map = {
+					variable = pentarchy
+					limit = {
+						religion:orthodox = {
+							"variable_map(pentarchy|prev)" = scope:target
+						}
+					}
+					save_scope_as = target_pentarchy_seat
+					if = {
+						limit = {
+							OR = {
+								NOT = {
+									exists = scope:target_patriarch
+								}
+								scope:target_patriarch = {
+									has_variable = is_pentarch
+								}
+							}
+							scope:target_pentarchy_seat.owner ?= {
+								religion = religion:orthodox
+							}
+						}
+						scope:target_pentarchy_seat.owner = {
+							select_suitable_patriarch = {
+								pentarchy = yes
+							}
+						}
+					}
+					scope:target_patriarch ?= {
+						set_pentarch_variable = {
+							location = scope:target_pentarchy_seat
+						}
+					}
+					religion:orthodox = {
+						remove_from_variable_map = {
+							name = pentarchy
+							key = scope:target_pentarchy_seat
+						}
+						add_to_variable_map = {
+							name = pentarchy
+							key = scope:target_pentarchy_seat
+							value = scope:target_patriarch
+						}
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				scope:target = {
+					religious_figure ?= religious_figure:cardinal
+					location = {
+						has_building = building_type:seat_of_cardinal
+					}
+				}
+			}
+			scope:target = {
+				location = {
+					set_up_cardinal = yes
+				}
+			}
+		}
+	}
+}
+on_cabinet_death = {
+	trigger = {
+		scope:target = {
+			in_cabinet = yes
+		}
+	}
+	effect = {
+		if = {
+			limit = {
+				scope:target = {
+					has_character_modifier = head_of_the_cabinet_modifier
+				}
+			}
+			remove_head_of_cabinet_country_effect = yes
+		}
+	}
+}
+on_horde_pretender_death = {
+	trigger = {
+		scope:target = {
+			exists = var:scope_horde_pretender_var
+			var:scope_horde_pretender_var = {
+				NOT = {
+					has_variable = horde_civil_war_can_end
+				}
+				any_active_disaster = {
+					disaster_type = disaster_type:horde_civil_war
+				}
+			}
+		}
+	}
+	effect = {
+		scope:target = {
+			var:scope_horde_pretender_var = {
+				trigger_event_silently = horde_civil_war.3
+			}
+		}
+	}
+}

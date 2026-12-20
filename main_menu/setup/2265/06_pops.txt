@@ -1,0 +1,2 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+include = "setup/1337/06_pops"

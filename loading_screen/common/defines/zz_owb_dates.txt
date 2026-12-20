@@ -1,0 +1,5 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+NGame = {
+	START_DATE = "2265.1.1"
+	END_DATE = "2764.12.31"
+}

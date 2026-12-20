@@ -1,0 +1,5 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+current_age = age_1_traditions
+countries = {
+    countries = {}
+}
