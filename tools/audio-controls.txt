@@ -1,0 +1,851 @@
+
+OBJECT 167283764 CAkEvent
+<object name="CAkEvent" index="1758">
+				<field offset="447858" type="u8" name="eHircType" value="4" valuefmt="0x04 [Event]" />
+				<field offset="447859" type="u32" name="dwSectionSize" value="16" valuefmt="0x10" />
+				<field offset="447863" type="sid" name="ulID" value="167283764" hashname="mus_player_resume" guidname="mus_player_resume" objpath="\ev_music\transport_controls\mus_player_resume" />
+				<object name="EventInitialValues">
+					<field offset="447867" type="u8" name="gap20_0" value="0" valuefmt="0x00" />
+					<field offset="447868" type="u16" name="instanceLimit" value="0" />
+					<field offset="447870" type="f32" name="cooldownTime" value="0.0" />
+					<field offset="447874" type="var" name="ulActionListSize" value="1" />
+					<list name="actions" count="1">
+						<object name="Action" index="0">
+							<field offset="447875" type="tid" name="ulActionID" value="341671270" />
+						</object>
+					</list>
+				</object>
+			</object>
+			
+
+OBJECT 884061005 CAkEvent
+<object name="CAkEvent" index="1847">
+				<field offset="450086" type="u8" name="eHircType" value="4" valuefmt="0x04 [Event]" />
+				<field offset="450087" type="u32" name="dwSectionSize" value="16" valuefmt="0x10" />
+				<field offset="450091" type="sid" name="ulID" value="884061005" hashname="mus_player_pause" guidname="mus_player_pause" objpath="\ev_music\transport_controls\mus_player_pause" />
+				<object name="EventInitialValues">
+					<field offset="450095" type="u8" name="gap20_0" value="0" valuefmt="0x00" />
+					<field offset="450096" type="u16" name="instanceLimit" value="0" />
+					<field offset="450098" type="f32" name="cooldownTime" value="0.0" />
+					<field offset="450102" type="var" name="ulActionListSize" value="1" />
+					<list name="actions" count="1">
+						<object name="Action" index="0">
+							<field offset="450103" type="tid" name="ulActionID" value="209010078" />
+						</object>
+					</list>
+				</object>
+			</object>
+			
+
+OBJECT 3561993834 CAkEvent
+<object name="CAkEvent" index="2181">
+				<field offset="458425" type="u8" name="eHircType" value="4" valuefmt="0x04 [Event]" />
+				<field offset="458426" type="u32" name="dwSectionSize" value="48" valuefmt="0x30" />
+				<field offset="458430" type="sid" name="ulID" value="3561993834" hashname="mus_player_next_all" guidname="mus_player_next_all" objpath="\ev_music\transport_controls\mus_player_next_all" />
+				<object name="EventInitialValues">
+					<field offset="458434" type="u8" name="gap20_0" value="0" valuefmt="0x00" />
+					<field offset="458435" type="u16" name="instanceLimit" value="0" />
+					<field offset="458437" type="f32" name="cooldownTime" value="0.0" />
+					<field offset="458441" type="var" name="ulActionListSize" value="9" />
+					<list name="actions" count="9">
+						<object name="Action" index="0">
+							<field offset="458442" type="tid" name="ulActionID" value="538246316" />
+						</object>
+						<object name="Action" index="1">
+							<field offset="458446" type="tid" name="ulActionID" value="506138156" />
+						</object>
+						<object name="Action" index="2">
+							<field offset="458450" type="tid" name="ulActionID" value="460076457" />
+						</object>
+						<object name="Action" index="3">
+							<field offset="458454" type="tid" name="ulActionID" value="882854632" />
+						</object>
+						<object name="Action" index="4">
+							<field offset="458458" type="tid" name="ulActionID" value="496593697" />
+						</object>
+						<object name="Action" index="5">
+							<field offset="458462" type="tid" name="ulActionID" value="911856065" />
+						</object>
+						<object name="Action" index="6">
+							<field offset="458466" type="tid" name="ulActionID" value="769085365" />
+						</object>
+						<object name="Action" index="7">
+							<field offset="458470" type="tid" name="ulActionID" value="453830550" />
+						</object>
+						<object name="Action" index="8">
+							<field offset="458474" type="tid" name="ulActionID" value="796722881" />
+						</object>
+					</list>
+				</object>
+			</object>
+			
+
+OBJECT 3378130980 CAkEvent
+<object name="CAkEvent" index="2148">
+				<field offset="457600" type="u8" name="eHircType" value="4" valuefmt="0x04 [Event]" />
+				<field offset="457601" type="u32" name="dwSectionSize" value="16" valuefmt="0x10" />
+				<field offset="457605" type="sid" name="ulID" value="3378130980" hashname="MusicPlayer_SingleTrackEnd" guidname="MusicPlayer_SingleTrackEnd" objpath="\ev_music\track picker\MusicPlayer_SingleTrackEnd" />
+				<object name="EventInitialValues">
+					<field offset="457609" type="u8" name="gap20_0" value="0" valuefmt="0x00" />
+					<field offset="457610" type="u16" name="instanceLimit" value="0" />
+					<field offset="457612" type="f32" name="cooldownTime" value="0.0" />
+					<field offset="457616" type="var" name="ulActionListSize" value="1" />
+					<list name="actions" count="1">
+						<object name="Action" index="0">
+							<field offset="457617" type="tid" name="ulActionID" value="131448745" />
+						</object>
+					</list>
+				</object>
+			</object>
+			
+
+OBJECT 3704444327 CAkEvent
+<object name="CAkEvent" index="2193">
+				<field offset="458755" type="u8" name="eHircType" value="4" valuefmt="0x04 [Event]" />
+				<field offset="458756" type="u32" name="dwSectionSize" value="16" valuefmt="0x10" />
+				<field offset="458760" type="sid" name="ulID" value="3704444327" hashname="MusicPlayer_TrackPicker_global" guidname="MusicPlayer_TrackPicker_global" objpath="\ev_music\track picker\MusicPlayer_TrackPicker_global" />
+				<object name="EventInitialValues">
+					<field offset="458764" type="u8" name="gap20_0" value="0" valuefmt="0x00" />
+					<field offset="458765" type="u16" name="instanceLimit" value="0" />
+					<field offset="458767" type="f32" name="cooldownTime" value="0.0" />
+					<field offset="458771" type="var" name="ulActionListSize" value="1" />
+					<list name="actions" count="1">
+						<object name="Action" index="0">
+							<field offset="458772" type="tid" name="ulActionID" value="569466241" />
+						</object>
+					</list>
+				</object>
+			</object>
+			
+
+OBJECT 44209411 CAkMusicSegment
+<object name="CAkMusicSegment" index="1681">
+				<field offset="438388" type="u8" name="eHircType" value="10" valuefmt="0x0A [Music Segment]" />
+				<field offset="438389" type="u32" name="dwSectionSize" value="109" valuefmt="0x6D" />
+				<field offset="438393" type="sid" name="ulID" value="44209411" />
+				<object name="MusicSegmentInitialValues">
+					<object name="MusicNodeParams">
+						<field offset="438397" type="u8" name="uFlags" value="0" valuefmt="0x00">
+							<field type="bit1" name="bOverrideParentMidiTempo" value="0" />
+							<field type="bit2" name="bOverrideParentMidiTarget" value="0" />
+							<field type="bit3" name="bMidiTargetTypeBus" value="0" />
+						</field>
+						<object name="NodeBaseParams">
+							<object name="NodeInitialFxParams">
+								<field offset="438398" type="u8" name="bIsOverrideParentFX" value="0" valuefmt="0x00" />
+								<field offset="438399" type="u8" name="uNumFx" value="0" />
+							</object>
+							<field offset="438400" type="u8" name="bIsOverrideParentMetadata" value="0" valuefmt="0x00" />
+							<field offset="438401" type="u8" name="uNumFx" value="0" />
+							<field offset="438402" type="tid" name="OverrideBusId" value="0" />
+							<field offset="438406" type="tid" name="DirectParentID" value="995813412" />
+							<field offset="438410" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+								<field type="bit0" name="bPriorityOverrideParent" value="0" />
+								<field type="bit1" name="bPriorityApplyDistFactor" value="0" />
+								<field type="bit2" name="bOverrideMidiEventsBehavior" value="0" />
+								<field type="bit3" name="bOverrideMidiNoteTracking" value="0" />
+								<field type="bit4" name="bEnableMidiNoteTracking" value="0" />
+								<field type="bit5" name="bIsMidiBreakLoopOnNoteOff" value="0" />
+							</field>
+							<object name="NodeInitialParams">
+								<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+									<field offset="438411" type="u8" name="cProps" value="0" />
+									<list name="pProps" count="0" />
+								</object>
+								<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+									<field offset="438412" type="u8" name="cProps" value="0" />
+									<list name="pProps" count="0" />
+								</object>
+							</object>
+							<object name="PositioningParams">
+								<field offset="438413" type="u8" name="uBitsPositioning" value="0" valuefmt="0x00">
+									<field type="bit0" name="bPositioningInfoOverrideParent" value="0" />
+									<field type="bit1" name="bHasListenerRelativeRouting" value="0" />
+									<field type="bit2" name="ePannerType" value="0" valuefmt="0 [DirectSpeakerAssignment]" />
+									<field type="bit5" name="e3DPositionType" value="0" valuefmt="0 [Emitter]" />
+								</field>
+							</object>
+							<object name="AuxParams">
+								<field offset="438414" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+									<field type="bit2" name="bOverrideUserAuxSends" value="0" />
+									<field type="bit3" name="bHasAux" value="0" />
+									<field type="bit4" name="bOverrideReflectionsAuxBus" value="0" />
+								</field>
+								<field offset="438415" type="tid" name="reflectionsAuxBus" value="0" />
+							</object>
+							<object name="AdvSettingsParams">
+								<field offset="438419" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+									<field type="bit0" name="bKillNewest" value="0" />
+									<field type="bit1" name="bUseVirtualBehavior" value="0" />
+									<field type="bit3" name="bIgnoreParentMaxNumInst" value="0" />
+									<field type="bit4" name="bIsVVoicesOptOverrideParent" value="0" />
+								</field>
+								<field offset="438420" type="u8" name="eVirtualQueueBehavior" value="1" valuefmt="0x01 [FromElapsedTime]" />
+								<field offset="438421" type="u16" name="u16MaxNumInstance" value="0" />
+								<field offset="438423" type="u8" name="eBelowThresholdBehavior" value="0" valuefmt="0x00 [ContinueToPlay]" />
+								<field offset="438424" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+									<field type="bit0" name="bOverrideHdrEnvelope" value="0" />
+									<field type="bit1" name="bOverrideAnalysis" value="0" />
+									<field type="bit2" name="bNormalizeLoudness" value="0" />
+									<field type="bit3" name="bEnableEnvelope" value="0" />
+								</field>
+							</object>
+							<object name="StateChunk">
+								<field offset="438425" type="var" name="ulNumStateProps" value="0" />
+								<list name="stateProps" count="0" />
+								<field offset="438426" type="var" name="ulNumStateGroups" value="0" />
+								<list name="pStateChunks" count="0" />
+							</object>
+							<object name="InitialRTPC">
+								<field offset="438427" type="u16" name="uNumCurves" value="0" />
+								<list name="pRTPCMgr" count="0" />
+							</object>
+						</object>
+						<object name="Children">
+							<field offset="438429" type="u32" name="ulNumChilds" value="1" />
+							<field offset="438433" type="tid" name="ulChildID" value="605547846" />
+						</object>
+						<object name="AkMeterInfo">
+							<field offset="438437" type="d64" name="fGridPeriod" value="1000.0" />
+							<field offset="438445" type="d64" name="fGridOffset" value="0.0" />
+							<field offset="438453" type="f32" name="fTempo" value="120.0" />
+							<field offset="438457" type="u8" name="uTimeSigNumBeatsBar" value="4" />
+							<field offset="438458" type="u8" name="uTimeSigBeatValue" value="4" />
+						</object>
+						<field offset="438459" type="u8" name="bMeterInfoFlag" value="0" valuefmt="0x00" />
+						<field offset="438460" type="u32" name="NumStingers" value="0" />
+						<list name="pStingers" count="0" />
+					</object>
+					<field offset="438464" type="d64" name="fDuration" value="217481.655328798" />
+					<field offset="438472" type="u32" name="ulNumMarkers" value="2" />
+					<list name="pArrayMarkers" count="2">
+						<object name="AkMusicMarkerWwise" index="0">
+							<field offset="438476" type="tid" name="id" value="43573010" />
+							<field offset="438480" type="d64" name="fPosition" value="0.0" />
+							<field offset="438488" type="stz" name="pMarkerName" value="" />
+						</object>
+						<object name="AkMusicMarkerWwise" index="1">
+							<field offset="438489" type="tid" name="id" value="1539036744" />
+							<field offset="438493" type="d64" name="fPosition" value="217481.655328798" />
+							<field offset="438501" type="stz" name="pMarkerName" value="" />
+						</object>
+					</list>
+				</object>
+			</object>
+			
+
+OBJECT 605547846 CAkMusicTrack
+<object name="CAkMusicTrack" index="1680">
+				<field offset="438212" type="u8" name="eHircType" value="11" valuefmt="0x0B [Music Track]" />
+				<field offset="438213" type="u32" name="dwSectionSize" value="171" valuefmt="0xAB" />
+				<field offset="438217" type="sid" name="ulID" value="605547846" />
+				<object name="MusicTrackInitialValues">
+					<field offset="438221" type="u32" name="numSources" value="1" />
+					<list name="pSource" count="1">
+						<object name="AkBankSourceData" index="0">
+							<field offset="438225" type="u32" name="ulPluginID" value="262145" valuefmt="0x00040001 [VORBIS]">
+								<field type="u16" name="type" value="1" valuefmt="0x01 [Codec]" />
+								<field type="u16" name="company" value="0" valuefmt="0x00 [Audiokinetic]" />
+							</field>
+							<field offset="438229" type="u8" name="StreamType" value="1" valuefmt="0x01 [PrefetchStreaming]" />
+							<object name="AkMediaInformation">
+								<field offset="438230" type="tid" name="sourceID" value="224637631" guidname="Music\00. Full Mixes\06_For_the_Lost_Ones_70bpm_Fmin_MIX.wav" path="Media/224637631.wem" />
+								<field offset="438234" type="u32" name="cacheID" value="1441014875" valuefmt="0x55E4245B" />
+								<field offset="438238" type="u32" name="uInMemoryMediaSize" value="5314" valuefmt="0x14C2" />
+								<field offset="438242" type="u8" name="uSourceBits" value="0" valuefmt="0x00">
+									<field type="bit0" name="bIsLanguageSpecific" value="0" />
+									<field type="bit1" name="bPrefetch" value="0" />
+									<field type="bit3" name="bNonCachable" value="0" />
+									<field type="bit7" name="bHasSource" value="0" />
+								</field>
+							</object>
+						</object>
+					</list>
+					<field offset="438243" type="u8" name="uFlags" value="0" valuefmt="0x00">
+						<field type="bit1" name="bOverrideParentMidiTempo" value="0" />
+						<field type="bit2" name="bOverrideParentMidiTarget" value="0" />
+						<field type="bit3" name="bMidiTargetTypeBus" value="0" />
+					</field>
+					<field offset="438244" type="u32" name="numPlaylistItem" value="2" />
+					<list name="pPlaylist" count="2">
+						<object name="AkTrackSrcInfo" index="0">
+							<field offset="438248" type="u32" name="trackID" value="0" />
+							<field offset="438252" type="tid" name="sourceID" value="224637631" guidname="Music\00. Full Mixes\06_For_the_Lost_Ones_70bpm_Fmin_MIX.wav" path="Media/224637631.wem" />
+							<field offset="438256" type="u32" name="cacheID" value="1441014875" valuefmt="0x55E4245B" />
+							<field offset="438260" type="tid" name="eventID" value="0" />
+							<field offset="438264" type="d64" name="fPlayAt" value="0.0" />
+							<field offset="438272" type="d64" name="fBeginTrimOffset" value="0.0" />
+							<field offset="438280" type="d64" name="fEndTrimOffset" value="-0.0" />
+							<field offset="438288" type="d64" name="fSrcDuration" value="217481.6553287982" />
+						</object>
+						<object name="AkTrackSrcInfo" index="1">
+							<field offset="438296" type="u32" name="trackID" value="0" />
+							<field offset="438300" type="tid" name="sourceID" value="0" />
+							<field offset="438304" type="u32" name="cacheID" value="0" valuefmt="0x00" />
+							<field offset="438308" type="tid" name="eventID" value="3378130980" hashname="MusicPlayer_SingleTrackEnd" guidname="MusicPlayer_SingleTrackEnd" objpath="\ev_music\track picker\MusicPlayer_SingleTrackEnd" />
+							<field offset="438312" type="d64" name="fPlayAt" value="208132.549638131" />
+							<field offset="438320" type="d64" name="fBeginTrimOffset" value="0.0" />
+							<field offset="438328" type="d64" name="fEndTrimOffset" value="0.0" />
+							<field offset="438336" type="d64" name="fSrcDuration" value="0.0" />
+						</object>
+					</list>
+					<field offset="438344" type="u32" name="numSubTrack" value="1" />
+					<field offset="438348" type="u32" name="numClipAutomationItem" value="0" />
+					<list name="pItems" count="0" />
+					<object name="NodeBaseParams">
+						<object name="NodeInitialFxParams">
+							<field offset="438352" type="u8" name="bIsOverrideParentFX" value="0" valuefmt="0x00" />
+							<field offset="438353" type="u8" name="uNumFx" value="0" />
+						</object>
+						<field offset="438354" type="u8" name="bIsOverrideParentMetadata" value="0" valuefmt="0x00" />
+						<field offset="438355" type="u8" name="uNumFx" value="0" />
+						<field offset="438356" type="tid" name="OverrideBusId" value="0" />
+						<field offset="438360" type="tid" name="DirectParentID" value="44209411" />
+						<field offset="438364" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+							<field type="bit0" name="bPriorityOverrideParent" value="0" />
+							<field type="bit1" name="bPriorityApplyDistFactor" value="0" />
+							<field type="bit2" name="bOverrideMidiEventsBehavior" value="0" />
+							<field type="bit3" name="bOverrideMidiNoteTracking" value="0" />
+							<field type="bit4" name="bEnableMidiNoteTracking" value="0" />
+							<field type="bit5" name="bIsMidiBreakLoopOnNoteOff" value="0" />
+						</field>
+						<object name="NodeInitialParams">
+							<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<field offset="438365" type="u8" name="cProps" value="0" />
+								<list name="pProps" count="0" />
+							</object>
+							<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<field offset="438366" type="u8" name="cProps" value="0" />
+								<list name="pProps" count="0" />
+							</object>
+						</object>
+						<object name="PositioningParams">
+							<field offset="438367" type="u8" name="uBitsPositioning" value="0" valuefmt="0x00">
+								<field type="bit0" name="bPositioningInfoOverrideParent" value="0" />
+								<field type="bit1" name="bHasListenerRelativeRouting" value="0" />
+								<field type="bit2" name="ePannerType" value="0" valuefmt="0 [DirectSpeakerAssignment]" />
+								<field type="bit5" name="e3DPositionType" value="0" valuefmt="0 [Emitter]" />
+							</field>
+						</object>
+						<object name="AuxParams">
+							<field offset="438368" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+								<field type="bit2" name="bOverrideUserAuxSends" value="0" />
+								<field type="bit3" name="bHasAux" value="0" />
+								<field type="bit4" name="bOverrideReflectionsAuxBus" value="0" />
+							</field>
+							<field offset="438369" type="tid" name="reflectionsAuxBus" value="0" />
+						</object>
+						<object name="AdvSettingsParams">
+							<field offset="438373" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+								<field type="bit0" name="bKillNewest" value="0" />
+								<field type="bit1" name="bUseVirtualBehavior" value="0" />
+								<field type="bit3" name="bIgnoreParentMaxNumInst" value="0" />
+								<field type="bit4" name="bIsVVoicesOptOverrideParent" value="0" />
+							</field>
+							<field offset="438374" type="u8" name="eVirtualQueueBehavior" value="1" valuefmt="0x01 [FromElapsedTime]" />
+							<field offset="438375" type="u16" name="u16MaxNumInstance" value="0" />
+							<field offset="438377" type="u8" name="eBelowThresholdBehavior" value="0" valuefmt="0x00 [ContinueToPlay]" />
+							<field offset="438378" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+								<field type="bit0" name="bOverrideHdrEnvelope" value="0" />
+								<field type="bit1" name="bOverrideAnalysis" value="0" />
+								<field type="bit2" name="bNormalizeLoudness" value="0" />
+								<field type="bit3" name="bEnableEnvelope" value="0" />
+							</field>
+						</object>
+						<object name="StateChunk">
+							<field offset="438379" type="var" name="ulNumStateProps" value="0" />
+							<list name="stateProps" count="0" />
+							<field offset="438380" type="var" name="ulNumStateGroups" value="0" />
+							<list name="pStateChunks" count="0" />
+						</object>
+						<object name="InitialRTPC">
+							<field offset="438381" type="u16" name="uNumCurves" value="0" />
+							<list name="pRTPCMgr" count="0" />
+						</object>
+					</object>
+					<field offset="438383" type="u8" name="eTrackType" value="0" valuefmt="0x00 [Normal]" />
+					<field offset="438384" type="s32" name="iLookAheadTime" value="100" />
+				</object>
+			</object>
+			
+
+OBJECT 341671270 CAkActionResume
+<object name="CAkActionResume" index="1757">
+				<field offset="447832" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="447833" type="u32" name="dwSectionSize" value="21" valuefmt="0x15" />
+				<field offset="447837" type="sid" name="ulID" value="341671270" />
+				<field offset="447841" type="u16" name="ulActionType" value="770" valuefmt="0x0302 [Resume_E]" />
+				<object name="ActionInitialValues">
+					<field offset="447843" type="tid" name="idExt" value="3991942870" hashname="Music" guidname="Music" />
+					<field offset="447847" type="u8" name="idExt_4" value="1" valuefmt="0x01">
+						<field type="bit0" name="bIsBus" value="1" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="447848" type="u8" name="cProps" value="1" />
+						<list name="pProps" count="1">
+							<object name="AkPropBundle" index="0">
+								<field offset="447849" type="u8" name="pID" value="59" valuefmt="0x3B [TransitionTime]" />
+								<field offset="447850" type="uni" name="pValue" value="100" />
+							</object>
+						</list>
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="447854" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="ActiveActionParams">
+						<field offset="447855" type="u8" name="byBitVector" value="4" valuefmt="0x04">
+							<field type="bit0" name="eFadeCurve" value="4" valuefmt="4 [Linear]" />
+						</field>
+						<object name="ResumeActionSpecificParams">
+							<field offset="447856" type="u8" name="byBitVector" value="6" valuefmt="0x06">
+								<field type="bit0" name="bIsMasterResume" value="0" />
+								<field type="bit1" name="bApplyToStateTransitions" value="1" />
+								<field type="bit2" name="bApplyToDynamicSequence" value="1" />
+							</field>
+						</object>
+						<object name="ExceptParams">
+							<field offset="447857" type="var" name="ulExceptionListSize" value="0" />
+							<list name="listElementException" count="0" />
+						</object>
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 209010078 CAkActionPause
+<object name="CAkActionPause" index="1846">
+				<field offset="450060" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="450061" type="u32" name="dwSectionSize" value="21" valuefmt="0x15" />
+				<field offset="450065" type="sid" name="ulID" value="209010078" />
+				<field offset="450069" type="u16" name="ulActionType" value="514" valuefmt="0x0202 [Pause_E]" />
+				<object name="ActionInitialValues">
+					<field offset="450071" type="tid" name="idExt" value="3991942870" hashname="Music" guidname="Music" />
+					<field offset="450075" type="u8" name="idExt_4" value="1" valuefmt="0x01">
+						<field type="bit0" name="bIsBus" value="1" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="450076" type="u8" name="cProps" value="1" />
+						<list name="pProps" count="1">
+							<object name="AkPropBundle" index="0">
+								<field offset="450077" type="u8" name="pID" value="59" valuefmt="0x3B [TransitionTime]" />
+								<field offset="450078" type="uni" name="pValue" value="100" />
+							</object>
+						</list>
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="450082" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="ActiveActionParams">
+						<field offset="450083" type="u8" name="byBitVector" value="4" valuefmt="0x04">
+							<field type="bit0" name="eFadeCurve" value="4" valuefmt="4 [Linear]" />
+						</field>
+						<object name="PauseActionSpecificParams">
+							<field offset="450084" type="u8" name="byBitVector" value="7" valuefmt="0x07">
+								<field type="bit0" name="bIncludePendingResume" value="1" />
+								<field type="bit1" name="bApplyToStateTransitions" value="1" />
+								<field type="bit2" name="bApplyToDynamicSequence" value="1" />
+							</field>
+						</object>
+						<object name="ExceptParams">
+							<field offset="450085" type="var" name="ulExceptionListSize" value="0" />
+							<list name="listElementException" count="0" />
+						</object>
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 538246316 CAkActionStop
+<object name="CAkActionStop" index="2172">
+				<field offset="458193" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="458194" type="u32" name="dwSectionSize" value="16" valuefmt="0x10" />
+				<field offset="458198" type="sid" name="ulID" value="538246316" />
+				<field offset="458202" type="u16" name="ulActionType" value="258" valuefmt="0x0102 [Stop_E]" />
+				<object name="ActionInitialValues">
+					<field offset="458204" type="tid" name="idExt" value="4175025251" hashname="linear_manual" guidname="linear_manual" />
+					<field offset="458208" type="u8" name="idExt_4" value="1" valuefmt="0x01">
+						<field type="bit0" name="bIsBus" value="1" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="458209" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="458210" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="ActiveActionParams">
+						<field offset="458211" type="u8" name="byBitVector" value="4" valuefmt="0x04">
+							<field type="bit0" name="eFadeCurve" value="4" valuefmt="4 [Linear]" />
+						</field>
+						<object name="StopActionSpecificParams">
+							<field offset="458212" type="u8" name="byBitVector" value="6" valuefmt="0x06">
+								<field type="bit1" name="bApplyToStateTransitions" value="1" />
+								<field type="bit2" name="bApplyToDynamicSequence" value="1" />
+							</field>
+						</object>
+						<object name="ExceptParams">
+							<field offset="458213" type="var" name="ulExceptionListSize" value="0" />
+							<list name="listElementException" count="0" />
+						</object>
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 506138156 CAkActionStop
+<object name="CAkActionStop" index="2173">
+				<field offset="458214" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="458215" type="u32" name="dwSectionSize" value="21" valuefmt="0x15" />
+				<field offset="458219" type="sid" name="ulID" value="506138156" />
+				<field offset="458223" type="u16" name="ulActionType" value="258" valuefmt="0x0102 [Stop_E]" />
+				<object name="ActionInitialValues">
+					<field offset="458225" type="tid" name="idExt" value="337896570" />
+					<field offset="458229" type="u8" name="idExt_4" value="0" valuefmt="0x00">
+						<field type="bit0" name="bIsBus" value="0" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="458230" type="u8" name="cProps" value="1" />
+						<list name="pProps" count="1">
+							<object name="AkPropBundle" index="0">
+								<field offset="458231" type="u8" name="pID" value="59" valuefmt="0x3B [TransitionTime]" />
+								<field offset="458232" type="uni" name="pValue" value="100" />
+							</object>
+						</list>
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="458236" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="ActiveActionParams">
+						<field offset="458237" type="u8" name="byBitVector" value="4" valuefmt="0x04">
+							<field type="bit0" name="eFadeCurve" value="4" valuefmt="4 [Linear]" />
+						</field>
+						<object name="StopActionSpecificParams">
+							<field offset="458238" type="u8" name="byBitVector" value="6" valuefmt="0x06">
+								<field type="bit1" name="bApplyToStateTransitions" value="1" />
+								<field type="bit2" name="bApplyToDynamicSequence" value="1" />
+							</field>
+						</object>
+						<object name="ExceptParams">
+							<field offset="458239" type="var" name="ulExceptionListSize" value="0" />
+							<list name="listElementException" count="0" />
+						</object>
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 460076457 CAkActionStop
+<object name="CAkActionStop" index="2174">
+				<field offset="458240" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="458241" type="u32" name="dwSectionSize" value="16" valuefmt="0x10" />
+				<field offset="458245" type="sid" name="ulID" value="460076457" />
+				<field offset="458249" type="u16" name="ulActionType" value="259" valuefmt="0x0103 [Stop_E_O]" />
+				<object name="ActionInitialValues">
+					<field offset="458251" type="tid" name="idExt" value="408842392" />
+					<field offset="458255" type="u8" name="idExt_4" value="0" valuefmt="0x00">
+						<field type="bit0" name="bIsBus" value="0" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="458256" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="458257" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="ActiveActionParams">
+						<field offset="458258" type="u8" name="byBitVector" value="4" valuefmt="0x04">
+							<field type="bit0" name="eFadeCurve" value="4" valuefmt="4 [Linear]" />
+						</field>
+						<object name="StopActionSpecificParams">
+							<field offset="458259" type="u8" name="byBitVector" value="6" valuefmt="0x06">
+								<field type="bit1" name="bApplyToStateTransitions" value="1" />
+								<field type="bit2" name="bApplyToDynamicSequence" value="1" />
+							</field>
+						</object>
+						<object name="ExceptParams">
+							<field offset="458260" type="var" name="ulExceptionListSize" value="0" />
+							<list name="listElementException" count="0" />
+						</object>
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 882854632 CAkActionStop
+<object name="CAkActionStop" index="2175">
+				<field offset="458261" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="458262" type="u32" name="dwSectionSize" value="16" valuefmt="0x10" />
+				<field offset="458266" type="sid" name="ulID" value="882854632" />
+				<field offset="458270" type="u16" name="ulActionType" value="259" valuefmt="0x0103 [Stop_E_O]" />
+				<object name="ActionInitialValues">
+					<field offset="458272" type="tid" name="idExt" value="653189251" />
+					<field offset="458276" type="u8" name="idExt_4" value="0" valuefmt="0x00">
+						<field type="bit0" name="bIsBus" value="0" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="458277" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="458278" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="ActiveActionParams">
+						<field offset="458279" type="u8" name="byBitVector" value="4" valuefmt="0x04">
+							<field type="bit0" name="eFadeCurve" value="4" valuefmt="4 [Linear]" />
+						</field>
+						<object name="StopActionSpecificParams">
+							<field offset="458280" type="u8" name="byBitVector" value="6" valuefmt="0x06">
+								<field type="bit1" name="bApplyToStateTransitions" value="1" />
+								<field type="bit2" name="bApplyToDynamicSequence" value="1" />
+							</field>
+						</object>
+						<object name="ExceptParams">
+							<field offset="458281" type="var" name="ulExceptionListSize" value="0" />
+							<list name="listElementException" count="0" />
+						</object>
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 496593697 CAkActionStop
+<object name="CAkActionStop" index="2176">
+				<field offset="458282" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="458283" type="u32" name="dwSectionSize" value="16" valuefmt="0x10" />
+				<field offset="458287" type="sid" name="ulID" value="496593697" />
+				<field offset="458291" type="u16" name="ulActionType" value="259" valuefmt="0x0103 [Stop_E_O]" />
+				<object name="ActionInitialValues">
+					<field offset="458293" type="tid" name="idExt" value="568506649" />
+					<field offset="458297" type="u8" name="idExt_4" value="0" valuefmt="0x00">
+						<field type="bit0" name="bIsBus" value="0" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="458298" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="458299" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="ActiveActionParams">
+						<field offset="458300" type="u8" name="byBitVector" value="4" valuefmt="0x04">
+							<field type="bit0" name="eFadeCurve" value="4" valuefmt="4 [Linear]" />
+						</field>
+						<object name="StopActionSpecificParams">
+							<field offset="458301" type="u8" name="byBitVector" value="6" valuefmt="0x06">
+								<field type="bit1" name="bApplyToStateTransitions" value="1" />
+								<field type="bit2" name="bApplyToDynamicSequence" value="1" />
+							</field>
+						</object>
+						<object name="ExceptParams">
+							<field offset="458302" type="var" name="ulExceptionListSize" value="0" />
+							<list name="listElementException" count="0" />
+						</object>
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 911856065 CAkActionPlay
+<object name="CAkActionPlay" index="2177">
+				<field offset="458303" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="458304" type="u32" name="dwSectionSize" value="27" valuefmt="0x1B" />
+				<field offset="458308" type="sid" name="ulID" value="911856065" />
+				<field offset="458312" type="u16" name="ulActionType" value="1027" valuefmt="0x0403 [Play]" />
+				<object name="ActionInitialValues">
+					<field offset="458314" type="tid" name="idExt" value="653189251" />
+					<field offset="458318" type="u8" name="idExt_4" value="0" valuefmt="0x00">
+						<field type="bit0" name="bIsBus" value="0" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="458319" type="u8" name="cProps" value="1" />
+						<list name="pProps" count="1">
+							<object name="AkPropBundle" index="0">
+								<field offset="458320" type="u8" name="pID" value="58" valuefmt="0x3A [DelayTime]" />
+								<field offset="458321" type="uni" name="pValue" value="100" />
+							</object>
+						</list>
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="458325" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="PlayActionParams">
+						<field offset="458326" type="u8" name="byBitVector" value="4" valuefmt="0x04">
+							<field type="bit0" name="eFadeCurve" value="4" valuefmt="4 [Linear]" />
+						</field>
+						<field offset="458327" type="tid" name="bankID" value="2473641889" hashname="sb_music_logic" guidname="sb_music_logic" path="sb_music_logic.bnk" />
+						<field offset="458331" type="u32" name="bankType" value="0" valuefmt="0x00 [User]" />
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 769085365 CAkActionPlay
+<object name="CAkActionPlay" index="2178">
+				<field offset="458335" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="458336" type="u32" name="dwSectionSize" value="27" valuefmt="0x1B" />
+				<field offset="458340" type="sid" name="ulID" value="769085365" />
+				<field offset="458344" type="u16" name="ulActionType" value="1027" valuefmt="0x0403 [Play]" />
+				<object name="ActionInitialValues">
+					<field offset="458346" type="tid" name="idExt" value="568506649" />
+					<field offset="458350" type="u8" name="idExt_4" value="0" valuefmt="0x00">
+						<field type="bit0" name="bIsBus" value="0" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="458351" type="u8" name="cProps" value="1" />
+						<list name="pProps" count="1">
+							<object name="AkPropBundle" index="0">
+								<field offset="458352" type="u8" name="pID" value="58" valuefmt="0x3A [DelayTime]" />
+								<field offset="458353" type="uni" name="pValue" value="100" />
+							</object>
+						</list>
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="458357" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="PlayActionParams">
+						<field offset="458358" type="u8" name="byBitVector" value="4" valuefmt="0x04">
+							<field type="bit0" name="eFadeCurve" value="4" valuefmt="4 [Linear]" />
+						</field>
+						<field offset="458359" type="tid" name="bankID" value="2473641889" hashname="sb_music_logic" guidname="sb_music_logic" path="sb_music_logic.bnk" />
+						<field offset="458363" type="u32" name="bankType" value="0" valuefmt="0x00 [User]" />
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 453830550 CAkActionPlay
+<object name="CAkActionPlay" index="2179">
+				<field offset="458367" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="458368" type="u32" name="dwSectionSize" value="27" valuefmt="0x1B" />
+				<field offset="458372" type="sid" name="ulID" value="453830550" />
+				<field offset="458376" type="u16" name="ulActionType" value="1027" valuefmt="0x0403 [Play]" />
+				<object name="ActionInitialValues">
+					<field offset="458378" type="tid" name="idExt" value="337896570" />
+					<field offset="458382" type="u8" name="idExt_4" value="0" valuefmt="0x00">
+						<field type="bit0" name="bIsBus" value="0" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="458383" type="u8" name="cProps" value="1" />
+						<list name="pProps" count="1">
+							<object name="AkPropBundle" index="0">
+								<field offset="458384" type="u8" name="pID" value="58" valuefmt="0x3A [DelayTime]" />
+								<field offset="458385" type="uni" name="pValue" value="200" />
+							</object>
+						</list>
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="458389" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="PlayActionParams">
+						<field offset="458390" type="u8" name="byBitVector" value="4" valuefmt="0x04">
+							<field type="bit0" name="eFadeCurve" value="4" valuefmt="4 [Linear]" />
+						</field>
+						<field offset="458391" type="tid" name="bankID" value="2473641889" hashname="sb_music_logic" guidname="sb_music_logic" path="sb_music_logic.bnk" />
+						<field offset="458395" type="u32" name="bankType" value="0" valuefmt="0x00 [User]" />
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 796722881 CAkActionSetState
+<object name="CAkActionSetState" index="2180">
+				<field offset="458399" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="458400" type="u32" name="dwSectionSize" value="21" valuefmt="0x15" />
+				<field offset="458404" type="sid" name="ulID" value="796722881" />
+				<field offset="458408" type="u16" name="ulActionType" value="4612" valuefmt="0x1204 [SetState]" />
+				<object name="ActionInitialValues">
+					<field offset="458410" type="tid" name="idExt" value="2452206122" hashname="false" guidname="false" />
+					<field offset="458414" type="u8" name="idExt_4" value="0" valuefmt="0x00">
+						<field type="bit0" name="bIsBus" value="0" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="458415" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="458416" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="StateActionParams">
+						<field offset="458417" type="tid" name="ulStateGroupID" value="13097112" hashname="mus_culture_track_start" guidname="mus_culture_track_start" objpath="\Music\mus_culture_track_start" />
+						<field offset="458421" type="tid" name="ulTargetStateID" value="2452206122" hashname="false" guidname="false" />
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 131448745 CAkActionPlayEvent
+<object name="CAkActionPlayEvent" index="2147">
+				<field offset="457582" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="457583" type="u32" name="dwSectionSize" value="13" valuefmt="0x0D" />
+				<field offset="457587" type="sid" name="ulID" value="131448745" />
+				<field offset="457591" type="u16" name="ulActionType" value="8451" valuefmt="0x2103 [PlayEvent]" />
+				<object name="ActionInitialValues">
+					<field offset="457593" type="tid" name="idExt" value="3561993834" hashname="mus_player_next_all" guidname="mus_player_next_all" objpath="\ev_music\transport_controls\mus_player_next_all" />
+					<field offset="457597" type="u8" name="idExt_4" value="0" valuefmt="0x00">
+						<field type="bit0" name="bIsBus" value="0" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="457598" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="457599" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+				</object>
+			</object>
+			
+
+OBJECT 569466241 CAkActionStop
+<object name="CAkActionStop" index="2192">
+				<field offset="458729" type="u8" name="eHircType" value="3" valuefmt="0x03 [Action]" />
+				<field offset="458730" type="u32" name="dwSectionSize" value="21" valuefmt="0x15" />
+				<field offset="458734" type="sid" name="ulID" value="569466241" />
+				<field offset="458738" type="u16" name="ulActionType" value="258" valuefmt="0x0102 [Stop_E]" />
+				<object name="ActionInitialValues">
+					<field offset="458740" type="tid" name="idExt" value="3991942870" hashname="Music" guidname="Music" />
+					<field offset="458744" type="u8" name="idExt_4" value="1" valuefmt="0x01">
+						<field type="bit0" name="bIsBus" value="1" />
+					</field>
+					<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+						<field offset="458745" type="u8" name="cProps" value="1" />
+						<list name="pProps" count="1">
+							<object name="AkPropBundle" index="0">
+								<field offset="458746" type="u8" name="pID" value="59" valuefmt="0x3B [TransitionTime]" />
+								<field offset="458747" type="uni" name="pValue" value="200" />
+							</object>
+						</list>
+					</object>
+					<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+						<field offset="458751" type="u8" name="cProps" value="0" />
+						<list name="pProps" count="0" />
+					</object>
+					<object name="ActiveActionParams">
+						<field offset="458752" type="u8" name="byBitVector" value="4" valuefmt="0x04">
+							<field type="bit0" name="eFadeCurve" value="4" valuefmt="4 [Linear]" />
+						</field>
+						<object name="StopActionSpecificParams">
+							<field offset="458753" type="u8" name="byBitVector" value="6" valuefmt="0x06">
+								<field type="bit1" name="bApplyToStateTransitions" value="1" />
+								<field type="bit2" name="bApplyToDynamicSequence" value="1" />
+							</field>
+						</object>
+						<object name="ExceptParams">
+							<field offset="458754" type="var" name="ulExceptionListSize" value="0" />
+							<list name="listElementException" count="0" />
+						</object>
+					</object>
+				</object>
+			</object>
+			

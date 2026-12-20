@@ -1,0 +1,632 @@
+
+OBJECT 995813412 CAkMusicRanSeqCntr
+<object name="CAkMusicRanSeqCntr" index="1735">
+				<field offset="446232" type="u8" name="eHircType" value="13" valuefmt="0x0D [Music Random Sequence]" />
+				<field offset="446233" type="u32" name="dwSectionSize" value="1089" valuefmt="0x441" />
+				<field offset="446237" type="sid" name="ulID" value="995813412" />
+				<object name="MusicRanSeqCntrInitialValues">
+					<object name="MusicTransNodeParams">
+						<object name="MusicNodeParams">
+							<field offset="446241" type="u8" name="uFlags" value="6" valuefmt="0x06">
+								<field type="bit1" name="bOverrideParentMidiTempo" value="1" />
+								<field type="bit2" name="bOverrideParentMidiTarget" value="1" />
+								<field type="bit3" name="bMidiTargetTypeBus" value="0" />
+							</field>
+							<object name="NodeBaseParams">
+								<object name="NodeInitialFxParams">
+									<field offset="446242" type="u8" name="bIsOverrideParentFX" value="0" valuefmt="0x00" />
+									<field offset="446243" type="u8" name="uNumFx" value="0" />
+								</object>
+								<field offset="446244" type="u8" name="bIsOverrideParentMetadata" value="0" valuefmt="0x00" />
+								<field offset="446245" type="u8" name="uNumFx" value="0" />
+								<field offset="446246" type="tid" name="OverrideBusId" value="1397326711" hashname="setPiece_singleTrack" guidname="setPiece_singleTrack" />
+								<field offset="446250" type="tid" name="DirectParentID" value="0" />
+								<field offset="446254" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+									<field type="bit0" name="bPriorityOverrideParent" value="0" />
+									<field type="bit1" name="bPriorityApplyDistFactor" value="0" />
+									<field type="bit2" name="bOverrideMidiEventsBehavior" value="0" />
+									<field type="bit3" name="bOverrideMidiNoteTracking" value="0" />
+									<field type="bit4" name="bEnableMidiNoteTracking" value="0" />
+									<field type="bit5" name="bIsMidiBreakLoopOnNoteOff" value="0" />
+								</field>
+								<object name="NodeInitialParams">
+									<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+										<field offset="446255" type="u8" name="cProps" value="1" />
+										<list name="pProps" count="1">
+											<object name="AkPropBundle" index="0">
+												<field offset="446256" type="u8" name="pID" value="6" valuefmt="0x06 [Priority]" />
+												<field offset="446257" type="uni" name="pValue" value="100.0" />
+											</object>
+										</list>
+									</object>
+									<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+										<field offset="446261" type="u8" name="cProps" value="0" />
+										<list name="pProps" count="0" />
+									</object>
+								</object>
+								<object name="PositioningParams">
+									<field offset="446262" type="u8" name="uBitsPositioning" value="3" valuefmt="0x03">
+										<field type="bit0" name="bPositioningInfoOverrideParent" value="1" />
+										<field type="bit1" name="bHasListenerRelativeRouting" value="1" />
+										<field type="bit2" name="ePannerType" value="0" valuefmt="0 [DirectSpeakerAssignment]" />
+										<field type="bit5" name="e3DPositionType" value="0" valuefmt="0 [Emitter]" />
+									</field>
+									<field offset="446263" type="u8" name="uBits3d" value="8" valuefmt="0x08">
+										<field type="bit0" name="eSpatializationMode" value="0" valuefmt="0 [None]" />
+										<field type="bit3" name="bEnableAttenuation" value="1" />
+										<field type="bit4" name="bHoldEmitterPosAndOrient" value="0" />
+										<field type="bit5" name="bHoldListenerOrient" value="0" />
+										<field type="bit6" name="bIsLooping" value="0" />
+										<field type="bit7" name="bEnableDiffraction" value="0" />
+									</field>
+								</object>
+								<object name="AuxParams">
+									<field offset="446264" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+										<field type="bit2" name="bOverrideUserAuxSends" value="0" />
+										<field type="bit3" name="bHasAux" value="0" />
+										<field type="bit4" name="bOverrideReflectionsAuxBus" value="0" />
+									</field>
+									<field offset="446265" type="tid" name="reflectionsAuxBus" value="0" />
+								</object>
+								<object name="AdvSettingsParams">
+									<field offset="446269" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+										<field type="bit0" name="bKillNewest" value="0" />
+										<field type="bit1" name="bUseVirtualBehavior" value="0" />
+										<field type="bit3" name="bIgnoreParentMaxNumInst" value="0" />
+										<field type="bit4" name="bIsVVoicesOptOverrideParent" value="0" />
+									</field>
+									<field offset="446270" type="u8" name="eVirtualQueueBehavior" value="1" valuefmt="0x01 [FromElapsedTime]" />
+									<field offset="446271" type="u16" name="u16MaxNumInstance" value="0" />
+									<field offset="446273" type="u8" name="eBelowThresholdBehavior" value="0" valuefmt="0x00 [ContinueToPlay]" />
+									<field offset="446274" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+										<field type="bit0" name="bOverrideHdrEnvelope" value="0" />
+										<field type="bit1" name="bOverrideAnalysis" value="0" />
+										<field type="bit2" name="bNormalizeLoudness" value="0" />
+										<field type="bit3" name="bEnableEnvelope" value="0" />
+									</field>
+								</object>
+								<object name="StateChunk">
+									<field offset="446275" type="var" name="ulNumStateProps" value="0" />
+									<list name="stateProps" count="0" />
+									<field offset="446276" type="var" name="ulNumStateGroups" value="0" />
+									<list name="pStateChunks" count="0" />
+								</object>
+								<object name="InitialRTPC">
+									<field offset="446277" type="u16" name="uNumCurves" value="0" />
+									<list name="pRTPCMgr" count="0" />
+								</object>
+							</object>
+							<object name="Children">
+								<field offset="446279" type="u32" name="ulNumChilds" value="26" />
+								<field offset="446283" type="tid" name="ulChildID" value="44209411" />
+								<field offset="446287" type="tid" name="ulChildID" value="99905245" />
+								<field offset="446291" type="tid" name="ulChildID" value="113022285" />
+								<field offset="446295" type="tid" name="ulChildID" value="113853461" />
+								<field offset="446299" type="tid" name="ulChildID" value="144170773" />
+								<field offset="446303" type="tid" name="ulChildID" value="184533872" />
+								<field offset="446307" type="tid" name="ulChildID" value="199880688" />
+								<field offset="446311" type="tid" name="ulChildID" value="210277677" />
+								<field offset="446315" type="tid" name="ulChildID" value="239434660" />
+								<field offset="446319" type="tid" name="ulChildID" value="291499929" />
+								<field offset="446323" type="tid" name="ulChildID" value="300344942" />
+								<field offset="446327" type="tid" name="ulChildID" value="310959325" />
+								<field offset="446331" type="tid" name="ulChildID" value="376787495" />
+								<field offset="446335" type="tid" name="ulChildID" value="436409961" />
+								<field offset="446339" type="tid" name="ulChildID" value="465094503" />
+								<field offset="446343" type="tid" name="ulChildID" value="508667319" />
+								<field offset="446347" type="tid" name="ulChildID" value="571235967" />
+								<field offset="446351" type="tid" name="ulChildID" value="618672468" />
+								<field offset="446355" type="tid" name="ulChildID" value="631772846" />
+								<field offset="446359" type="tid" name="ulChildID" value="663064622" />
+								<field offset="446363" type="tid" name="ulChildID" value="743310405" />
+								<field offset="446367" type="tid" name="ulChildID" value="754926882" />
+								<field offset="446371" type="tid" name="ulChildID" value="767562773" />
+								<field offset="446375" type="tid" name="ulChildID" value="940303211" />
+								<field offset="446379" type="tid" name="ulChildID" value="1030735942" />
+								<field offset="446383" type="tid" name="ulChildID" value="1052937988" />
+							</object>
+							<object name="AkMeterInfo">
+								<field offset="446387" type="d64" name="fGridPeriod" value="8000.0" />
+								<field offset="446395" type="d64" name="fGridOffset" value="0.0" />
+								<field offset="446403" type="f32" name="fTempo" value="120.0" />
+								<field offset="446407" type="u8" name="uTimeSigNumBeatsBar" value="4" />
+								<field offset="446408" type="u8" name="uTimeSigBeatValue" value="4" />
+							</object>
+							<field offset="446409" type="u8" name="bMeterInfoFlag" value="1" valuefmt="0x01" />
+							<field offset="446410" type="u32" name="NumStingers" value="0" />
+							<list name="pStingers" count="0" />
+						</object>
+						<field offset="446414" type="u32" name="numRules" value="1" />
+						<list name="pRules" count="1">
+							<object name="AkMusicTransitionRule" index="0">
+								<field offset="446418" type="u32" name="uNumSrc" value="1" />
+								<field offset="446422" type="tid" name="srcID" value="-1" />
+								<field offset="446426" type="u32" name="uNumDst" value="1" />
+								<field offset="446430" type="tid" name="dstID" value="-1" />
+								<object name="AkMusicTransSrcRule">
+									<field offset="446434" type="s32" name="transitionTime" value="100" />
+									<field offset="446438" type="u32" name="eFadeCurve" value="1" valuefmt="0x01 [Sine]" />
+									<field offset="446442" type="s32" name="iFadeOffset" value="100" />
+									<field offset="446446" type="u32" name="eSyncType" value="7" valuefmt="0x07 [ExitMarker]" />
+									<field offset="446450" type="u32" name="uCueFilterHash" value="0" />
+									<field offset="446454" type="u8" name="bPlayPostExit" value="1" valuefmt="0x01" />
+								</object>
+								<object name="AkMusicTransDstRule">
+									<field offset="446455" type="s32" name="transitionTime" value="100" />
+									<field offset="446459" type="u32" name="eFadeCurve" value="1" valuefmt="0x01 [Sine]" />
+									<field offset="446463" type="s32" name="iFadeOffset" value="0" />
+									<field offset="446467" type="u32" name="uCueFilterHash" value="0" />
+									<field offset="446471" type="tid" name="uJumpToID" value="0" />
+									<field offset="446475" type="u16" name="eJumpToType" value="3" valuefmt="0x03 [NextSegment]" />
+									<field offset="446477" type="u16" name="eEntryType" value="0" valuefmt="0x00 [EntryMarker]" />
+									<field offset="446479" type="u8" name="bPlayPreEntry" value="1" valuefmt="0x01" />
+									<field offset="446480" type="u8" name="bDestMatchSourceCueName" value="0" valuefmt="0x00" />
+								</object>
+								<field offset="446481" type="u8" name="AllocTransObjectFlag" value="0" valuefmt="0x00" />
+							</object>
+						</list>
+					</object>
+					<field offset="446482" type="u32" name="numPlaylistItems" value="28" />
+					<list name="pPlayList" count="1">
+						<object name="AkMusicRanSeqPlaylistItem" index="0">
+							<field offset="446486" type="tid" name="SegmentID" value="0" />
+							<field offset="446490" type="sid" name="playlistItemID" value="908556830" />
+							<field offset="446494" type="u32" name="NumChildren" value="2" />
+							<field offset="446498" type="u32" name="eRSType" value="0" valuefmt="0x00 [ContinuousSequence]" />
+							<field offset="446502" type="s16" name="Loop" value="0" />
+							<field offset="446504" type="s16" name="LoopMin" value="0" />
+							<field offset="446506" type="s16" name="LoopMax" value="0" />
+							<field offset="446508" type="u32" name="Weight" value="50000" />
+							<field offset="446512" type="u16" name="wAvoidRepeatCount" value="24" />
+							<field offset="446514" type="u8" name="bIsUsingWeight" value="1" valuefmt="0x01" />
+							<field offset="446515" type="u8" name="bIsShuffle" value="1" valuefmt="0x01" />
+							<list name="pPlayList" count="2">
+								<object name="AkMusicRanSeqPlaylistItem" index="0">
+									<field offset="446516" type="tid" name="SegmentID" value="0" />
+									<field offset="446520" type="sid" name="playlistItemID" value="696816334" />
+									<field offset="446524" type="u32" name="NumChildren" value="25" />
+									<field offset="446528" type="u32" name="eRSType" value="3" valuefmt="0x03 [StepRandom]" />
+									<field offset="446532" type="s16" name="Loop" value="1" />
+									<field offset="446534" type="s16" name="LoopMin" value="0" />
+									<field offset="446536" type="s16" name="LoopMax" value="0" />
+									<field offset="446538" type="u32" name="Weight" value="50000" />
+									<field offset="446542" type="u16" name="wAvoidRepeatCount" value="24" />
+									<field offset="446544" type="u8" name="bIsUsingWeight" value="1" valuefmt="0x01" />
+									<field offset="446545" type="u8" name="bIsShuffle" value="0" valuefmt="0x00" />
+									<list name="pPlayList" count="25">
+										<object name="AkMusicRanSeqPlaylistItem" index="0">
+											<field offset="446546" type="tid" name="SegmentID" value="631772846" />
+											<field offset="446550" type="sid" name="playlistItemID" value="897898750" />
+											<field offset="446554" type="u32" name="NumChildren" value="0" />
+											<field offset="446558" type="u32" name="eRSType" value="-1" valuefmt="-1 [None]" />
+											<field offset="446562" type="s16" name="Loop" value="1" />
+											<field offset="446564" type="s16" name="LoopMin" value="0" />
+											<field offset="446566" type="s16" name="LoopMax" value="0" />
+											<field offset="446568" type="u32" name="Weight" value="50000" />
+											<field offset="446572" type="u16" name="wAvoidRepeatCount" value="0" />
+											<field offset="446574" type="u8" name="bIsUsingWeight" value="0" valuefmt="0x00" />
+											<field offset="446575" type="u8" name="bIsShuffle" value="0" valuefmt="0x00" />
+											<list name="pPlayList" count="0" />
+										</object>
+										<object name="AkMusicRanSeqPlaylistItem" index="1">
+											<field offset="446576" type="tid" name="SegmentID" value="618672468" />
+											<field offset="446580" type="sid" name="playlistItemID" value="483200305" />
+											<field offset="446584" type="u32" name="NumChildren" value="0" />
+											<field offset="446588" type="u32" name="eRSType" value="-1" valuefmt="-1 [None]" />
+											<field offset="446592" type="s16" name="Loop" value="1" />
+											<field offset="446594" type="s16" name="LoopMin" value="0" />
+											<field offset="446596" type="s16" name="LoopMax" value="0" />
+											<field offset="446598" type="u32" name="Weight" value="50000" />
+											<field offset="446602" type="u16" name="wAvoidRepeatCount" value="0" />
+											<field offset="446604" type="u8" name="bIsUsingWeight" value="0" valuefmt="0x00" />
+											<field offset="446605" type="u8" name="bIsShuffle" value="0" valuefmt="0x00" />
+											<list name="pPlayList" count="0" />
+										</object>
+										<object name="AkMusicRanSeqPlaylistItem" index="2">
+											<field offset="446606" type="tid" name="SegmentID" value="310959325" />
+											<field offset="446610" type="sid" name="playlistItemID" value="919198425" />
+											<field offset="446614" type="u32" name="NumChildren" value="0" />
+											<field offset="446618" type="u32" name="eRSType" value="-1" valuefmt="-1 [None]" />
+											<field offset="446622" type="s16" name="Loop" value="1" />
+											<field offset="446624" type="s16" name="LoopMin" value="0" />
+											<field offset="446626" type="s16" name="LoopMax" value="0" />
+											<field offset="446628" type="u32" name="Weight" value="50000" />
+											<field offset="446632" type="u16" name="wAvoidRepeatCount" value="0" />
+											<field offset="446634" type="u8" name="bIsUsingWeight" value="0" valuefmt="0x00" />
+											<field offset="446635" type="u8" name="bIsShuffle" value="0" valuefmt="0x00" />
+											<list name="pPlayList" count="0" />
+										</object>
+										<object name="AkMusicRanSeqPlaylistItem" index="3">
+											<field offset="446636" type="tid" name="SegmentID" value="465094503" />
+											<field offset="446640" type="sid" name="playlistItemID" value="419430699" />
+											<field offset="446644" type="u32" name="NumChildren" value="0" />
+											<field offset="446648" type="u32" name="eRSType" value="-1" valuefmt="-1 [None]" />
+											<field offset="446652" type="s16" name="Loop" value="1" />
+											<field offset="446654" type="s16" name="LoopMin" value="0" />
+											<field offset="446656" type="s16" name="LoopMax" value="0" />
+											<field offset="446658" type="u32" name="Weight" value="50000" />
+											<field offset="446662" type="u16" name="wAvoidRepeatCount" value="0" />
+											<field offset="446664" type="u8" name="bIsUsingWeight" value="0" valuefmt="0x00" />
+											<field offset="446665" type="u8" name="bIsShuffle" value="0" valuefmt="0x00" />
+											<list name="pPlayList" count="0" />
+										</object>
+										<object name="AkMusicRanSeqPlaylistItem" index="4">
+											<field offset="446666" type="tid" name="SegmentID" value="44209411" />
+											<field offset="446670" type="sid" name="playlistItemID" value="949637647" />
+											<field offset="446674" type="u32" name="NumChildren" value="0" />
+											<field offset="446678" type="u32" name="eRSType" value="-1" valuefmt="-1 [None]" />
+											<field offset="446682" type="s16" name="Loop" value="1" />
+											<field offset="446684" type="s16" name="LoopMin" value="0" />
+											<field offset="446686" type="s16" name="LoopMax" value="0" />
+											<field offset="446688" type="u32" name="Weight" value="50000" />
+											<field offset="446692" type="u16" name="wAvoidRepeatCount" value="0" />
+											<field offset="446694" type="u8" name="bIsUsingWeight" value="0" valuefmt="0x00" />
+											<field offset="446695" type="u8" name="bIsShuffle" value="0" valuefmt="0x00" />
+											<list name="pPlayList" count="0" />
+										</object>
+										<object name="AkMusicRanSeqPlaylistItem" index="5">
+											<field offset="446696" type="tid" name="SegmentID" value="144170773" />
+											<field offset="446700" type="sid" name="playlistItemID" value="591498710" />
+											<field offset="446704" type="u32" name="NumChildren" value="0" />
+											<field offset="446708" type="u32" name="eRSType" value="-1" valuefmt="-1 [None]" />
+											<field offset="446712" type="s16" name="Loop" value="1" />
+											<field offset="446714" type="s16" name="LoopMin" value="0" />
+											<field offset="446716" type="s16" name="LoopMax" value="0" />
+											<field offset="446718" type="u32" name="Weight" value="50000" />
+											<field offset="446722" type="u16" name="wAvoidRepeatCount" value="0" />
+											<field offset="446724" type="u8" name="bIsUsingWeight" value="0" valuefmt="0x00" />
+											<field offset="446725" type="u8" name="bIsShuffle" value="0" valuefmt="0x00" />
+											<list name="pPlayList" count="0" />
+										</object>
+										<object name="AkMusicRanSeqPlaylistItem" index="6">
+											<field offset="446726" type="tid" name="SegmentID" value="508667319" />
+											<field offset="446730" type="sid" name="playlistItemID" value="598628611" />
+											<field offset="446734" type="u32" name="NumChildren" value="0" />
+											<field offset="446738" type="u32" name="eRSType" value="-1" valuefmt="-1 [None]" />
+											<field offset="446742" type="s16" name="Loop" value="1" />
+											<field offset="446744" type="s16" name="LoopMin" value="0" />
+											<field offset="446746" type="s16" name="LoopMax" value="0" />
+											<field offset="446748" type="u32" name="Weight" value="50000" />
+											<field offset="446752" type="u16" name="wAvoidRepeatCount" value="0" />
+											<field offset="446754" type="u8" name="bIsUsingWeight" value="0" valuefmt="0x00" />
+											<field offset="446755" type="u8" name="bIsShuffle" value="0" valuefmt="0x00" />
+											<list name="pPlayList" count="0" />
+										</object>
+										<object name="AkMusicRanSeqPlaylistItem" index="7">
+											<field offset="446756" type="tid" name="SegmentID" value="199880688" />
+											<field offset="446760" type="sid" name="playlistItemID" value="71001920" />
+											<field offset="446764" type="u32" name="NumChildren" value="0" />
+											<field offset="446768" type="u32" name="eRSType" value="-1" valuefmt="-1 [None]" />
+											<field offset="446772" type="s16" name="Loop" value="1" />
+											<field offset="446774" type="s16" name="LoopMin" value="0" />
+											<field offset="446776" type="s16" name="LoopMax" value="0" />
+											<field offset="446778" type="u32" name="Weight" value="50000" />
+											<field offset="446782" type="u16" name="wAvoidRepeatCount" value="0" />
+											<field offset="446784" type="u8" name="bIsUsingWeight" value="0" valuefmt="0x00" />
+											<field offset="446785" type="u8" name="bIsShuffle" value="0" valuefmt="0x00" />
+											<list name="pPlayList" count="0" />
+										</object>
+										<object name="AkMusicRanSeqPlaylistItem" index="8">
+											<field offset="446786" type="tid" name="SegmentID" value="300344942" />
+											<field offset="446790" type="sid" name="playlistItemID" value="267376314" />
+											<field offset="446794" type="u32" name="NumChildren" value="0" />
+											<field offset="446798" type="u32" name="eRSType" value="-1" valuefmt="-1 [None]" />
+											<field offset="446802" type="s16" name="Loop" value="1" />
+											<field offset="446804" type="s16" name="LoopMin" value="0" />
+											<field offset="446806" type="s16" name="LoopMax" value="0" />
+											<field offset="446808" type="u32" name="Weight" value="50000" />
+											<field offset="446812" type="u16" name="wAvoidRepeatCount" value="0" />
+											<field offset="446814" type="u8" name="bIsUsingWeight" value="0" valuefmt="0x00" />
+											<field offset="446815" type="u8" name="bIsShuffle" value="0" valuefmt="0x00" />
+											<list name="pPlayList" count="0" />
+										</object>
+										<object name="AkMusicRanSeqPlaylistItem" index="9">
+											<field offset="446816" type="tid" name="SegmentID" value="291499929" />
+											<field offset="446820" type="sid" name="playlistItemID" value="666239145" />
+											<field offset="446824" type="u32" name="NumChildren" value="0" />
+											<field offset="446828" type="u32" name="eRSType" value="-1" valuefmt="-1 [None]" />
+											<field offset="446832" type="s16" name="Loop" value="1" />
+											<field offset="446834" type="s16" name="LoopMin" value="0" />
+											<field offset="446836" type="s16" name="LoopMax" value="0" />
+											<field offset="446838" type="u32" name="Weight" value="50000" />
+											<field offset="446842" type="u16" name="wAvoidRepeatCount" value="0" />
+											<field offset="446844" type="u8" name="bIsUsingWeight" value="0" valuefmt="0x00" />
+											<field offset="446845" type="u8" name="bIsShuffle" value="0" valuefmt="0x00" />
+											<list name="pPlayList" count="0" />
+										</object>
+										<object name="AkMusicRanSeqPlaylistItem" index="10">
+											<field offset="446846" type="tid" name="SegmentID" value="210277677" />
+											<field offset="446850" type="sid" name="playlistItemID" value="65404490" />
+											<field offset="446854" type="u32" name="NumChildren" value="0" />
+											<field offset="446858" type="u32" name="eRSType" value="-1" valuefmt="-1 [None]" />
+											<field offset="446862" type="s16" name="Loop" value="1" />
+											<field offset="446864" type="s16" name="LoopMin" value="0" />
+											<field offset="446866" type="s16" name="LoopMax" value="0" />
+											<field offset="446868" type="u32" name="Weight" value="50000" />
+											<field offset="446872" type="u16" name="wAvoidRepeatCount" value="0" />
+											<field offset="446874" type="u8" name="bIsUsingWeight" value="0" valuefmt="0x00"
+
+OBJECT 481652823 CAkEvent
+<object name="CAkEvent" index="1792">
+				<field offset="448709" type="u8" name="eHircType" value="4" valuefmt="0x04 [Event]" />
+				<field offset="448710" type="u32" name="dwSectionSize" value="36" valuefmt="0x24" />
+				<field offset="448714" type="sid" name="ulID" value="481652823" hashname="mus_system_start" guidname="mus_system_start" objpath="\ev_music\playback_functions\mus_system_start" />
+				<object name="EventInitialValues">
+					<field offset="448718" type="u8" name="gap20_0" value="0" valuefmt="0x00" />
+					<field offset="448719" type="u16" name="instanceLimit" value="0" />
+					<field offset="448721" type="f32" name="cooldownTime" value="0.0" />
+					<field offset="448725" type="var" name="ulActionListSize" value="6" />
+					<list name="actions" count="6">
+						<object name="Action" index="0">
+							<field offset="448726" type="tid" name="ulActionID" value="62959302" />
+						</object>
+						<object name="Action" index="1">
+							<field offset="448730" type="tid" name="ulActionID" value="826621600" />
+						</object>
+						<object name="Action" index="2">
+							<field offset="448734" type="tid" name="ulActionID" value="749926248" />
+						</object>
+						<object name="Action" index="3">
+							<field offset="448738" type="tid" name="ulActionID" value="497962460" />
+						</object>
+						<object name="Action" index="4">
+							<field offset="448742" type="tid" name="ulActionID" value="748517395" />
+						</object>
+						<object name="Action" index="5">
+							<field offset="448746" type="tid" name="ulActionID" value="181139087" />
+						</object>
+					</list>
+				</object>
+			</object>
+			
+
+OBJECT 44209411 CAkMusicSegment
+<object name="CAkMusicSegment" index="1681">
+				<field offset="438388" type="u8" name="eHircType" value="10" valuefmt="0x0A [Music Segment]" />
+				<field offset="438389" type="u32" name="dwSectionSize" value="109" valuefmt="0x6D" />
+				<field offset="438393" type="sid" name="ulID" value="44209411" />
+				<object name="MusicSegmentInitialValues">
+					<object name="MusicNodeParams">
+						<field offset="438397" type="u8" name="uFlags" value="0" valuefmt="0x00">
+							<field type="bit1" name="bOverrideParentMidiTempo" value="0" />
+							<field type="bit2" name="bOverrideParentMidiTarget" value="0" />
+							<field type="bit3" name="bMidiTargetTypeBus" value="0" />
+						</field>
+						<object name="NodeBaseParams">
+							<object name="NodeInitialFxParams">
+								<field offset="438398" type="u8" name="bIsOverrideParentFX" value="0" valuefmt="0x00" />
+								<field offset="438399" type="u8" name="uNumFx" value="0" />
+							</object>
+							<field offset="438400" type="u8" name="bIsOverrideParentMetadata" value="0" valuefmt="0x00" />
+							<field offset="438401" type="u8" name="uNumFx" value="0" />
+							<field offset="438402" type="tid" name="OverrideBusId" value="0" />
+							<field offset="438406" type="tid" name="DirectParentID" value="995813412" />
+							<field offset="438410" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+								<field type="bit0" name="bPriorityOverrideParent" value="0" />
+								<field type="bit1" name="bPriorityApplyDistFactor" value="0" />
+								<field type="bit2" name="bOverrideMidiEventsBehavior" value="0" />
+								<field type="bit3" name="bOverrideMidiNoteTracking" value="0" />
+								<field type="bit4" name="bEnableMidiNoteTracking" value="0" />
+								<field type="bit5" name="bIsMidiBreakLoopOnNoteOff" value="0" />
+							</field>
+							<object name="NodeInitialParams">
+								<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+									<field offset="438411" type="u8" name="cProps" value="0" />
+									<list name="pProps" count="0" />
+								</object>
+								<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+									<field offset="438412" type="u8" name="cProps" value="0" />
+									<list name="pProps" count="0" />
+								</object>
+							</object>
+							<object name="PositioningParams">
+								<field offset="438413" type="u8" name="uBitsPositioning" value="0" valuefmt="0x00">
+									<field type="bit0" name="bPositioningInfoOverrideParent" value="0" />
+									<field type="bit1" name="bHasListenerRelativeRouting" value="0" />
+									<field type="bit2" name="ePannerType" value="0" valuefmt="0 [DirectSpeakerAssignment]" />
+									<field type="bit5" name="e3DPositionType" value="0" valuefmt="0 [Emitter]" />
+								</field>
+							</object>
+							<object name="AuxParams">
+								<field offset="438414" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+									<field type="bit2" name="bOverrideUserAuxSends" value="0" />
+									<field type="bit3" name="bHasAux" value="0" />
+									<field type="bit4" name="bOverrideReflectionsAuxBus" value="0" />
+								</field>
+								<field offset="438415" type="tid" name="reflectionsAuxBus" value="0" />
+							</object>
+							<object name="AdvSettingsParams">
+								<field offset="438419" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+									<field type="bit0" name="bKillNewest" value="0" />
+									<field type="bit1" name="bUseVirtualBehavior" value="0" />
+									<field type="bit3" name="bIgnoreParentMaxNumInst" value="0" />
+									<field type="bit4" name="bIsVVoicesOptOverrideParent" value="0" />
+								</field>
+								<field offset="438420" type="u8" name="eVirtualQueueBehavior" value="1" valuefmt="0x01 [FromElapsedTime]" />
+								<field offset="438421" type="u16" name="u16MaxNumInstance" value="0" />
+								<field offset="438423" type="u8" name="eBelowThresholdBehavior" value="0" valuefmt="0x00 [ContinueToPlay]" />
+								<field offset="438424" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+									<field type="bit0" name="bOverrideHdrEnvelope" value="0" />
+									<field type="bit1" name="bOverrideAnalysis" value="0" />
+									<field type="bit2" name="bNormalizeLoudness" value="0" />
+									<field type="bit3" name="bEnableEnvelope" value="0" />
+								</field>
+							</object>
+							<object name="StateChunk">
+								<field offset="438425" type="var" name="ulNumStateProps" value="0" />
+								<list name="stateProps" count="0" />
+								<field offset="438426" type="var" name="ulNumStateGroups" value="0" />
+								<list name="pStateChunks" count="0" />
+							</object>
+							<object name="InitialRTPC">
+								<field offset="438427" type="u16" name="uNumCurves" value="0" />
+								<list name="pRTPCMgr" count="0" />
+							</object>
+						</object>
+						<object name="Children">
+							<field offset="438429" type="u32" name="ulNumChilds" value="1" />
+							<field offset="438433" type="tid" name="ulChildID" value="605547846" />
+						</object>
+						<object name="AkMeterInfo">
+							<field offset="438437" type="d64" name="fGridPeriod" value="1000.0" />
+							<field offset="438445" type="d64" name="fGridOffset" value="0.0" />
+							<field offset="438453" type="f32" name="fTempo" value="120.0" />
+							<field offset="438457" type="u8" name="uTimeSigNumBeatsBar" value="4" />
+							<field offset="438458" type="u8" name="uTimeSigBeatValue" value="4" />
+						</object>
+						<field offset="438459" type="u8" name="bMeterInfoFlag" value="0" valuefmt="0x00" />
+						<field offset="438460" type="u32" name="NumStingers" value="0" />
+						<list name="pStingers" count="0" />
+					</object>
+					<field offset="438464" type="d64" name="fDuration" value="217481.655328798" />
+					<field offset="438472" type="u32" name="ulNumMarkers" value="2" />
+					<list name="pArrayMarkers" count="2">
+						<object name="AkMusicMarkerWwise" index="0">
+							<field offset="438476" type="tid" name="id" value="43573010" />
+							<field offset="438480" type="d64" name="fPosition" value="0.0" />
+							<field offset="438488" type="stz" name="pMarkerName" value="" />
+						</object>
+						<object name="AkMusicMarkerWwise" index="1">
+							<field offset="438489" type="tid" name="id" value="1539036744" />
+							<field offset="438493" type="d64" name="fPosition" value="217481.655328798" />
+							<field offset="438501" type="stz" name="pMarkerName" value="" />
+						</object>
+					</list>
+				</object>
+			</object>
+			
+
+OBJECT 605547846 CAkMusicTrack
+<object name="CAkMusicTrack" index="1680">
+				<field offset="438212" type="u8" name="eHircType" value="11" valuefmt="0x0B [Music Track]" />
+				<field offset="438213" type="u32" name="dwSectionSize" value="171" valuefmt="0xAB" />
+				<field offset="438217" type="sid" name="ulID" value="605547846" />
+				<object name="MusicTrackInitialValues">
+					<field offset="438221" type="u32" name="numSources" value="1" />
+					<list name="pSource" count="1">
+						<object name="AkBankSourceData" index="0">
+							<field offset="438225" type="u32" name="ulPluginID" value="262145" valuefmt="0x00040001 [VORBIS]">
+								<field type="u16" name="type" value="1" valuefmt="0x01 [Codec]" />
+								<field type="u16" name="company" value="0" valuefmt="0x00 [Audiokinetic]" />
+							</field>
+							<field offset="438229" type="u8" name="StreamType" value="1" valuefmt="0x01 [PrefetchStreaming]" />
+							<object name="AkMediaInformation">
+								<field offset="438230" type="tid" name="sourceID" value="224637631" guidname="Music\00. Full Mixes\06_For_the_Lost_Ones_70bpm_Fmin_MIX.wav" path="Media/224637631.wem" />
+								<field offset="438234" type="u32" name="cacheID" value="1441014875" valuefmt="0x55E4245B" />
+								<field offset="438238" type="u32" name="uInMemoryMediaSize" value="5314" valuefmt="0x14C2" />
+								<field offset="438242" type="u8" name="uSourceBits" value="0" valuefmt="0x00">
+									<field type="bit0" name="bIsLanguageSpecific" value="0" />
+									<field type="bit1" name="bPrefetch" value="0" />
+									<field type="bit3" name="bNonCachable" value="0" />
+									<field type="bit7" name="bHasSource" value="0" />
+								</field>
+							</object>
+						</object>
+					</list>
+					<field offset="438243" type="u8" name="uFlags" value="0" valuefmt="0x00">
+						<field type="bit1" name="bOverrideParentMidiTempo" value="0" />
+						<field type="bit2" name="bOverrideParentMidiTarget" value="0" />
+						<field type="bit3" name="bMidiTargetTypeBus" value="0" />
+					</field>
+					<field offset="438244" type="u32" name="numPlaylistItem" value="2" />
+					<list name="pPlaylist" count="2">
+						<object name="AkTrackSrcInfo" index="0">
+							<field offset="438248" type="u32" name="trackID" value="0" />
+							<field offset="438252" type="tid" name="sourceID" value="224637631" guidname="Music\00. Full Mixes\06_For_the_Lost_Ones_70bpm_Fmin_MIX.wav" path="Media/224637631.wem" />
+							<field offset="438256" type="u32" name="cacheID" value="1441014875" valuefmt="0x55E4245B" />
+							<field offset="438260" type="tid" name="eventID" value="0" />
+							<field offset="438264" type="d64" name="fPlayAt" value="0.0" />
+							<field offset="438272" type="d64" name="fBeginTrimOffset" value="0.0" />
+							<field offset="438280" type="d64" name="fEndTrimOffset" value="-0.0" />
+							<field offset="438288" type="d64" name="fSrcDuration" value="217481.6553287982" />
+						</object>
+						<object name="AkTrackSrcInfo" index="1">
+							<field offset="438296" type="u32" name="trackID" value="0" />
+							<field offset="438300" type="tid" name="sourceID" value="0" />
+							<field offset="438304" type="u32" name="cacheID" value="0" valuefmt="0x00" />
+							<field offset="438308" type="tid" name="eventID" value="3378130980" hashname="MusicPlayer_SingleTrackEnd" guidname="MusicPlayer_SingleTrackEnd" objpath="\ev_music\track picker\MusicPlayer_SingleTrackEnd" />
+							<field offset="438312" type="d64" name="fPlayAt" value="208132.549638131" />
+							<field offset="438320" type="d64" name="fBeginTrimOffset" value="0.0" />
+							<field offset="438328" type="d64" name="fEndTrimOffset" value="0.0" />
+							<field offset="438336" type="d64" name="fSrcDuration" value="0.0" />
+						</object>
+					</list>
+					<field offset="438344" type="u32" name="numSubTrack" value="1" />
+					<field offset="438348" type="u32" name="numClipAutomationItem" value="0" />
+					<list name="pItems" count="0" />
+					<object name="NodeBaseParams">
+						<object name="NodeInitialFxParams">
+							<field offset="438352" type="u8" name="bIsOverrideParentFX" value="0" valuefmt="0x00" />
+							<field offset="438353" type="u8" name="uNumFx" value="0" />
+						</object>
+						<field offset="438354" type="u8" name="bIsOverrideParentMetadata" value="0" valuefmt="0x00" />
+						<field offset="438355" type="u8" name="uNumFx" value="0" />
+						<field offset="438356" type="tid" name="OverrideBusId" value="0" />
+						<field offset="438360" type="tid" name="DirectParentID" value="44209411" />
+						<field offset="438364" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+							<field type="bit0" name="bPriorityOverrideParent" value="0" />
+							<field type="bit1" name="bPriorityApplyDistFactor" value="0" />
+							<field type="bit2" name="bOverrideMidiEventsBehavior" value="0" />
+							<field type="bit3" name="bOverrideMidiNoteTracking" value="0" />
+							<field type="bit4" name="bEnableMidiNoteTracking" value="0" />
+							<field type="bit5" name="bIsMidiBreakLoopOnNoteOff" value="0" />
+						</field>
+						<object name="NodeInitialParams">
+							<object name="AkPropBundle&lt;AkPropValue,unsigned char&gt;">
+								<field offset="438365" type="u8" name="cProps" value="0" />
+								<list name="pProps" count="0" />
+							</object>
+							<object name="AkPropBundle&lt;RANGED_MODIFIERS&lt;AkPropValue&gt;&gt;">
+								<field offset="438366" type="u8" name="cProps" value="0" />
+								<list name="pProps" count="0" />
+							</object>
+						</object>
+						<object name="PositioningParams">
+							<field offset="438367" type="u8" name="uBitsPositioning" value="0" valuefmt="0x00">
+								<field type="bit0" name="bPositioningInfoOverrideParent" value="0" />
+								<field type="bit1" name="bHasListenerRelativeRouting" value="0" />
+								<field type="bit2" name="ePannerType" value="0" valuefmt="0 [DirectSpeakerAssignment]" />
+								<field type="bit5" name="e3DPositionType" value="0" valuefmt="0 [Emitter]" />
+							</field>
+						</object>
+						<object name="AuxParams">
+							<field offset="438368" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+								<field type="bit2" name="bOverrideUserAuxSends" value="0" />
+								<field type="bit3" name="bHasAux" value="0" />
+								<field type="bit4" name="bOverrideReflectionsAuxBus" value="0" />
+							</field>
+							<field offset="438369" type="tid" name="reflectionsAuxBus" value="0" />
+						</object>
+						<object name="AdvSettingsParams">
+							<field offset="438373" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+								<field type="bit0" name="bKillNewest" value="0" />
+								<field type="bit1" name="bUseVirtualBehavior" value="0" />
+								<field type="bit3" name="bIgnoreParentMaxNumInst" value="0" />
+								<field type="bit4" name="bIsVVoicesOptOverrideParent" value="0" />
+							</field>
+							<field offset="438374" type="u8" name="eVirtualQueueBehavior" value="1" valuefmt="0x01 [FromElapsedTime]" />
+							<field offset="438375" type="u16" name="u16MaxNumInstance" value="0" />
+							<field offset="438377" type="u8" name="eBelowThresholdBehavior" value="0" valuefmt="0x00 [ContinueToPlay]" />
+							<field offset="438378" type="u8" name="byBitVector" value="0" valuefmt="0x00">
+								<field type="bit0" name="bOverrideHdrEnvelope" value="0" />
+								<field type="bit1" name="bOverrideAnalysis" value="0" />
+								<field type="bit2" name="bNormalizeLoudness" value="0" />
+								<field type="bit3" name="bEnableEnvelope" value="0" />
+							</field>
+						</object>
+						<object name="StateChunk">
+							<field offset="438379" type="var" name="ulNumStateProps" value="0" />
+							<list name="stateProps" count="0" />
+							<field offset="438380" type="var" name="ulNumStateGroups" value="0" />
+							<list name="pStateChunks" count="0" />
+						</object>
+						<object name="InitialRTPC">
+							<field offset="438381" type="u16" name="uNumCurves" value="0" />
+							<list name="pRTPCMgr" count="0" />
+						</object>
+					</object>
+					<field offset="438383" type="u8" name="eTrackType" value="0" valuefmt="0x00 [Normal]" />
+					<field offset="438384" type="s32" name="iLookAheadTime" value="100" />
+				</object>
+			</object>
+			
