@@ -1,0 +1,2001 @@
+﻿local_owb_human_sailors_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_human_sailors_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_human_sailors_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_human_sailors_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_human_sailors_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_human_sailors_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_human_sailors_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_human_sailors_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_human_sailors_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_human_sailors_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_human_sailors_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_human_sailors_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_human_sailors_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_human_sailors_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_human_sailors_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_human_sailors_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_human_sailors_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_human_sailors_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_human_sailors_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_human_sailors_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_ghoul_workers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_ghoul_workers_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_workers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_workers_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_workers_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_workers_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_workers_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_workers_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_workers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_workers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_ghoul_workers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_workers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_workers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_ghoul_workers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_ghoul_workers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_workers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_ghoul_workers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_workers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_workers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_workers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_ghoul_soldiers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_ghoul_soldiers_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_soldiers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_soldiers_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_soldiers_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_soldiers_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_soldiers_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_soldiers_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_soldiers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_soldiers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_ghoul_soldiers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_soldiers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_soldiers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_ghoul_soldiers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_ghoul_soldiers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_soldiers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_ghoul_soldiers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_soldiers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_soldiers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_soldiers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_ghoul_sailors_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_ghoul_sailors_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_sailors_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_sailors_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_sailors_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_sailors_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_sailors_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_sailors_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_sailors_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_sailors_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_ghoul_sailors_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_sailors_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_sailors_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_ghoul_sailors_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_ghoul_sailors_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_sailors_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_ghoul_sailors_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_sailors_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_sailors_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_sailors_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_ghoul_slaves_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_ghoul_slaves_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_slaves_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_slaves_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_slaves_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_slaves_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_slaves_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_ghoul_slaves_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_ghoul_slaves_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_slaves_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_ghoul_slaves_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_slaves_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_slaves_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_ghoul_slaves_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_ghoul_slaves_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_slaves_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_ghoul_slaves_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_slaves_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_ghoul_slaves_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_ghoul_slaves_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_robot_workers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_robot_workers_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_workers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_workers_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_workers_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_workers_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_workers_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_workers_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_workers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_workers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_robot_workers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_workers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_workers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_robot_workers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_robot_workers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_workers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_robot_workers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_workers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_workers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_workers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_robot_soldiers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_robot_soldiers_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_soldiers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_soldiers_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_soldiers_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_soldiers_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_soldiers_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_soldiers_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_soldiers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_soldiers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_robot_soldiers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_soldiers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_soldiers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_robot_soldiers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_robot_soldiers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_soldiers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_robot_soldiers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_soldiers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_soldiers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_soldiers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_robot_sailors_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_robot_sailors_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_sailors_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_sailors_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_sailors_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_sailors_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_sailors_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_sailors_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_sailors_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_sailors_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_robot_sailors_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_sailors_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_sailors_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_robot_sailors_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_robot_sailors_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_sailors_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_robot_sailors_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_sailors_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_sailors_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_sailors_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_robot_slaves_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_robot_slaves_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_slaves_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_slaves_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_slaves_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_slaves_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_slaves_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_robot_slaves_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_robot_slaves_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_slaves_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_robot_slaves_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_slaves_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_slaves_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_robot_slaves_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_robot_slaves_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_slaves_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_robot_slaves_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_slaves_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_robot_slaves_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_robot_slaves_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_mutant_workers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_mutant_workers_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_workers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_workers_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_workers_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_workers_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_workers_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_workers_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_workers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_workers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_mutant_workers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_workers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_workers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_mutant_workers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_mutant_workers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_workers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_mutant_workers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_workers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_workers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_workers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_mutant_soldiers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_mutant_soldiers_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_soldiers_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_soldiers_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_soldiers_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_soldiers_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_soldiers_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_soldiers_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_soldiers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_soldiers_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_mutant_soldiers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_soldiers_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_soldiers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_mutant_soldiers_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_mutant_soldiers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_soldiers_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_mutant_soldiers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_soldiers_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_soldiers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_soldiers_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_mutant_sailors_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_mutant_sailors_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_sailors_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_sailors_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_sailors_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_sailors_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_sailors_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_sailors_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_sailors_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_sailors_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_mutant_sailors_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_sailors_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_sailors_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_mutant_sailors_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_mutant_sailors_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_sailors_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_mutant_sailors_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_sailors_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_sailors_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_sailors_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_mutant_slaves_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=location
+		scale_with_pop=yes
+	}
+}
+
+local_owb_mutant_slaves_desired_pop={
+	decimals=0
+	game_data={
+		category=location
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_slaves_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_slaves_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_slaves_rural_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_slaves_rural_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_slaves_city_desired_pop_scaled={
+	percent=yes
+	game_data={
+		category=country
+		scale_with_pop=yes
+	}
+}
+
+global_owb_mutant_slaves_city_desired_pop={
+	decimals=0
+	game_data={
+		category=country
+		format="FormatPopCaps"
+	}
+}
+
+global_owb_mutant_slaves_migration_allowed={
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_slaves_migration_allowed={
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+local_owb_mutant_slaves_max_literacy={
+	already_percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_slaves_max_literacy={
+	already_percent=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_slaves_pop_growth = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_owb_mutant_slaves_pop_growth = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_owb_mutant_slaves_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_slaves_food_consumption={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+global_owb_mutant_slaves_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_slaves_conversion_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}
+
+global_owb_mutant_slaves_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=country
+	}
+}
+
+local_owb_mutant_slaves_assimilation_blocked={
+	color=bad
+	boolean=yes
+	game_data={
+		category=location
+	}
+}

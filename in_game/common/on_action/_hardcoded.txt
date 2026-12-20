@@ -958,17 +958,6 @@ on_battle_won_character = {}
 on_battle_lost_character = {}
 on_great_battle_won = {
 	effect = {
-		if = {
-			limit = {
-				is_member_of_no_foreign_or_italian_league = no
-				scope:target.owner ?= {
-					is_member_of_no_foreign_or_italian_league = no
-				}
-			}
-			iw_increase_tension_effect = {
-				value = iw_tension_gain_tiny
-			}
-		}
 		scope:actor = {
 			grant_special_unit_experience = {
 				value = special_unit_victory_experience
@@ -1246,7 +1235,6 @@ on_new_ruler = {
 				has_policy = no
 			}
 		}
-		hafsid_succession_effect = yes
 		if = {
 			limit = {
 				has_game_rule = ai_personalities_random_per_ruler

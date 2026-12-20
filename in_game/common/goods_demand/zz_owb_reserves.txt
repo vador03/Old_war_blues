@@ -1,0 +1,77 @@
+﻿owb_human_sailors_demand = {
+    hidden = yes
+    copy_from = pop_demand
+    category = pop_needs
+}
+
+owb_ghoul_workers_demand = {
+    hidden = yes
+    copy_from = pop_demand
+    category = pop_needs
+}
+
+owb_ghoul_soldiers_demand = {
+    hidden = yes
+    copy_from = pop_demand
+    category = pop_needs
+}
+
+owb_ghoul_sailors_demand = {
+    hidden = yes
+    copy_from = pop_demand
+    category = pop_needs
+}
+
+owb_ghoul_slaves_demand = {
+    hidden = yes
+    copy_from = pop_demand
+    category = pop_needs
+}
+
+owb_robot_workers_demand = {
+    hidden = yes
+    tools = 1
+    category = pop_needs
+}
+
+owb_robot_soldiers_demand = {
+    hidden = yes
+    tools = 1
+    category = pop_needs
+}
+
+owb_robot_sailors_demand = {
+    hidden = yes
+    tools = 1
+    category = pop_needs
+}
+
+owb_robot_slaves_demand = {
+    hidden = yes
+    tools = 1
+    category = pop_needs
+}
+
+owb_mutant_workers_demand = {
+    hidden = yes
+    copy_from = pop_demand
+    category = pop_needs
+}
+
+owb_mutant_soldiers_demand = {
+    hidden = yes
+    copy_from = pop_demand
+    category = pop_needs
+}
+
+owb_mutant_sailors_demand = {
+    hidden = yes
+    copy_from = pop_demand
+    category = pop_needs
+}
+
+owb_mutant_slaves_demand = {
+    hidden = yes
+    copy_from = pop_demand
+    category = pop_needs
+}

@@ -1,4 +1,4 @@
-﻿# Old War Blues - neutralisation du contenu historique.
+# Old War Blues - neutralisation du contenu historique.
 dynasty_manager = {
     default_dynasty = { name = { name = default_dynasty } home = vattnajokull }
 }

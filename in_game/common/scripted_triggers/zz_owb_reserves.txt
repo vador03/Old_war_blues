@@ -1,0 +1,131 @@
+﻿owb_port = {
+    is_port = yes controller = root has_siege = no OR = { has_building = building_type:dock has_building = building_type:dry_dock has_building = building_type:shipyard has_building = building_type:grand_shipyard has_building = building_type:naval_base }
+}
+
+owb_factory_site = {
+    controller = root has_siege = no has_building = building_type:owb_robot_factory
+}
+
+owb_drill_site = {
+    controller = root has_siege = no OR = { has_building = building_type:armory has_building = building_type:training_fields has_building = building_type:barracks has_building = building_type:regimental_camp has_building = building_type:conscription_center }
+}
+
+owb_robot_industry = {
+    has_advance = metallurgy any_owned_location = { owb_factory_site = yes }
+}
+
+owb_mutant_training = {
+    has_advance = iron_working any_owned_location = { owb_drill_site = yes }
+}
+
+owb_human_pop = {
+    OR = { pop_type = pop_type:laborers pop_type = pop_type:soldiers pop_type = pop_type:owb_human_sailors pop_type = pop_type:slaves pop_type = pop_type:peasants pop_type = pop_type:nobles pop_type = pop_type:clergy pop_type = pop_type:burghers pop_type = pop_type:tribesmen }
+}
+
+owb_human_land_open = {
+    owb_human_service > 0
+    capital ?= { owner = root controller = root has_siege = no }
+}
+
+owb_human_land_eligible = {
+    owb_human_land_open = yes
+    gold >= 10
+    owb_human_land_ready >= 100
+}
+
+owb_human_sea_open = {
+    owb_human_service > 0
+    has_advance = ship_building_advance
+    any_owned_location = { owb_port = yes }
+}
+
+owb_human_sea_eligible = {
+    owb_human_sea_open = yes
+    gold >= 25
+    owb_human_sea_ready >= 30
+}
+
+owb_ghoul_pop = {
+    OR = { pop_type = pop_type:owb_ghoul_workers pop_type = pop_type:owb_ghoul_soldiers pop_type = pop_type:owb_ghoul_sailors pop_type = pop_type:owb_ghoul_slaves }
+}
+
+owb_ghoul_land_open = {
+    owb_ghoul_service > 0
+    capital ?= { owner = root controller = root has_siege = no }
+}
+
+owb_ghoul_land_eligible = {
+    owb_ghoul_land_open = yes
+    gold >= 10
+    owb_ghoul_land_ready >= 100
+}
+
+owb_ghoul_sea_open = {
+    owb_ghoul_service > 0
+    has_advance = ship_building_advance
+    any_owned_location = { owb_port = yes }
+}
+
+owb_ghoul_sea_eligible = {
+    owb_ghoul_sea_open = yes
+    gold >= 25
+    owb_ghoul_sea_ready >= 30
+}
+
+owb_robot_pop = {
+    OR = { pop_type = pop_type:owb_robot_workers pop_type = pop_type:owb_robot_soldiers pop_type = pop_type:owb_robot_sailors pop_type = pop_type:owb_robot_slaves }
+}
+
+owb_robot_land_open = {
+    owb_robot_service > 0
+    capital ?= { owner = root controller = root has_siege = no }
+    owb_robot_industry = yes
+}
+
+owb_robot_land_eligible = {
+    owb_robot_land_open = yes
+    gold >= 20
+    owb_robot_land_ready >= 50
+}
+
+owb_robot_sea_open = {
+    owb_robot_service > 0
+    has_advance = ship_building_advance
+    any_owned_location = { owb_port = yes }
+    owb_robot_industry = yes
+}
+
+owb_robot_sea_eligible = {
+    owb_robot_sea_open = yes
+    gold >= 25
+    owb_robot_sea_ready >= 30
+}
+
+owb_mutant_pop = {
+    OR = { pop_type = pop_type:owb_mutant_workers pop_type = pop_type:owb_mutant_soldiers pop_type = pop_type:owb_mutant_sailors pop_type = pop_type:owb_mutant_slaves }
+}
+
+owb_mutant_land_open = {
+    owb_mutant_service > 0
+    capital ?= { owner = root controller = root has_siege = no }
+    owb_mutant_training = yes
+}
+
+owb_mutant_land_eligible = {
+    owb_mutant_land_open = yes
+    gold >= 15
+    owb_mutant_land_ready >= 50
+}
+
+owb_mutant_sea_open = {
+    owb_mutant_service > 0
+    has_advance = ship_building_advance
+    any_owned_location = { owb_port = yes }
+    owb_mutant_training = yes
+}
+
+owb_mutant_sea_eligible = {
+    owb_mutant_sea_open = yes
+    gold >= 25
+    owb_mutant_sea_ready >= 30
+}

@@ -1,0 +1,6 @@
+﻿monthly_country_pulse = { on_actions = { owb_monthly_reserves } }
+
+owb_monthly_reserves = {
+    trigger = { exists = capital }
+    effect = { owb_tick = yes }
+}

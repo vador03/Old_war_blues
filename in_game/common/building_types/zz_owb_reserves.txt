@@ -1,0 +1,26 @@
+﻿owb_robot_factory = {
+    audio_tier = 1
+    is_foreign = no
+    forbidden_for_estates = yes
+    pop_type = laborers
+    employment_size = guild_employment
+    max_levels = 1
+    category = basic_industry_category
+    town = yes
+    city = yes
+    megalopolis = yes
+    build_time = guild_build_time
+    graphical_tags = { factory_small }
+    country_potential = { has_advance = metallurgy }
+    allow = { owner = { owb_robot_labor > 0 } }
+    construction_demand = early_soldier_building_construction
+    unique_production_methods = {
+        owb_assembly = {
+            icon_type = goods
+            icon = tools
+            iron = 0.5
+            tools = 0.25
+            category = building_maintenance
+        }
+    }
+}

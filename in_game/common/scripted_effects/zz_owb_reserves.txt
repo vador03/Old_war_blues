@@ -1,0 +1,275 @@
+﻿owb_human_land_recruit = {
+    if = {
+        limit = { owb_human_land_eligible = yes }
+        save_scope_value_as = { name = owb_before_count value = total_sub_unit_type_count:a_owb_human }
+        save_scope_value_as = { name = owb_before_reserve value = owb_human_land_ready }
+        capital = {
+            create_sub_unit = unit_type:a_owb_human
+        }
+        if = {
+            limit = { total_sub_unit_type_count:a_owb_human > scope:owb_before_count }
+            set_variable = { name = owb_human_land value = { value = scope:owb_before_reserve subtract = 100 } }
+            add_gold = -10
+        }
+        else = { trigger_event_non_silently = owb_muster.90 }
+    }
+}
+
+owb_human_sea_recruit = {
+    if = {
+        limit = { owb_human_sea_eligible = yes }
+        save_scope_value_as = { name = owb_before_count value = total_sub_unit_type_count:n_owb_human }
+        save_scope_value_as = { name = owb_before_reserve value = owb_human_sea_ready }
+        random_owned_location = { limit = { owb_port = yes }
+            create_sub_unit = unit_type:n_owb_human
+        }
+        if = {
+            limit = { total_sub_unit_type_count:n_owb_human > scope:owb_before_count }
+            set_variable = { name = owb_human_sea value = { value = scope:owb_before_reserve subtract = 30 } }
+            add_gold = -25
+        }
+        else = { trigger_event_non_silently = owb_muster.90 }
+    }
+}
+
+owb_ghoul_land_recruit = {
+    if = {
+        limit = { owb_ghoul_land_eligible = yes }
+        save_scope_value_as = { name = owb_before_count value = total_sub_unit_type_count:a_owb_ghoul }
+        save_scope_value_as = { name = owb_before_reserve value = owb_ghoul_land_ready }
+        capital = {
+            create_sub_unit = unit_type:a_owb_ghoul
+        }
+        if = {
+            limit = { total_sub_unit_type_count:a_owb_ghoul > scope:owb_before_count }
+            set_variable = { name = owb_ghoul_land value = { value = scope:owb_before_reserve subtract = 100 } }
+            add_gold = -10
+        }
+        else = { trigger_event_non_silently = owb_muster.90 }
+    }
+}
+
+owb_ghoul_sea_recruit = {
+    if = {
+        limit = { owb_ghoul_sea_eligible = yes }
+        save_scope_value_as = { name = owb_before_count value = total_sub_unit_type_count:n_owb_ghoul }
+        save_scope_value_as = { name = owb_before_reserve value = owb_ghoul_sea_ready }
+        random_owned_location = { limit = { owb_port = yes }
+            create_sub_unit = unit_type:n_owb_ghoul
+        }
+        if = {
+            limit = { total_sub_unit_type_count:n_owb_ghoul > scope:owb_before_count }
+            set_variable = { name = owb_ghoul_sea value = { value = scope:owb_before_reserve subtract = 30 } }
+            add_gold = -25
+        }
+        else = { trigger_event_non_silently = owb_muster.90 }
+    }
+}
+
+owb_robot_land_recruit = {
+    if = {
+        limit = { owb_robot_land_eligible = yes }
+        save_scope_value_as = { name = owb_before_count value = total_sub_unit_type_count:a_owb_robot }
+        save_scope_value_as = { name = owb_before_reserve value = owb_robot_land_ready }
+        capital = {
+            create_sub_unit = unit_type:a_owb_robot
+        }
+        if = {
+            limit = { total_sub_unit_type_count:a_owb_robot > scope:owb_before_count }
+            set_variable = { name = owb_robot_land value = { value = scope:owb_before_reserve subtract = 50 } }
+            add_gold = -20
+        }
+        else = { trigger_event_non_silently = owb_muster.90 }
+    }
+}
+
+owb_robot_sea_recruit = {
+    if = {
+        limit = { owb_robot_sea_eligible = yes }
+        save_scope_value_as = { name = owb_before_count value = total_sub_unit_type_count:n_owb_robot }
+        save_scope_value_as = { name = owb_before_reserve value = owb_robot_sea_ready }
+        random_owned_location = { limit = { owb_port = yes }
+            create_sub_unit = unit_type:n_owb_robot
+        }
+        if = {
+            limit = { total_sub_unit_type_count:n_owb_robot > scope:owb_before_count }
+            set_variable = { name = owb_robot_sea value = { value = scope:owb_before_reserve subtract = 30 } }
+            add_gold = -25
+        }
+        else = { trigger_event_non_silently = owb_muster.90 }
+    }
+}
+
+owb_mutant_land_recruit = {
+    if = {
+        limit = { owb_mutant_land_eligible = yes }
+        save_scope_value_as = { name = owb_before_count value = total_sub_unit_type_count:a_owb_mutant }
+        save_scope_value_as = { name = owb_before_reserve value = owb_mutant_land_ready }
+        capital = {
+            create_sub_unit = unit_type:a_owb_mutant
+        }
+        if = {
+            limit = { total_sub_unit_type_count:a_owb_mutant > scope:owb_before_count }
+            set_variable = { name = owb_mutant_land value = { value = scope:owb_before_reserve subtract = 50 } }
+            add_gold = -15
+        }
+        else = { trigger_event_non_silently = owb_muster.90 }
+    }
+}
+
+owb_mutant_sea_recruit = {
+    if = {
+        limit = { owb_mutant_sea_eligible = yes }
+        save_scope_value_as = { name = owb_before_count value = total_sub_unit_type_count:n_owb_mutant }
+        save_scope_value_as = { name = owb_before_reserve value = owb_mutant_sea_ready }
+        random_owned_location = { limit = { owb_port = yes }
+            create_sub_unit = unit_type:n_owb_mutant
+        }
+        if = {
+            limit = { total_sub_unit_type_count:n_owb_mutant > scope:owb_before_count }
+            set_variable = { name = owb_mutant_sea value = { value = scope:owb_before_reserve subtract = 30 } }
+            add_gold = -25
+        }
+        else = { trigger_event_non_silently = owb_muster.90 }
+    }
+}
+
+owb_assemble = {
+    if = {
+        limit = { owb_robot_industry = yes owb_robot_labor > 0 gold >= 3 }
+        every_owned_location = {
+            limit = {
+                owb_factory_site = yes
+                building_efficiency = { building_type = building_type:owb_robot_factory value > 0 }
+            }
+            if = {
+                limit = { root = { gold >= 3 } }
+                save_scope_value_as = { name = owb_before_assembly value = num_pop_type:owb_robot_workers }
+                add_pop = {
+                    type = pop_type:owb_robot_workers
+                    culture = root.culture
+                    religion = root.religion
+                    size = { value = 0.03 multiply = root.owb_robot_labor }
+                }
+                if = {
+                    limit = { num_pop_type:owb_robot_workers > scope:owb_before_assembly }
+                    root = { add_gold = -3 }
+                }
+            }
+        }
+    }
+}
+
+owb_contracts = {
+    every_owned_location = {
+        limit = {
+            controller = root
+            has_siege = no
+            OR = { has_building = building_type:tools_guild has_building = building_type:tools_workshop has_building = building_type:owb_robot_factory }
+        }
+        save_scope_value_as = { name = owb_wages value = {
+            add = owb_human_contract
+            add = owb_ghoul_contract
+            add = owb_robot_contract
+            add = owb_mutant_contract
+        } }
+        owner = { add_gold = scope:owb_wages }
+    }
+}
+
+owb_tick = {
+    owb_contracts = yes
+    owb_assemble = yes
+    if = {
+        limit = { has_policy = owb_human_eradication owb_human_population > 0 }
+        every_owned_location = {
+            every_pop = {
+                limit = { owb_human_pop = yes }
+                add_pop_size = { value = pop_size multiply = -0.01 }
+            }
+        }
+    }
+    if = {
+        limit = { has_variable = owb_human_land }
+        set_variable = { name = owb_human_land value = { value = owb_human_land_ready add = owb_human_land_gain max = owb_human_land_cap } }
+    }
+    else = {
+        set_variable = { name = owb_human_land value = { value = owb_human_land_cap multiply = 0.5 floor = yes } }
+    }
+    if = {
+        limit = { has_variable = owb_human_sea }
+        set_variable = { name = owb_human_sea value = { value = owb_human_sea_ready add = owb_human_sea_gain max = owb_human_sea_cap } }
+    }
+    else = {
+        set_variable = { name = owb_human_sea value = { value = owb_human_sea_cap multiply = 0.5 floor = yes } }
+    }
+    if = {
+        limit = { has_policy = owb_ghoul_eradication owb_ghoul_population > 0 }
+        every_owned_location = {
+            every_pop = {
+                limit = { owb_ghoul_pop = yes }
+                add_pop_size = { value = pop_size multiply = -0.01 }
+            }
+        }
+    }
+    if = {
+        limit = { has_variable = owb_ghoul_land }
+        set_variable = { name = owb_ghoul_land value = { value = owb_ghoul_land_ready add = owb_ghoul_land_gain max = owb_ghoul_land_cap } }
+    }
+    else = {
+        set_variable = { name = owb_ghoul_land value = { value = owb_ghoul_land_cap multiply = 0.5 floor = yes } }
+    }
+    if = {
+        limit = { has_variable = owb_ghoul_sea }
+        set_variable = { name = owb_ghoul_sea value = { value = owb_ghoul_sea_ready add = owb_ghoul_sea_gain max = owb_ghoul_sea_cap } }
+    }
+    else = {
+        set_variable = { name = owb_ghoul_sea value = { value = owb_ghoul_sea_cap multiply = 0.5 floor = yes } }
+    }
+    if = {
+        limit = { has_policy = owb_robot_eradication owb_robot_population > 0 }
+        every_owned_location = {
+            every_pop = {
+                limit = { owb_robot_pop = yes }
+                add_pop_size = { value = pop_size multiply = -0.01 }
+            }
+        }
+    }
+    if = {
+        limit = { has_variable = owb_robot_land }
+        set_variable = { name = owb_robot_land value = { value = owb_robot_land_ready add = owb_robot_land_gain max = owb_robot_land_cap } }
+    }
+    else = {
+        set_variable = { name = owb_robot_land value = { value = owb_robot_land_cap multiply = 0.5 floor = yes } }
+    }
+    if = {
+        limit = { has_variable = owb_robot_sea }
+        set_variable = { name = owb_robot_sea value = { value = owb_robot_sea_ready add = owb_robot_sea_gain max = owb_robot_sea_cap } }
+    }
+    else = {
+        set_variable = { name = owb_robot_sea value = { value = owb_robot_sea_cap multiply = 0.5 floor = yes } }
+    }
+    if = {
+        limit = { has_policy = owb_mutant_eradication owb_mutant_population > 0 }
+        every_owned_location = {
+            every_pop = {
+                limit = { owb_mutant_pop = yes }
+                add_pop_size = { value = pop_size multiply = -0.01 }
+            }
+        }
+    }
+    if = {
+        limit = { has_variable = owb_mutant_land }
+        set_variable = { name = owb_mutant_land value = { value = owb_mutant_land_ready add = owb_mutant_land_gain max = owb_mutant_land_cap } }
+    }
+    else = {
+        set_variable = { name = owb_mutant_land value = { value = owb_mutant_land_cap multiply = 0.5 floor = yes } }
+    }
+    if = {
+        limit = { has_variable = owb_mutant_sea }
+        set_variable = { name = owb_mutant_sea value = { value = owb_mutant_sea_ready add = owb_mutant_sea_gain max = owb_mutant_sea_cap } }
+    }
+    else = {
+        set_variable = { name = owb_mutant_sea value = { value = owb_mutant_sea_cap multiply = 0.5 floor = yes } }
+    }
+}

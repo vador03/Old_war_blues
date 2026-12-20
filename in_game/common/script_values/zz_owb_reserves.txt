@@ -1,0 +1,570 @@
+﻿owb_human_population = {
+    add = num_pop_type_in_country:laborers
+    add = num_pop_type_in_country:soldiers
+    add = num_pop_type_in_country:owb_human_sailors
+    add = num_pop_type_in_country:slaves
+    add = num_pop_type_in_country:peasants
+    add = num_pop_type_in_country:nobles
+    add = num_pop_type_in_country:clergy
+    add = num_pop_type_in_country:burghers
+    add = num_pop_type_in_country:tribesmen
+    multiply = 1000
+    floor = yes
+}
+
+owb_human_workers = {
+    value = num_pop_type_in_country:laborers
+    add = num_pop_type_in_country:peasants
+}
+
+owb_human_service = {
+    value = 1
+    if = { limit = { has_policy = owb_human_resident } value = 0.5 }
+    if = { limit = { has_policy = owb_human_enslaved } value = 0 }
+    if = { limit = { has_policy = owb_human_segregated } value = 0.25 }
+    if = { limit = { has_policy = owb_human_eradication } value = 0 }
+}
+
+owb_human_labor = {
+    value = 1
+    if = { limit = { has_policy = owb_human_resident } value = 0.8 }
+    if = { limit = { has_policy = owb_human_enslaved } value = 0.6 }
+    if = { limit = { has_policy = owb_human_segregated } value = 0.4 }
+    if = { limit = { has_policy = owb_human_eradication } value = 0 }
+}
+
+owb_human_contract = {
+    value = num_pop_type:laborers
+    add = num_pop_type:peasants
+    if = { limit = { owner = { has_policy = owb_human_enslaved } } add = num_pop_type:slaves }
+    multiply = owner.owb_human_labor
+    max = 1
+    multiply = 0.1
+}
+
+owb_human_land_active = {
+    value = total_sub_unit_type_count:a_owb_human
+    multiply = 100
+}
+
+owb_human_land_cap = {
+    value = num_pop_type_in_country:soldiers
+    multiply = 500
+    add = { value = owb_human_workers multiply = 40 }
+    multiply = owb_human_service
+
+    subtract = owb_human_land_active
+    min = 0
+    floor = yes
+}
+
+owb_human_land_ready = {
+    value = 0
+    if = { limit = { has_variable = owb_human_land } value = var:owb_human_land }
+    max = owb_human_land_cap
+    min = 0
+    floor = yes
+}
+
+owb_human_land_gain = {
+    value = owb_human_land_cap
+    multiply = 0.02
+    ceiling = yes
+    max = { value = owb_human_land_cap subtract = owb_human_land_ready }
+    min = 0
+}
+
+owb_human_land_status = {
+    value = 0
+    if = { limit = { owb_human_service = 0 } value = 1 }
+    else_if = { limit = { NOT = { owb_human_land_open = yes } } value = 2 }
+    else_if = { limit = { owb_human_land_ready < 100 } value = 3 }
+    else_if = { limit = { gold < 10 } value = 4 }
+}
+
+owb_human_sea_active = {
+    value = total_sub_unit_type_count:n_owb_human
+    multiply = 30
+}
+
+owb_human_sea_cap = {
+    value = num_pop_type_in_country:owb_human_sailors
+    multiply = 600
+    add = { value = owb_human_workers multiply = 10 }
+    multiply = owb_human_service
+    if = { limit = { num_of_ports = 0 } value = 0 }
+    subtract = owb_human_sea_active
+    min = 0
+    floor = yes
+}
+
+owb_human_sea_ready = {
+    value = 0
+    if = { limit = { has_variable = owb_human_sea } value = var:owb_human_sea }
+    max = owb_human_sea_cap
+    min = 0
+    floor = yes
+}
+
+owb_human_sea_gain = {
+    value = owb_human_sea_cap
+    multiply = 0.02
+    ceiling = yes
+    max = { value = owb_human_sea_cap subtract = owb_human_sea_ready }
+    min = 0
+}
+
+owb_human_sea_status = {
+    value = 0
+    if = { limit = { owb_human_service = 0 } value = 1 }
+    else_if = { limit = { NOT = { owb_human_sea_open = yes } } value = 2 }
+    else_if = { limit = { owb_human_sea_ready < 30 } value = 3 }
+    else_if = { limit = { gold < 25 } value = 4 }
+}
+
+owb_ghoul_population = {
+    add = num_pop_type_in_country:owb_ghoul_workers
+    add = num_pop_type_in_country:owb_ghoul_soldiers
+    add = num_pop_type_in_country:owb_ghoul_sailors
+    add = num_pop_type_in_country:owb_ghoul_slaves
+    multiply = 1000
+    floor = yes
+}
+
+owb_ghoul_workers = {
+    value = num_pop_type_in_country:owb_ghoul_workers
+}
+
+owb_ghoul_service = {
+    value = 1
+    if = { limit = { has_policy = owb_ghoul_resident } value = 0.5 }
+    if = { limit = { has_policy = owb_ghoul_enslaved } value = 0 }
+    if = { limit = { has_policy = owb_ghoul_segregated } value = 0.25 }
+    if = { limit = { has_policy = owb_ghoul_eradication } value = 0 }
+}
+
+owb_ghoul_labor = {
+    value = 1
+    if = { limit = { has_policy = owb_ghoul_resident } value = 0.8 }
+    if = { limit = { has_policy = owb_ghoul_enslaved } value = 0.6 }
+    if = { limit = { has_policy = owb_ghoul_segregated } value = 0.4 }
+    if = { limit = { has_policy = owb_ghoul_eradication } value = 0 }
+}
+
+owb_ghoul_contract = {
+    value = num_pop_type:owb_ghoul_workers
+    if = { limit = { owner = { has_policy = owb_ghoul_enslaved } } add = num_pop_type:owb_ghoul_slaves }
+    multiply = owner.owb_ghoul_labor
+    max = 1
+    multiply = 0.1
+}
+
+owb_ghoul_land_active = {
+    value = total_sub_unit_type_count:a_owb_ghoul
+    multiply = 100
+}
+
+owb_ghoul_land_cap = {
+    value = num_pop_type_in_country:owb_ghoul_soldiers
+    multiply = 500
+    add = { value = owb_ghoul_workers multiply = 40 }
+    multiply = owb_ghoul_service
+
+    subtract = owb_ghoul_land_active
+    min = 0
+    floor = yes
+}
+
+owb_ghoul_land_ready = {
+    value = 0
+    if = { limit = { has_variable = owb_ghoul_land } value = var:owb_ghoul_land }
+    max = owb_ghoul_land_cap
+    min = 0
+    floor = yes
+}
+
+owb_ghoul_land_gain = {
+    value = owb_ghoul_land_cap
+    multiply = 0.02
+    ceiling = yes
+    max = { value = owb_ghoul_land_cap subtract = owb_ghoul_land_ready }
+    min = 0
+}
+
+owb_ghoul_land_status = {
+    value = 0
+    if = { limit = { owb_ghoul_service = 0 } value = 1 }
+    else_if = { limit = { NOT = { owb_ghoul_land_open = yes } } value = 2 }
+    else_if = { limit = { owb_ghoul_land_ready < 100 } value = 3 }
+    else_if = { limit = { gold < 10 } value = 4 }
+}
+
+owb_ghoul_sea_active = {
+    value = total_sub_unit_type_count:n_owb_ghoul
+    multiply = 30
+}
+
+owb_ghoul_sea_cap = {
+    value = num_pop_type_in_country:owb_ghoul_sailors
+    multiply = 600
+    add = { value = owb_ghoul_workers multiply = 10 }
+    multiply = owb_ghoul_service
+    if = { limit = { num_of_ports = 0 } value = 0 }
+    subtract = owb_ghoul_sea_active
+    min = 0
+    floor = yes
+}
+
+owb_ghoul_sea_ready = {
+    value = 0
+    if = { limit = { has_variable = owb_ghoul_sea } value = var:owb_ghoul_sea }
+    max = owb_ghoul_sea_cap
+    min = 0
+    floor = yes
+}
+
+owb_ghoul_sea_gain = {
+    value = owb_ghoul_sea_cap
+    multiply = 0.02
+    ceiling = yes
+    max = { value = owb_ghoul_sea_cap subtract = owb_ghoul_sea_ready }
+    min = 0
+}
+
+owb_ghoul_sea_status = {
+    value = 0
+    if = { limit = { owb_ghoul_service = 0 } value = 1 }
+    else_if = { limit = { NOT = { owb_ghoul_sea_open = yes } } value = 2 }
+    else_if = { limit = { owb_ghoul_sea_ready < 30 } value = 3 }
+    else_if = { limit = { gold < 25 } value = 4 }
+}
+
+owb_robot_population = {
+    add = num_pop_type_in_country:owb_robot_workers
+    add = num_pop_type_in_country:owb_robot_soldiers
+    add = num_pop_type_in_country:owb_robot_sailors
+    add = num_pop_type_in_country:owb_robot_slaves
+    multiply = 1000
+    floor = yes
+}
+
+owb_robot_workers = {
+    value = num_pop_type_in_country:owb_robot_workers
+}
+
+owb_robot_service = {
+    value = 1
+    if = { limit = { has_policy = owb_robot_resident } value = 0.5 }
+    if = { limit = { has_policy = owb_robot_enslaved } value = 0 }
+    if = { limit = { has_policy = owb_robot_segregated } value = 0.25 }
+    if = { limit = { has_policy = owb_robot_eradication } value = 0 }
+}
+
+owb_robot_labor = {
+    value = 1
+    if = { limit = { has_policy = owb_robot_resident } value = 0.8 }
+    if = { limit = { has_policy = owb_robot_enslaved } value = 0.6 }
+    if = { limit = { has_policy = owb_robot_segregated } value = 0.4 }
+    if = { limit = { has_policy = owb_robot_eradication } value = 0 }
+}
+
+owb_robot_contract = {
+    value = num_pop_type:owb_robot_workers
+    if = { limit = { owner = { has_policy = owb_robot_enslaved } } add = num_pop_type:owb_robot_slaves }
+    multiply = owner.owb_robot_labor
+    max = 1
+    multiply = 0.1
+}
+
+owb_robot_land_active = {
+    value = total_sub_unit_type_count:a_owb_robot
+    multiply = 50
+}
+
+owb_robot_land_cap = {
+    value = num_pop_type_in_country:owb_robot_soldiers
+    multiply = 500
+    add = { value = owb_robot_workers multiply = 40 }
+    multiply = owb_robot_service
+
+    subtract = owb_robot_land_active
+    min = 0
+    floor = yes
+}
+
+owb_robot_land_ready = {
+    value = 0
+    if = { limit = { has_variable = owb_robot_land } value = var:owb_robot_land }
+    max = owb_robot_land_cap
+    min = 0
+    floor = yes
+}
+
+owb_robot_land_gain = {
+    value = owb_robot_land_cap
+    multiply = 0.02
+    ceiling = yes
+    max = { value = owb_robot_land_cap subtract = owb_robot_land_ready }
+    min = 0
+}
+
+owb_robot_land_status = {
+    value = 0
+    if = { limit = { owb_robot_service = 0 } value = 1 }
+    else_if = { limit = { NOT = { owb_robot_land_open = yes } } value = 2 }
+    else_if = { limit = { owb_robot_land_ready < 50 } value = 3 }
+    else_if = { limit = { gold < 20 } value = 4 }
+}
+
+owb_robot_sea_active = {
+    value = total_sub_unit_type_count:n_owb_robot
+    multiply = 30
+}
+
+owb_robot_sea_cap = {
+    value = num_pop_type_in_country:owb_robot_sailors
+    multiply = 600
+    add = { value = owb_robot_workers multiply = 10 }
+    multiply = owb_robot_service
+    if = { limit = { num_of_ports = 0 } value = 0 }
+    subtract = owb_robot_sea_active
+    min = 0
+    floor = yes
+}
+
+owb_robot_sea_ready = {
+    value = 0
+    if = { limit = { has_variable = owb_robot_sea } value = var:owb_robot_sea }
+    max = owb_robot_sea_cap
+    min = 0
+    floor = yes
+}
+
+owb_robot_sea_gain = {
+    value = owb_robot_sea_cap
+    multiply = 0.02
+    ceiling = yes
+    max = { value = owb_robot_sea_cap subtract = owb_robot_sea_ready }
+    min = 0
+}
+
+owb_robot_sea_status = {
+    value = 0
+    if = { limit = { owb_robot_service = 0 } value = 1 }
+    else_if = { limit = { NOT = { owb_robot_sea_open = yes } } value = 2 }
+    else_if = { limit = { owb_robot_sea_ready < 30 } value = 3 }
+    else_if = { limit = { gold < 25 } value = 4 }
+}
+
+owb_mutant_population = {
+    add = num_pop_type_in_country:owb_mutant_workers
+    add = num_pop_type_in_country:owb_mutant_soldiers
+    add = num_pop_type_in_country:owb_mutant_sailors
+    add = num_pop_type_in_country:owb_mutant_slaves
+    multiply = 1000
+    floor = yes
+}
+
+owb_mutant_workers = {
+    value = num_pop_type_in_country:owb_mutant_workers
+}
+
+owb_mutant_service = {
+    value = 1
+    if = { limit = { has_policy = owb_mutant_resident } value = 0.5 }
+    if = { limit = { has_policy = owb_mutant_enslaved } value = 0 }
+    if = { limit = { has_policy = owb_mutant_segregated } value = 0.25 }
+    if = { limit = { has_policy = owb_mutant_eradication } value = 0 }
+}
+
+owb_mutant_labor = {
+    value = 1
+    if = { limit = { has_policy = owb_mutant_resident } value = 0.8 }
+    if = { limit = { has_policy = owb_mutant_enslaved } value = 0.6 }
+    if = { limit = { has_policy = owb_mutant_segregated } value = 0.4 }
+    if = { limit = { has_policy = owb_mutant_eradication } value = 0 }
+}
+
+owb_mutant_contract = {
+    value = num_pop_type:owb_mutant_workers
+    if = { limit = { owner = { has_policy = owb_mutant_enslaved } } add = num_pop_type:owb_mutant_slaves }
+    multiply = owner.owb_mutant_labor
+    max = 1
+    multiply = 0.1
+}
+
+owb_mutant_land_active = {
+    value = total_sub_unit_type_count:a_owb_mutant
+    multiply = 50
+}
+
+owb_mutant_land_cap = {
+    value = num_pop_type_in_country:owb_mutant_soldiers
+    multiply = 500
+    add = { value = owb_mutant_workers multiply = 40 }
+    multiply = owb_mutant_service
+
+    subtract = owb_mutant_land_active
+    min = 0
+    floor = yes
+}
+
+owb_mutant_land_ready = {
+    value = 0
+    if = { limit = { has_variable = owb_mutant_land } value = var:owb_mutant_land }
+    max = owb_mutant_land_cap
+    min = 0
+    floor = yes
+}
+
+owb_mutant_land_gain = {
+    value = owb_mutant_land_cap
+    multiply = 0.02
+    ceiling = yes
+    max = { value = owb_mutant_land_cap subtract = owb_mutant_land_ready }
+    min = 0
+}
+
+owb_mutant_land_status = {
+    value = 0
+    if = { limit = { owb_mutant_service = 0 } value = 1 }
+    else_if = { limit = { NOT = { owb_mutant_land_open = yes } } value = 2 }
+    else_if = { limit = { owb_mutant_land_ready < 50 } value = 3 }
+    else_if = { limit = { gold < 15 } value = 4 }
+}
+
+owb_mutant_sea_active = {
+    value = total_sub_unit_type_count:n_owb_mutant
+    multiply = 30
+}
+
+owb_mutant_sea_cap = {
+    value = num_pop_type_in_country:owb_mutant_sailors
+    multiply = 600
+    add = { value = owb_mutant_workers multiply = 10 }
+    multiply = owb_mutant_service
+    if = { limit = { num_of_ports = 0 } value = 0 }
+    subtract = owb_mutant_sea_active
+    min = 0
+    floor = yes
+}
+
+owb_mutant_sea_ready = {
+    value = 0
+    if = { limit = { has_variable = owb_mutant_sea } value = var:owb_mutant_sea }
+    max = owb_mutant_sea_cap
+    min = 0
+    floor = yes
+}
+
+owb_mutant_sea_gain = {
+    value = owb_mutant_sea_cap
+    multiply = 0.02
+    ceiling = yes
+    max = { value = owb_mutant_sea_cap subtract = owb_mutant_sea_ready }
+    min = 0
+}
+
+owb_mutant_sea_status = {
+    value = 0
+    if = { limit = { owb_mutant_service = 0 } value = 1 }
+    else_if = { limit = { NOT = { owb_mutant_sea_open = yes } } value = 2 }
+    else_if = { limit = { owb_mutant_sea_ready < 30 } value = 3 }
+    else_if = { limit = { gold < 25 } value = 4 }
+}
+
+owb_human_rights = {
+    value = 0
+    if = { limit = { has_policy = owb_human_resident } value = 1 }
+    if = { limit = { has_policy = owb_human_enslaved } value = 2 }
+    if = { limit = { has_policy = owb_human_segregated } value = 3 }
+    if = { limit = { has_policy = owb_human_eradication } value = 4 }
+}
+
+owb_human_count_workers = {
+    value = owb_human_workers multiply = 1000 floor = yes
+}
+
+owb_human_count_soldiers = {
+    value = num_pop_type_in_country:soldiers multiply = 1000 floor = yes
+}
+
+owb_human_count_sailors = {
+    value = num_pop_type_in_country:owb_human_sailors multiply = 1000 floor = yes
+}
+
+owb_human_count_slaves = {
+    value = num_pop_type_in_country:slaves multiply = 1000 floor = yes
+}
+
+owb_ghoul_rights = {
+    value = 0
+    if = { limit = { has_policy = owb_ghoul_resident } value = 1 }
+    if = { limit = { has_policy = owb_ghoul_enslaved } value = 2 }
+    if = { limit = { has_policy = owb_ghoul_segregated } value = 3 }
+    if = { limit = { has_policy = owb_ghoul_eradication } value = 4 }
+}
+
+owb_ghoul_count_workers = {
+    value = owb_ghoul_workers multiply = 1000 floor = yes
+}
+
+owb_ghoul_count_soldiers = {
+    value = num_pop_type_in_country:owb_ghoul_soldiers multiply = 1000 floor = yes
+}
+
+owb_ghoul_count_sailors = {
+    value = num_pop_type_in_country:owb_ghoul_sailors multiply = 1000 floor = yes
+}
+
+owb_ghoul_count_slaves = {
+    value = num_pop_type_in_country:owb_ghoul_slaves multiply = 1000 floor = yes
+}
+
+owb_robot_rights = {
+    value = 0
+    if = { limit = { has_policy = owb_robot_resident } value = 1 }
+    if = { limit = { has_policy = owb_robot_enslaved } value = 2 }
+    if = { limit = { has_policy = owb_robot_segregated } value = 3 }
+    if = { limit = { has_policy = owb_robot_eradication } value = 4 }
+}
+
+owb_robot_count_workers = {
+    value = owb_robot_workers multiply = 1000 floor = yes
+}
+
+owb_robot_count_soldiers = {
+    value = num_pop_type_in_country:owb_robot_soldiers multiply = 1000 floor = yes
+}
+
+owb_robot_count_sailors = {
+    value = num_pop_type_in_country:owb_robot_sailors multiply = 1000 floor = yes
+}
+
+owb_robot_count_slaves = {
+    value = num_pop_type_in_country:owb_robot_slaves multiply = 1000 floor = yes
+}
+
+owb_mutant_rights = {
+    value = 0
+    if = { limit = { has_policy = owb_mutant_resident } value = 1 }
+    if = { limit = { has_policy = owb_mutant_enslaved } value = 2 }
+    if = { limit = { has_policy = owb_mutant_segregated } value = 3 }
+    if = { limit = { has_policy = owb_mutant_eradication } value = 4 }
+}
+
+owb_mutant_count_workers = {
+    value = owb_mutant_workers multiply = 1000 floor = yes
+}
+
+owb_mutant_count_soldiers = {
+    value = num_pop_type_in_country:owb_mutant_soldiers multiply = 1000 floor = yes
+}
+
+owb_mutant_count_sailors = {
+    value = num_pop_type_in_country:owb_mutant_sailors multiply = 1000 floor = yes
+}
+
+owb_mutant_count_slaves = {
+    value = num_pop_type_in_country:owb_mutant_slaves multiply = 1000 floor = yes
+}

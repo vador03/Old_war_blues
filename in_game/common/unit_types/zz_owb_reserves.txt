@@ -1,0 +1,79 @@
+﻿a_owb_human = {
+    copy_from = a_age_1_traditions_light_infantry
+    buildable = no
+    levy = no
+    hide = no
+    is_special = yes
+    max_strength = 0.1
+
+}
+
+n_owb_human = {
+    copy_from = n_age_1_traditions_light_ship
+    buildable = no
+    levy = no
+    hide = no
+    is_special = yes
+    crew_size = 0.03
+
+}
+
+a_owb_ghoul = {
+    copy_from = a_age_1_traditions_light_infantry
+    buildable = no
+    levy = no
+    hide = no
+    is_special = yes
+    max_strength = 0.1
+
+}
+
+n_owb_ghoul = {
+    copy_from = n_age_1_traditions_light_ship
+    buildable = no
+    levy = no
+    hide = no
+    is_special = yes
+    crew_size = 0.03
+
+}
+
+a_owb_robot = {
+    copy_from = a_age_1_traditions_heavy_infantry
+    buildable = no
+    levy = no
+    hide = no
+    is_special = yes
+    max_strength = 0.05
+    food_consumption_per_strength = 0
+}
+
+n_owb_robot = {
+    copy_from = n_age_1_traditions_light_ship
+    buildable = no
+    levy = no
+    hide = no
+    is_special = yes
+    crew_size = 0.03
+    food_consumption_per_strength = 0
+}
+
+a_owb_mutant = {
+    copy_from = a_age_1_traditions_heavy_infantry
+    buildable = no
+    levy = no
+    hide = no
+    is_special = yes
+    max_strength = 0.05
+
+}
+
+n_owb_mutant = {
+    copy_from = n_age_1_traditions_light_ship
+    buildable = no
+    levy = no
+    hide = no
+    is_special = yes
+    crew_size = 0.03
+
+}

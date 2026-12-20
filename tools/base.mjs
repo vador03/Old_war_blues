@@ -54,6 +54,7 @@ for (const key of sources.keys()) {
   if (/^in_game\/common\/(situations|disasters)\//.test(key) && !crises.has(name)) topics.add(name);
 }
 function historicEvent(folder, name) {
+  if (folder === 'ai_area_conqest_events' && name === 'hidden_events_for_ai_conquest') return true;
   if (folder === 'exploration' || folder === 'missionevents') return false;
   if (folder === 'DHE' || stories.has(name) || /^(flavor_|d008_)/.test(name)) return true;
   if (folder === 'disaster') return !crises.has(name);
@@ -64,6 +65,7 @@ function historicEvent(folder, name) {
   return /^d009_/.test(name) && name !== 'd009_camels_goods';
 }
 const names = {
+  character_interactions: 'assign_familial_governor',
   international_organizations: 'foreign_league_hre religious_leagues guelphs_and_ghibellines italian_league_1 italian_league_2 italian_league_3 foreign_league_balkan foreign_league_france foreign_league_iberia red_turban_rebels',
   international_organization_special_statuses: 'italian_leagues',
   international_organization_land_ownership_rules: 'italian_wars_land_ownership',
@@ -95,6 +97,8 @@ const names = {
   on_action: 'on_country_specific_pulse migrations treasure_voyage',
 };
 for (const key of Object.keys(names)) names[key] = words(names[key]);
+names.peace_treaties.add('dissolve_league').add('recapture_emperor');
+names.international_organizations.add('japanese_shogunate');
 
 for (const [key, file] of sources) {
   const [stage, group, folder] = key.split('/');
@@ -186,11 +190,26 @@ const ages = clean(source(ageFile)).replace(/\byear\s*=\s*(\d+)/g, (_, year) => 
 if (ageCount !== 6) throw Error('Vérifier le calendrier des âges');
 masks.set(ageFile, ages);
 
+// Les modèles militaires sont aussi utilisés par les levées. Garder leurs coûts.
+const militaryDemand = 'in_game/common/goods_demand/d009_battle_for_the_strait_demands.txt';
+if (sources.has(militaryDemand)) {
+  const costs = clean(source(militaryDemand)).split(/^cas_dismantled_forts_salvage\s*=/m)[0].trim();
+  if ((costs.match(/category\s*=\s*regiment_/g)||[]).length !== 6) throw Error(militaryDemand);
+  masks.set(militaryDemand, costs+'\n');
+}
 const ids = new Set();
 const canonical = id => id.replace(/\.0+(\d+)$/, '.$1');
 for (const key of sources.keys()) {
   if (!key.startsWith('in_game/events/') || masks.has(key)) continue;
-  for (const match of clean(source(key)).matchAll(/^\s*([\w]+\.\d+)\s*=\s*\{/gm)) ids.add(canonical(match[1]));
+  let data = clean(source(key));
+  if (/\/(earthquake_events|pirate_events|economy\/prices)\.txt$/.test(key)) {
+    const parts = data.split(/(?=^\s*\w+\.\d+\s*=\s*\{)/m);
+    const kept = parts.filter(p => !/^\s*(earthquake_events\.(?!9[012]\b)\d+|pirate_events\.2|prices\.7)\s*=/.test(p));
+    for (const part of parts) if ((part.match(/\{/g)||[]).length !== (part.match(/\}/g)||[]).length) throw Error('Découpage à vérifier : '+key);
+    data = kept.join('').trimEnd()+'\n';
+    masks.set(key,data);
+  }
+  for (const match of data.matchAll(/^\s*([\w]+\.\d+)\s*=\s*\{/gm)) ids.add(canonical(match[1]));
 }
 const omitEvent = id => !ids.has(canonical(id)) || /^flavor_|^earthquake_events\.(?!9[012]$)|^rebel\.1$|^privilege_events\.(100|110)$/.test(id);
 
@@ -229,6 +248,7 @@ function render(list, indent = '') {
 const removeHook = /^(?:yearly_(?:flavor_|hre_|infidel_|iberian_)|earthquake_yearly_pulse|on_(?:new_appanage|vassalized_appanage|former_independent_appanage|country_specific_pulse|tamil_|timurid_|prussian_|hafsid_|milanese_|ruler_death_delhi|albanian_|papal_|papacy_|disloyal_independent_appanage)|delhi_four_yearly|france_naples_|wor_on_|cloth_silk_guild_|cardinal_seat_|religion_flavor_pulse_.+|four_yearly_country_pulse_\d+|maghrebi_)/;
 const historic = /jacquerie_revolt|english_civil_war|protestant_union|catholic_league|government_reform:(?:altepetl|anatolian_beylik|reformed_nahuatl_society|theme_system)|pope_countries|region:russian_region|french_appanage|french_feudal_nobility|gold_fleet_nueva_espana|gold_fleet_tierra_firme|japanese_shogunate|middle_kingdom|tatar_yoke|\bformable_country:|schismatic_clergy|\bc:[A-Z0-9]{3}\b|\bcharacter:[a-z]|\b(?:tag|has_or_had_tag|original_tag)\s*=\s*[A-Z0-9]{3}\b|(?:^|[\s:._])hre\b|\bhre_|_hre_|\bimperial_circle|\bsituation:|\bflavor_|battle_for_the_strait|golden_century|albanian_migration|mal_founding_expedition|POR_into_the_beyond|maghreb_set_up|setup_area_preferences|iberian_union|\b(?:byz|fra|pap|tur|jap|chi|kor|maj|tim|swe|teu|eng|cas|ara|gra|por|ven|mlo|rus|d009|d008)_/i;
 function forbidden(code) {
+  if (/\b(iw_increase_tension_effect|hafsid_succession_effect)\b/.test(code)) return true;
   if (historic.test(code)) return true;
   for (const m of code.matchAll(/\b([a-zA-Z_]\w*\.\d+)\b/g)) if (omitEvent(m[1])) return true;
   for (const m of code.matchAll(/\bon_action\s*=\s*(\w+)/g)) if (removeHook.test(m[1])) return true;
@@ -325,6 +345,32 @@ function prune(list, matches) {
 function limit(entry) {
   return render(entry.val.filter(e => e.key === 'limit'));
 }
+// Références historiques résiduelles relevées par le chargeur EU5 1.4.10.
+// Conserver les préférences génériques et les autres déblocages technologiques.
+editBlocks('in_game/common/area_preferences/conquest_preferences.txt', entries => {
+  prune(entries, e => e.val.some(v => v.key === 'formable_country'));
+});
+for (const name of ['culture_group_polish','culture_ligurian','culture_marathi',
+  'culture_netherlands','culture_russian','region_balkans','region_carpathia']) {
+  editBlocks('in_game/common/advances/'+name+'.txt', entries => {
+    // Relier l'avancée suivante au prérequis du maillon supprimé.
+    for (const entry of entries) for (const field of entry.val) {
+      if (field.key === 'requires' && field.val === 'mhr_ashta_pradhan_advance')
+        field.val = 'reformation_subject_opinions_advance';
+    }
+    prune(entries, e => e.val.some(v => /^unlock_(government_reform|town_rights)$/.test(v.key)
+      && /^(voivode_reform|alberghi_28|mhr_ashta_pradhan|flemish_cloth_industries_right|the_mestnichestvo)$/.test(v.val)));
+  });
+}
+editBlocks('in_game/events/government/societal_values.txt', entries => {
+  prune(entries, e => e.key === 'option' && render([e]).includes('change_imperial_authority'));
+});
+// Les scripts de test fournis avec EU5 et les votes communs appellent ces effets.
+// Les garder comme points d'entrée sans effet évite de remplacer ces fichiers mixtes.
+const legacyCalls = ['change_imperial_authority',
+  ...['proposal','pass','reject','vote','abstain'].map(k => 'council_of_trent_'+k+'_effect')];
+masks.set('in_game/common/scripted_effects/zz_owb_compatibility.txt',
+  legacyCalls.map(k => k + ' = {}').join('\n')+'\n');
 for (const name of ['character_interactions/banish_character','disasters/succession_crisis',
   'international_organizations/union','country_interactions/surrender_civil_war']) {
   editBlocks('in_game/common/' + name + '.txt', entries => {
@@ -422,7 +468,8 @@ for (const key of sources.keys()) {
 let created = 0, problems = 0;
 for (const [key, body] of masks) {
   const dest = path.join(mod, key);
-  const expected = header + body;
+  // Le lecteur des scénarios traite le BOM comme une partie de la première clé.
+  const expected = (key.startsWith('main_menu/setup/') ? header.slice(1) : header) + body;
   if (write && !fs.existsSync(dest)) {
     fs.mkdirSync(path.dirname(dest), {recursive: true});
     fs.writeFileSync(dest, expected, {flag: 'wx'});

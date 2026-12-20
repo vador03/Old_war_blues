@@ -1,0 +1,113 @@
+﻿namespace = owb_muster
+
+owb_muster.1 = {
+    type = country_event
+    title = owb_muster.1.title
+    desc = owb_muster.1.desc
+    outcome = neutral
+    option = {
+        name = owb_muster_confirm
+        trigger = { owb_human_land_eligible = yes }
+        hidden_effect = { owb_human_land_recruit = yes }
+    }
+    option = { name = owb_muster_cancel }
+}
+
+owb_muster.11 = {
+    type = country_event
+    title = owb_muster.11.title
+    desc = owb_muster.11.desc
+    outcome = neutral
+    option = {
+        name = owb_muster_confirm
+        trigger = { owb_human_sea_eligible = yes }
+        hidden_effect = { owb_human_sea_recruit = yes }
+    }
+    option = { name = owb_muster_cancel }
+}
+
+owb_muster.2 = {
+    type = country_event
+    title = owb_muster.2.title
+    desc = owb_muster.2.desc
+    outcome = neutral
+    option = {
+        name = owb_muster_confirm
+        trigger = { owb_ghoul_land_eligible = yes }
+        hidden_effect = { owb_ghoul_land_recruit = yes }
+    }
+    option = { name = owb_muster_cancel }
+}
+
+owb_muster.12 = {
+    type = country_event
+    title = owb_muster.12.title
+    desc = owb_muster.12.desc
+    outcome = neutral
+    option = {
+        name = owb_muster_confirm
+        trigger = { owb_ghoul_sea_eligible = yes }
+        hidden_effect = { owb_ghoul_sea_recruit = yes }
+    }
+    option = { name = owb_muster_cancel }
+}
+
+owb_muster.3 = {
+    type = country_event
+    title = owb_muster.3.title
+    desc = owb_muster.3.desc
+    outcome = neutral
+    option = {
+        name = owb_muster_confirm
+        trigger = { owb_robot_land_eligible = yes }
+        hidden_effect = { owb_robot_land_recruit = yes }
+    }
+    option = { name = owb_muster_cancel }
+}
+
+owb_muster.13 = {
+    type = country_event
+    title = owb_muster.13.title
+    desc = owb_muster.13.desc
+    outcome = neutral
+    option = {
+        name = owb_muster_confirm
+        trigger = { owb_robot_sea_eligible = yes }
+        hidden_effect = { owb_robot_sea_recruit = yes }
+    }
+    option = { name = owb_muster_cancel }
+}
+
+owb_muster.4 = {
+    type = country_event
+    title = owb_muster.4.title
+    desc = owb_muster.4.desc
+    outcome = neutral
+    option = {
+        name = owb_muster_confirm
+        trigger = { owb_mutant_land_eligible = yes }
+        hidden_effect = { owb_mutant_land_recruit = yes }
+    }
+    option = { name = owb_muster_cancel }
+}
+
+owb_muster.14 = {
+    type = country_event
+    title = owb_muster.14.title
+    desc = owb_muster.14.desc
+    outcome = neutral
+    option = {
+        name = owb_muster_confirm
+        trigger = { owb_mutant_sea_eligible = yes }
+        hidden_effect = { owb_mutant_sea_recruit = yes }
+    }
+    option = { name = owb_muster_cancel }
+}
+
+owb_muster.90 = {
+    type = country_event
+    title = owb_muster.90.title
+    desc = owb_muster.90.desc
+    outcome = neutral
+    option = { name = owb_muster_close }
+}

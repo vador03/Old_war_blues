@@ -1,0 +1,271 @@
+﻿owb_rights_human = {
+    law_category = military
+    owb_human_citizen = {
+        days = 1
+        on_activate = { }
+    }
+    owb_human_resident = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_human_population > 0 }
+                add_stability = -1
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_human_pop = yes }
+                        add_pop_satisfaction = -0.01
+                    }
+                }
+            }
+        }
+    }
+    owb_human_enslaved = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_human_population > 0 }
+                add_stability = -3
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_human_pop = yes }
+                        add_pop_satisfaction = -0.05
+                    }
+                }
+            }
+        }
+    }
+    owb_human_segregated = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_human_population > 0 }
+                add_stability = -2
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_human_pop = yes }
+                        add_pop_satisfaction = -0.03
+                    }
+                }
+            }
+        }
+    }
+    owb_human_eradication = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_human_population > 0 }
+                add_stability = -10
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_human_pop = yes }
+                        add_pop_satisfaction = -0.15
+                    }
+                }
+            }
+        }
+    }
+}
+
+owb_rights_ghoul = {
+    law_category = military
+    owb_ghoul_citizen = {
+        days = 1
+        on_activate = { }
+    }
+    owb_ghoul_resident = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_ghoul_population > 0 }
+                add_stability = -1
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_ghoul_pop = yes }
+                        add_pop_satisfaction = -0.01
+                    }
+                }
+            }
+        }
+    }
+    owb_ghoul_enslaved = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_ghoul_population > 0 }
+                add_stability = -3
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_ghoul_pop = yes }
+                        add_pop_satisfaction = -0.05
+                    }
+                }
+            }
+        }
+    }
+    owb_ghoul_segregated = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_ghoul_population > 0 }
+                add_stability = -2
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_ghoul_pop = yes }
+                        add_pop_satisfaction = -0.03
+                    }
+                }
+            }
+        }
+    }
+    owb_ghoul_eradication = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_ghoul_population > 0 }
+                add_stability = -10
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_ghoul_pop = yes }
+                        add_pop_satisfaction = -0.15
+                    }
+                }
+            }
+        }
+    }
+}
+
+owb_rights_robot = {
+    law_category = military
+    owb_robot_citizen = {
+        days = 1
+        on_activate = { }
+    }
+    owb_robot_resident = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_robot_population > 0 }
+                add_stability = -1
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_robot_pop = yes }
+                        add_pop_satisfaction = -0.01
+                    }
+                }
+            }
+        }
+    }
+    owb_robot_enslaved = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_robot_population > 0 }
+                add_stability = -3
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_robot_pop = yes }
+                        add_pop_satisfaction = -0.05
+                    }
+                }
+            }
+        }
+    }
+    owb_robot_segregated = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_robot_population > 0 }
+                add_stability = -2
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_robot_pop = yes }
+                        add_pop_satisfaction = -0.03
+                    }
+                }
+            }
+        }
+    }
+    owb_robot_eradication = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_robot_population > 0 }
+                add_stability = -10
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_robot_pop = yes }
+                        add_pop_satisfaction = -0.15
+                    }
+                }
+            }
+        }
+    }
+}
+
+owb_rights_mutant = {
+    law_category = military
+    owb_mutant_citizen = {
+        days = 1
+        on_activate = { }
+    }
+    owb_mutant_resident = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_mutant_population > 0 }
+                add_stability = -1
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_mutant_pop = yes }
+                        add_pop_satisfaction = -0.01
+                    }
+                }
+            }
+        }
+    }
+    owb_mutant_enslaved = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_mutant_population > 0 }
+                add_stability = -3
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_mutant_pop = yes }
+                        add_pop_satisfaction = -0.05
+                    }
+                }
+            }
+        }
+    }
+    owb_mutant_segregated = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_mutant_population > 0 }
+                add_stability = -2
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_mutant_pop = yes }
+                        add_pop_satisfaction = -0.03
+                    }
+                }
+            }
+        }
+    }
+    owb_mutant_eradication = {
+        days = 1
+        on_activate = {
+            if = {
+                limit = { owb_mutant_population > 0 }
+                add_stability = -10
+                every_owned_location = {
+                    every_pop = {
+                        limit = { owb_mutant_pop = yes }
+                        add_pop_satisfaction = -0.15
+                    }
+                }
+            }
+        }
+    }
+}

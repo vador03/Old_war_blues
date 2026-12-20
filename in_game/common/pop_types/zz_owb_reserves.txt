@@ -1,0 +1,155 @@
+﻿owb_human_sailors = {
+    color = rgb { 67 152 228 }
+    power_per_pop = 0.05
+    grow = yes
+    pop_food_consumption = 1
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_ghoul_workers = {
+    color = rgb { 206 151 71 }
+    power_per_pop = 0.05
+    grow = yes
+    pop_food_consumption = 1
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_ghoul_soldiers = {
+    color = rgb { 182 95 43 }
+    power_per_pop = 0.05
+    grow = yes
+    pop_food_consumption = 1
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_ghoul_sailors = {
+    color = rgb { 238 187 107 }
+    power_per_pop = 0.05
+    grow = yes
+    pop_food_consumption = 1
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_ghoul_slaves = {
+    color = rgb { 145 84 58 }
+    power_per_pop = 0
+    grow = yes
+    pop_food_consumption = 1
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_robot_workers = {
+    color = rgb { 118 165 186 }
+    power_per_pop = 0.05
+    grow = no
+    pop_food_consumption = 0
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_robot_soldiers = {
+    color = rgb { 78 104 144 }
+    power_per_pop = 0.05
+    grow = no
+    pop_food_consumption = 0
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_robot_sailors = {
+    color = rgb { 147 211 220 }
+    power_per_pop = 0.05
+    grow = no
+    pop_food_consumption = 0
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_robot_slaves = {
+    color = rgb { 83 101 118 }
+    power_per_pop = 0
+    grow = no
+    pop_food_consumption = 0
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_mutant_workers = {
+    color = rgb { 116 162 75 }
+    power_per_pop = 0.05
+    grow = yes
+    pop_food_consumption = 1
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_mutant_soldiers = {
+    color = rgb { 76 117 62 }
+    power_per_pop = 0.05
+    grow = yes
+    pop_food_consumption = 1
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_mutant_sailors = {
+    color = rgb { 152 188 85 }
+    power_per_pop = 0.05
+    grow = yes
+    pop_food_consumption = 1
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}
+
+owb_mutant_slaves = {
+    color = rgb { 85 103 51 }
+    power_per_pop = 0
+    grow = yes
+    pop_food_consumption = 1
+    assimilation_conversion_factor = 0.5
+    migration_factor = 0.05
+    promotion_factor = 0
+    city_graphics = 0.05
+    peasants_estate = {}
+}

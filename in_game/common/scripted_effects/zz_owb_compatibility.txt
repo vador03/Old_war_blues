@@ -1,0 +1,7 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+change_imperial_authority = {}
+council_of_trent_proposal_effect = {}
+council_of_trent_pass_effect = {}
+council_of_trent_reject_effect = {}
+council_of_trent_vote_effect = {}
+council_of_trent_abstain_effect = {}

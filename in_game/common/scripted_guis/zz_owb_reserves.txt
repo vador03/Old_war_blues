@@ -1,0 +1,87 @@
+﻿owb_human_land_order = {
+    scope = country
+    is_shown = { is_ai = no }
+    is_valid = { owb_human_land_eligible = yes }
+    effect = {
+        root = {
+            if = { limit = { owb_human_land_eligible = yes } trigger_event_non_silently = owb_muster.1 }
+        }
+    }
+}
+
+owb_human_sea_order = {
+    scope = country
+    is_shown = { is_ai = no }
+    is_valid = { owb_human_sea_eligible = yes }
+    effect = {
+        root = {
+            if = { limit = { owb_human_sea_eligible = yes } trigger_event_non_silently = owb_muster.11 }
+        }
+    }
+}
+
+owb_ghoul_land_order = {
+    scope = country
+    is_shown = { is_ai = no }
+    is_valid = { owb_ghoul_land_eligible = yes }
+    effect = {
+        root = {
+            if = { limit = { owb_ghoul_land_eligible = yes } trigger_event_non_silently = owb_muster.2 }
+        }
+    }
+}
+
+owb_ghoul_sea_order = {
+    scope = country
+    is_shown = { is_ai = no }
+    is_valid = { owb_ghoul_sea_eligible = yes }
+    effect = {
+        root = {
+            if = { limit = { owb_ghoul_sea_eligible = yes } trigger_event_non_silently = owb_muster.12 }
+        }
+    }
+}
+
+owb_robot_land_order = {
+    scope = country
+    is_shown = { is_ai = no }
+    is_valid = { owb_robot_land_eligible = yes }
+    effect = {
+        root = {
+            if = { limit = { owb_robot_land_eligible = yes } trigger_event_non_silently = owb_muster.3 }
+        }
+    }
+}
+
+owb_robot_sea_order = {
+    scope = country
+    is_shown = { is_ai = no }
+    is_valid = { owb_robot_sea_eligible = yes }
+    effect = {
+        root = {
+            if = { limit = { owb_robot_sea_eligible = yes } trigger_event_non_silently = owb_muster.13 }
+        }
+    }
+}
+
+owb_mutant_land_order = {
+    scope = country
+    is_shown = { is_ai = no }
+    is_valid = { owb_mutant_land_eligible = yes }
+    effect = {
+        root = {
+            if = { limit = { owb_mutant_land_eligible = yes } trigger_event_non_silently = owb_muster.4 }
+        }
+    }
+}
+
+owb_mutant_sea_order = {
+    scope = country
+    is_shown = { is_ai = no }
+    is_valid = { owb_mutant_sea_eligible = yes }
+    effect = {
+        root = {
+            if = { limit = { owb_mutant_sea_eligible = yes } trigger_event_non_silently = owb_muster.14 }
+        }
+    }
+}

@@ -1,0 +1,1 @@
+﻿INJECT:metallurgy = { unlock_building = owb_robot_factory }
