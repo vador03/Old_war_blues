@@ -6,13 +6,44 @@ import {fileURLToPath} from 'node:url';
 const source = fileURLToPath(new URL('../',import.meta.url));
 const groups = ['human','ghoul','robot','mutant'];
 const stocks = groups.flatMap(r=>['land','sea'].map(b=>'owb_'+r+'_'+b));
+function muteTestProfile(folder) {
+  const dir=fs.realpathSync(folder);
+  if(!/^OWB-QA-[a-zA-Z0-9]{6}$/.test(path.basename(dir))) throw Error('Profil temporaire OWB requis.');
+  const meta=JSON.parse(fs.readFileSync(path.join(dir,'mod/OWB_QA/.metadata/metadata.json'),'utf8'));
+  if(meta.id!=='owb_qa') throw Error('Identifiant de test absent.');
+  const file=path.join(dir,'pdx_settings.json');
+  if(fs.existsSync(file)&&fs.lstatSync(file).isSymbolicLink())throw Error('Profil lié refusé.');
+  const cfg=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{};
+  cfg.System??={};
+  cfg.System.language??='l_french';
+  const audio=cfg.Audio??={};
+  audio['volume.bus:/']=0;
+  for(const name of ['MUSIC','UI','UI_CLOCK','SFX','AMBIENT_MAP','ARMIES','AMBIENT_MAP_BACKGROUND','AMBIENT_OBJECTS','AMBIENT_PANEL','MUSIC_DENSITY'])
+    audio['volume.vca:/'+name]=0;
+  for(const key of Object.keys(audio))if(key.startsWith('volume.'))audio[key]=0;
+  fs.writeFileSync(file,JSON.stringify(cfg,null,2));
+}
+if(process.argv[2]==='--mute') {
+  muteTestProfile(process.argv[3]);
+  process.exit(0);
+}
 if (process.argv[2] === '--check') {
   const dir = process.argv[3];
   if (!dir) throw Error('Indiquer le répertoire du profil de test après --check.');
-  const log = fs.readFileSync(path.join(dir,'logs','error.log'),'utf8');
+  const logs=path.join(dir,'logs');
+  const files=fs.readdirSync(logs).filter(f=>/^error(?:\.\d+)?\.log$/.test(f));
+  if(!files.includes('error.log')) throw Error('Journal EU5 absent.');
+  const log=files.map(f=>fs.readFileSync(path.join(logs,f),'utf8')).join('\n');
   const signals = [...log.matchAll(/OWB_QA (PASS|FAIL|BLOCKED) (owb_\w+)/g)];
-  const errors = log.split(/\r?\n/).filter(line=>/zz_owb_|zzz_owb_|owb_muster|army_builder\.gui|setup\/2265|\bowb_(?:robot|mutant|ghoul|human)_|\bQAW\b/i.test(line)
-    && !line.includes('OWB_QA '));
+  const gui=fs.readFileSync(path.join(dir,'mod/OWB_QA/in_game/gui/army_builder.gui'),'utf8').split(/\r?\n/);
+  const start=gui.findIndex(line=>line.includes('# OWB_BEGIN'))+1;
+  const end=gui.findIndex(line=>line.includes('# OWB_END'))+1;
+  if(!start||end<=start)throw Error('Panneau OWB absent du profil.');
+  const errors=log.split(/\r?\n/).filter(line=>{
+    if(line.includes('OWB_QA '))return false;
+    const n=Number(line.match(/army_builder\.gui:(\d+)/)?.[1]);
+    return (n>=start && n<=end)||/zz_owb_|zzz_owb_|owb_muster|setup\/2265|\bowb_(?:robot|mutant|ghoul|human|qa)_?|\bQAW\b/i.test(line);
+  });
   for (const msg of errors.slice(0,8)) console.error(msg.slice(0,260));
   let ok = 0;
   for (const k of stocks) {
@@ -21,7 +52,9 @@ if (process.argv[2] === '--check') {
     console.log(k,results.join(', ') || 'AUCUN RÉSULTAT');
   }
   console.log(ok+'/8 réussites uniques · '+errors.length+' lignes de diagnostic à examiner');
-  if (!signals.length) console.log('Aucun contrôle exécuté dans ce journal. Vérifier la partie et les deux passages mensuels.');
+  if (!signals.length) console.log(log.includes('OWB_QA COUNTRY')?'Le pays de test a été atteint sans résultat.':
+    log.includes('OWB_QA START')?'Le test a démarré mais son événement pays ne s’est pas exécuté.':
+    'Aucun résultat de recrutement. Le journal ne confirme pas le lancement du scénario de test.');
   process.exit(ok===stocks.length && !errors.length && signals.length===stocks.length ? 0 : 1);
 }
 const profile = fs.mkdtempSync(path.join(path.resolve(process.argv[2] || os.tmpdir()),'OWB-QA-'));
@@ -35,6 +68,7 @@ const put = (p,txt) => {
 };
 put('.metadata/metadata.json',JSON.stringify({...JSON.parse(fs.readFileSync(path.join(source,'.metadata/metadata.json'))),
   name:'OWB · Test des réserves', id:'owb_qa', short_description:'Profil local de test des réserves.'},null,2));
+muteTestProfile(profile);
 fs.writeFileSync(path.join(profile,'playsets.json'),JSON.stringify({
   file_version:'1.0.0',playsets:[{name:'OWB QA',isActive:true,isAutomaticallySorted:false,
     orderedListMods:[{path:mod.replaceAll('\\','/')+'/',isEnabled:true}],
@@ -88,11 +122,18 @@ building_manager = {
     armory = { tag = QAW level = 1 location = london }
     owb_robot_factory = { tag = QAW level = 1 location = london }
 }`);
+// Le générateur automatique d'EU5 demande cette clé technique au démarrage.
+// Dans la copie d'essai elle pointe toujours sur la date et les données de 2265.
+const bookmarkKey = process.argv.includes('--startup')?'bookmark_1337':'bookmark_2265';
+const bookmarkPath='main_menu/common/bookmarks/00_bookmarks.txt';
+const bookmark=fs.readFileSync(path.join(source,bookmarkPath),'utf8');
+if (!/start_date\s*=\s*2265\.1\.1\b/.test(bookmark)||!bookmark.includes('"setup/2265"'))throw Error('Départ de test incorrect.');
+put(bookmarkPath,bookmark.replace('bookmark_2265',bookmarkKey));
 put('main_menu/common/scenarios/00_scenarios.txt',`QAW_scenario = {
     country = QAW
     player_playstyle = MILITARY
     player_proficiency = NOVICE
-    bookmark = bookmark_2265
+    bookmark = ${bookmarkKey}
 }`);
 const checks = stocks.map(k=>{
   const [,r,b] = k.split('_');

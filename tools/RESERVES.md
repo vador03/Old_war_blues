@@ -81,24 +81,24 @@ node tools/reserves.mjs
 node tools/test-reserves.mjs
 ```
 
-Le dernier outil interprète le sous-ensemble des scripts produit pour le prototype et simule les primitives du moteur. Il teste chaque débit, les sept soldes non concernés, l’or, une seconde tentative sans stock, les blocages, l’échec de création, le gain mensuel et 25 combinaisons de production. Il ne dessine pas l’interface et ne charge pas de sauvegarde.
+Le dernier outil interprète le sous-ensemble des scripts produit pour le prototype et simule les primitives du moteur. Il isole les 16 couples groupe et métier, puis teste les 20 politiques avec et sans population concernée. Il contrôle chaque débit, les sept soldes non concernés, l’or, une seconde tentative sans stock, les blocages, l’échec de création, le gain mensuel et 25 combinaisons de production. Il ne dessine pas l’interface et ne charge pas de sauvegarde.
 
 Pour changer les paramètres, modifier `tools/reserves.mjs`, puis exécuter `node tools/reserves.mjs --write`. Cette commande régénère les fichiers OWB, dont une adaptation du panneau de recrutement de la version installée. Les modifications manuelles des fichiers générés peuvent être écrasées. Un autre mod remplaçant `army_builder.gui` demandera une fusion. Les deux générateurs acceptent le chemin du répertoire `game` comme argument supplémentaire.
 
 ### Essai isolé dans EU5
 
-Fermer EU5 avant de lancer une autre instance. Le script ci-dessous crée une copie temporaire sur E et utilise son propre dossier de profil. Il laisse les sélections de mods et sauvegardes habituelles intactes.
+Depuis la racine du mod, le lanceur ci-dessous crée une copie temporaire sur E. Il utilise un profil distinct, fixe le volume principal et tous ses canaux à zéro, puis lance EU5 en arrière-plan avec le rendu désactivé. Il refuse de démarrer si EU5 est déjà ouvert. Il ne modifie ni les réglages audio de Windows ni les sélections de mods et sauvegardes habituelles.
 
 ```powershell
-$profil = node tools/essai-reserves.mjs 'E:\'
-$bin = 'D:\SteamLibrary\steamapps\common\Europa Universalis V\binaries'
-Start-Process -FilePath "$bin\eu5.exe" -WorkingDirectory $bin -ArgumentList '-debug','-userdir',$profil,'-windowed'
+.\tools\essai-silencieux.ps1
 ```
 
-1. Vérifier la sélection **OWB QA**. Lancer une partie avec QAW à Londres et laisser passer deux impulsions mensuelles. Le premier passage prépare les technologies, le second tente les huit recrutements.
-2. Lire le résultat avec `node tools/essai-reserves.mjs --check $profil`. Les messages sont volontairement écrits dans le journal des erreurs. Il faut huit résultats PASS distincts. FAIL signifie que le compteur, l’or, les réserves OWB ou les réserves natives divergent. BLOCKED signale un prérequis manquant. L’absence de résultat ne prouve rien.
-3. Vérifier manuellement la fenêtre de confirmation, l’annulation, les soldes affichés, le filtre et le changement de loi. Contrôler une unité terrestre et un bateau après sauvegarde et rechargement. Comparer les renforts natifs avant et après une perte.
+Le lanceur s’arrête après les huit résultats ou au bout de 12 minutes par défaut. Il ferme uniquement le processus qu’il a lancé et garde le journal dans le dossier indiqué au démarrage. Il est possible de le relire avec `node tools/essai-reserves.mjs --check "chemin du profil"`. Les messages sont volontairement écrits dans le journal des erreurs. Il faut huit résultats PASS distincts. FAIL signifie que le compteur, l’or, les réserves OWB ou les réserves natives divergent. BLOCKED signale un prérequis manquant. L’absence de résultat ne prouve rien.
 
-Pour exécuter les contrôles dès la génération du monde, ajouter `--startup` après le chemin du disque dans la commande de création du profil. Dans ce mode, le test appelle directement le calcul mensuel une fois dans un événement du pays QAW. Il ne valide donc ni le déclenchement mensuel normal, ni les boutons. Les marqueurs `OWB_QA START` et `OWB_QA COUNTRY` indiquent respectivement le démarrage du test et son entrée dans le pays. Ils ne remplacent pas les huit résultats.
+Le lanceur utilise `--startup` pour appeler directement le calcul mensuel une fois dans un événement du pays QAW. Dans cette seule copie, le nom technique `bookmark_1337` demandé par le moteur pointe sur la date du 1er janvier 2265 et le répertoire `setup/2265`. La campagne normale garde sa clé `bookmark_2265`. Ce test ne valide ni le déclenchement mensuel normal, ni les boutons. Les marqueurs `OWB_QA START` et `OWB_QA COUNTRY` indiquent respectivement le démarrage du test et son entrée dans le pays. Ils ne remplacent pas les huit résultats.
+
+Le lecteur de résultats inclut les journaux numérotés d’un même lancement. Il signale les erreurs relatives aux fichiers OWB, aux données du scénario et aux lignes ajoutées au panneau de recrutement. Il ne contrôle pas les autres erreurs de la base EU5. Utiliser une copie neuve par essai pour ne pas confondre deux journaux.
+
+Pour préparer séparément un scénario mensuel sans démarrer le jeu, exécuter `node tools/essai-reserves.mjs 'E:\'`. Dans ce scénario, le premier passage mensuel prépare les technologies et le second tente les huit recrutements. Les vérifications visuelles portent sur la confirmation, l’annulation, les soldes, le filtre et le changement de loi. La persistance des unités doit être contrôlée après sauvegarde et rechargement, puis les renforts natifs après une perte.
 
 Le scénario d’essai n’est jamais inclus dans la campagne normale. Les fichiers d’une copie déjà créée ne sont pas mis à jour automatiquement. Les fichiers du dossier de scénario `main_menu/setup/2265` doivent être enregistrés en UTF-8 sans BOM. EU5 interprète le BOM comme une partie de la première clé dans ce dossier. Les traductions, elles, conservent leur BOM.

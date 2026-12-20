@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 
 const mod = fileURLToPath(new URL('../', import.meta.url));
 const args = process.argv.slice(2);
@@ -139,6 +140,7 @@ masks.set('loading_screen/common/defines/zz_owb_dates.txt',
 const setup = 'main_menu/setup/2265/';
 for (const name of mapData) {
   source('main_menu/setup/1337/' + name + '.txt');
+  if (name === '06_pops') continue; // Le scénario possède sa propre démographie.
   masks.set(setup + name + '.txt', 'include = "setup/1337/' + name + '"\n');
 }
 masks.set(setup + '10_countries.txt', '');
@@ -485,3 +487,9 @@ for (const prefix of ['in_game/setup/countries/', 'main_menu/setup/', 'in_game/e
 }
 console.log(masks.size, 'fichiers vérifiés dont', created, 'créés et', problems, 'écarts.');
 if (problems) process.exitCode = 1;
+// Vérifier les populations séparément. Ne jamais régénérer un scénario existant ici.
+const population = path.join(mod, setup, '06_pops.txt');
+if (write && !problems && !fs.existsSync(population)) {
+  execFileSync(process.execPath, [path.join(mod, 'tools/population.mjs'), '--create', game], {stdio: 'inherit'});
+}
+execFileSync(process.execPath, [path.join(mod, 'tools/test-population.mjs'), game], {stdio: 'inherit'});

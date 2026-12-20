@@ -1,0 +1,791 @@
+﻿location_id;location_name;continent;region;population_estimate_2265;statut;motif
+pende;Pende;Afrique;central_africa_region;4229;Intégrée • À vérifier;Libellé français partagé avec une clé culturelle
+saint_katrine;Saint Katrine;Afrique;egypt_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kharga;Kharga;Afrique;egypt_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+afrera;Afrera;Afrique;ethiopia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+balho;Balho;Afrique;ethiopia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dallol;Dallol;Afrique;ethiopia_region;69;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+boa_vista;Boa Vista;Afrique;guinea_region;223;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+fogo;Fogo;Afrique;guinea_region;254;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+santiago;Santiago;Afrique;guinea_region;285;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+santo_antao;Santo Antão;Afrique;guinea_region;313;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+sao_nicolao;São Nicolao;Afrique;guinea_region;282;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+sao_tome;São Tomé;Afrique;guinea_region;406;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+angra;Angra;Afrique;macaronesia_region;888;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+horta;Horta;Afrique;macaronesia_region;1040;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+ponta_delgada;Ponta Delgada;Afrique;macaronesia_region;878;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+santa_cruz_flores;Santa Cruz das Flores;Afrique;macaronesia_region;824;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+funchal;Funchal;Afrique;macaronesia_region;334;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+mauritius;Mauritius;Afrique;madagascar_region;825;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+reunion;Reunion;Afrique;madagascar_region;451;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+rodrigues;Rodrigues;Afrique;madagascar_region;675;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+abalessa;Abalessa;Afrique;maghreb_region;75;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ngoussa;N'Goussa;Afrique;maghreb_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tazirbu;Tazirbu;Afrique;maghreb_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+douz;Douz;Afrique;maghreb_region;74;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tadmekka;Tadmekka;Afrique;sahel_region;87;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+akjoujt;Akjoujt;Afrique;sahel_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+aoudaghost;Aoudaghost;Afrique;sahel_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+atar;Atar;Afrique;sahel_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+azougui;Azougui;Afrique;sahel_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+chingetti;Chingetti;Afrique;sahel_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+idjil;Idjil;Afrique;sahel_region;71;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nema;Néma;Afrique;sahel_region;69;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tichit;Tichit;Afrique;sahel_region;66;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tidjikja;Tidjikja;Afrique;sahel_region;74;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+wadan;Wadan;Afrique;sahel_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ain_galaka;Ain Galaka;Afrique;sahel_region;89;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+djado;Djado;Afrique;sahel_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ounianga;Ounianga;Afrique;sahel_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qatrun;Qatrun;Afrique;sahel_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sherda;Sherda;Afrique;sahel_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tekro;Tekro;Afrique;sahel_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zouar;Zouar;Afrique;sahel_region;87;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+araouane;Araouane;Afrique;sahel_region;93;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+taghaza;Taghaza;Afrique;sahel_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+taoudenni;Taoudenni;Afrique;sahel_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+erigavo;Erigavo;Afrique;somalia_region;81;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+st_helena;St. Helena;Afrique;south_atlantic_region;991;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Île classée dans l’Atlantique par EU5, regroupement géographique de travail
+gainou;Gainou;Afrique;southern_africa_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+karas;X'karas;Afrique;southern_africa_region;47;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kharooan;Kharooan;Afrique;southern_africa_region;48;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+a_keis;Çaqkeis;Afrique;southern_africa_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+gamka;Gamka;Afrique;southern_africa_region;37;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+humcumqua;Humcumqua;Afrique;southern_africa_region;37;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khuai;Qkhuai;Afrique;southern_africa_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_khadra;Al Khadra;Afrique;swahili_coast_region;377;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+al_bidda;Al-Bidda;Asie;arabia_region;97;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_hunayy;Al-Hunayy;Asie;arabia_region;91;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_huwaila;Al-Ḩuwaylah;Asie;arabia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_suman;Al-Suman;Asie;arabia_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_udayd;Al-Udayd;Asie;arabia_region;56;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_uyayna;Al-'Uyaynah;Asie;arabia_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+eglat_faisal;Eglat Faisal;Asie;arabia_region;60;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+jarrarah;Jarrarah;Asie;arabia_region;90;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nita_arabia;Nita;Asie;arabia_region;98;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qaryat_ulya;Qaryat al-'Ulya;Asie;arabia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sir_bani_yas;Ṣīr Banī Yās;Asie;arabia_region;74;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zubarah;Az-Zubāra;Asie;arabia_region;50;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+aba_al_qur;Aba al-Qur;Asie;arabia_region;75;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_ajfar;Al-Ajfar;Asie;arabia_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_hamad;Al-Hamad;Asie;arabia_region;77;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_harrah;Al-Harrah;Asie;arabia_region;97;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_hufayr;Al-Hufayr;Asie;arabia_region;82;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_labbah;Al-Labbah;Asie;arabia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_waqbi;Al-Waqbī;Asie;arabia_region;81;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+arar;Arar;Asie;arabia_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ash_shamli;Aš-Šamli;Asie;arabia_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ash_shuaybah_hail;Aš-Šu'aybah;Asie;arabia_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+baqa;Baq'a;Asie;arabia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dumat_al_jandal;Dūmat al-Jandal;Asie;arabia_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+fayd;Fayd;Asie;arabia_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+hail;Ḥa'il;Asie;arabia_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+jubbah;Jubbah;Asie;arabia_region;71;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+linah;Linah;Asie;arabia_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+lowqah;Lowqah;Asie;arabia_region;57;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+mawqaq;Mawqaq;Asie;arabia_region;79;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sara;Sara';Asie;arabia_region;62;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+umm_al_qulban;Umm al-Qulban;Asie;arabia_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zubala;Zubāla;Asie;arabia_region;82;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ad_disah;Ad-Disah;Asie;arabia_region;78;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_ahmar;Al-Ahmar;Asie;arabia_region;37;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_ais;Al-Ais;Asie;arabia_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_ayn_khaybar;Al-'Ayn;Asie;arabia_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_azlam;Al-Azlam;Asie;arabia_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_bad;Al-Bad';Asie;arabia_region;56;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_bleiteh;Al-Bleiteh;Asie;arabia_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_farah_ula;Al-Farah;Asie;arabia_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_furaish;Al-Furaiš;Asie;arabia_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_hadhah;Al-Haḍah;Asie;arabia_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_hawra;Al-Ḥawrā';Asie;arabia_region;78;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_hegrieah;Al-Hegrieah;Asie;arabia_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_khanbarah;Al-Ḥambarah;Asie;arabia_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_manjur;Al-Manjur;Asie;arabia_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_maramiyah;Al-Maramiyah;Asie;arabia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_marwa;Al-Marwah;Asie;arabia_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_muazzam;Al-Mu'azzam;Asie;arabia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_mundassah;Al-Mundassah;Asie;arabia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_muthainiyah;Al-Muthainiyah;Asie;arabia_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_muwaylih;Al-Muwaylih;Asie;arabia_region;91;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_thamad;Al-Thamad;Asie;arabia_region;79;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_ukhaydir;Al-Ukhaydir;Asie;arabia_region;98;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_wajh;Al-Waǧh;Asie;arabia_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ar_rayyan;Ar-Rayyan;Asie;arabia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ash_shibahah;Aš-Šibahah;Asie;arabia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+aynuna;'Ajnūna;Asie;arabia_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+az_zubayir;Az-Zubayir;Asie;arabia_region;77;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bada_yaqub;Bada' Yaqub';Asie;arabia_region;70;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bir_al_qurr;Bir al-Qurr;Asie;arabia_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+buwat;Buwāṭ;Asie;arabia_region;93;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dhat_irq;Ḍat Irq;Asie;arabia_region;55;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+duba;Ḍubā;Asie;arabia_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khalis_medina;Khalis;Asie;arabia_region;71;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+makna;Makna;Asie;arabia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+mughayra;Mughayra';Asie;arabia_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+shajwa;Shajwa;Asie;arabia_region;74;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sufaynah;Sufaynah;Asie;arabia_region;74;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+umm_al_ghiran;Umm al-Ghiran;Asie;arabia_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+yanbu_an_nakhil;Yanbu' an-Nakhil;Asie;arabia_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ad_dawasir;Ad-Dawasir;Asie;arabia_region;77;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_aythamah;Al-'Aythamah;Asie;arabia_region;98;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_ghazalah;Al-Ghazalah;Asie;arabia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_ghrabah;Al-Ġrabah;Asie;arabia_region;81;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_hisu;Al-Hisu;Asie;arabia_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_mardamah;Al-Mardamah;Asie;arabia_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_udhaim;Al-'Udhaim;Asie;arabia_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ar_rawdah;Ar-Rawdah;Asie;arabia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bilghah;Bilghah;Asie;arabia_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dawbah;Dawbah;Asie;arabia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+halaban;Halaban;Asie;arabia_region;71;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ramah;Ramah;Asie;arabia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tanumah;Tanumah;Asie;arabia_region;91;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+abil;'Abil;Asie;arabia_region;98;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_abala;Al-Abala';Asie;arabia_region;81;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_harjah;Al-Harjah;Asie;arabia_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_husayniyah;Al-Husayniyah;Asie;arabia_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_mahjal;Al-Maḩjal;Asie;arabia_region;50;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ash_shaqiqah;Aš-Šaqiqah;Asie;arabia_region;75;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dhahran;Ḑahrān;Asie;arabia_region;77;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+farasan;Farasān;Asie;arabia_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+main;Ma'īn;Asie;arabia_region;97;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+najran;Najrān;Asie;arabia_region;98;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+raghdan;Raghdan;Asie;arabia_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+yadamah;Yadamah;Asie;arabia_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+abu_dhabi;Abū Ẓabī;Asie;arabia_region;50;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_ayn;Al-'Ayn;Asie;arabia_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_dhaid;Aḏ-Ḑayd;Asie;arabia_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_kamil_wal_wafi;Al-Kāmil;Asie;arabia_region;89;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bahla;Bahlā';Asie;arabia_region;97;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dubai;Dubayy;Asie;arabia_region;58;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+izki;Izkī;Asie;arabia_region;75;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+jalan_buani_buali;Ja'alan Banī Bū 'Alī;Asie;arabia_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+julfar;Julfar;Asie;arabia_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khor_fakkan;Khawr Fakkān;Asie;arabia_region;60;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+liwa;Līwā;Asie;arabia_region;55;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+marawah;Marawaḥ;Asie;arabia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+masirah;Maṣīrah;Asie;arabia_region;49;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nizwa;Nizwā;Asie;arabia_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qalhat;Qalhāt;Asie;arabia_region;78;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sharjah;Aš-Šārja;Asie;arabia_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+yanqul;Yanqul;Asie;arabia_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_qara;Al-Qāra;Asie;arabia_region;97;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dha_sohis;Dha Sohis;Asie;arabia_region;47;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+habban;Habbân;Asie;arabia_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khalfut;Khalfūt;Asie;arabia_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+mirbat;Mirbāṭ;Asie;arabia_region;58;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nisab;Niṣāb;Asie;arabia_region;69;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qishn;Qišn;Asie;arabia_region;61;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+shabwa;Šabwa;Asie;arabia_region;91;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_quwayrah;Al-Quwayrah;Asie;crescent_region;81;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+shoubak;Shoubak;Asie;crescent_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sukhnah;Al-Sukhnah;Asie;crescent_region;98;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+taybah;Al-Taybah;Asie;crescent_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kagyrgyn;Kagyrgyn;Asie;east_siberia_region;52;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+keelivtyn;Kèèlivtyn;Asie;east_siberia_region;58;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kuukucyn;Kuulûc'yn;Asie;east_siberia_region;51;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+machevna;Machevna;Asie;east_siberia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+otrozhny;Otrozhny;Asie;east_siberia_region;57;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ujvyn;Ujvyn;Asie;east_siberia_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+yeropol;Yeropol;Asie;east_siberia_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ervykynnot;Èrvykynnot;Asie;east_siberia_region;38;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+gytgomkyvamm;Gytgomkyvaam;Asie;east_siberia_region;49;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+keniergyn;Kèňiergyn;Asie;east_siberia_region;51;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+konchalyt;Konchalyt;Asie;east_siberia_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+nutepylmyn;Nutèpylmyn;Asie;east_siberia_region;52;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+tadlyeoan;Tadlyeoan;Asie;east_siberia_region;38;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+amguema;Amguema;Asie;east_siberia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+apapelgino;Apapèl'gyn;Asie;east_siberia_region;34;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+chaun;Chaun;Asie;east_siberia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+chirovoye;Chirovoye;Asie;east_siberia_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+chuvan1;Chuvan;Asie;east_siberia_region;70;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+chuvan2;Chuvan;Asie;east_siberia_region;70;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+chuvan3;Chuvan;Asie;east_siberia_region;54;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ekityki;Ekityki;Asie;east_siberia_region;34;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+elgygytgyn;El'gygytgyn;Asie;east_siberia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ichuveem;Ichuveem;Asie;east_siberia_region;51;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+iultin;Iultin;Asie;east_siberia_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+lelyuveyem;Lelyuveyem;Asie;east_siberia_region;51;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+nutel_gyrgym;Nutel'gyrgym;Asie;east_siberia_region;41;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+palyavaam;Palyavaam;Asie;east_siberia_region;44;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+peekin;Pèèkin;Asie;east_siberia_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+polyarny;Polyarny;Asie;east_siberia_region;37;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+pucheveyem;Pucheveyem;Asie;east_siberia_region;40;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+raucha;Raucha;Asie;east_siberia_region;36;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ryrkaypiy;Ryrkaypiy;Asie;east_siberia_region;43;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+rytkuchi;Yrytkuč'yn;Asie;east_siberia_region;33;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+valkaran;Valkaran;Asie;east_siberia_region;37;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+valkumey;Vylkyňèj;Asie;east_siberia_region;35;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+vankarem;Vankarem;Asie;east_siberia_region;32;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+vulvyveyem;Vulvyveyem;Asie;east_siberia_region;49;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+yakan;Yakan;Asie;east_siberia_region;37;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+yanranay;Janraňaj;Asie;east_siberia_region;37;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ust_nera;Ust-Nera;Asie;east_siberia_region;49;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement • Relief extrême, identifiant terrestre non exclu par default.map
+xonuu;Xonuu;Asie;east_siberia_region;60;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement • Relief extrême, identifiant terrestre non exclu par default.map
+achaka;Achaka;Asie;east_siberia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+aliskerovo;Aliskerovo;Asie;east_siberia_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ambarchik;Ambarchik;Asie;east_siberia_region;37;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+anyuysk;Anyuysk;Asie;east_siberia_region;51;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+berezovka;Khö Een;Asie;east_siberia_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+cerskey;Cerskey;Asie;east_siberia_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+dve_viski;Dve Viski;Asie;east_siberia_region;52;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ilirnej;Ilirnej;Asie;east_siberia_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+keperveem;Keperveem;Asie;east_siberia_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kolymskoie;Kolymskoie;Asie;east_siberia_region;55;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+lobuya;Lobuya;Asie;east_siberia_region;57;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+mikhalkino;Mikhalkino;Asie;east_siberia_region;48;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+nizhnekolymsk;Nizhnekolymsk;Asie;east_siberia_region;55;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+omoloon;Omoloon;Asie;east_siberia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+orlovka;Orlovka;Asie;east_siberia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+sededema;Sededeme;Asie;east_siberia_region;54;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+shabash;Shabash;Asie;east_siberia_region;47;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+srednekolymsk;Orto Xalyma;Asie;east_siberia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+timkino;Timkino;Asie;east_siberia_region;50;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+urodan;Urodaan;Asie;east_siberia_region;55;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+vstrechny;Vstrechny;Asie;east_siberia_region;66;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+xalima;Xalima;Asie;east_siberia_region;60;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+yermolovo;Yermolovo;Asie;east_siberia_region;51;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ypalgyn;Ypalgyn;Asie;east_siberia_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+altaikha;Altayxa;Asie;east_siberia_region;48;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+baky;Bakii;Asie;east_siberia_region;36;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+berelekh;Börölööx;Asie;east_siberia_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+buor_yuryakh;Buor-Ürex;Asie;east_siberia_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+chaydakh;Çaiideex;Asie;east_siberia_region;35;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+chondon;Çondon;Asie;east_siberia_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kazachye;Xahaaçıya;Asie;east_siberia_region;38;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kel_tegey;Kel'tegey;Asie;east_siberia_region;62;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+khabzhylakh;Xazylaax;Asie;east_siberia_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+khayyr;Xayyr;Asie;east_siberia_region;48;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kular;Kulaar;Asie;east_siberia_region;51;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kuogastakh;Kuogastaax;Asie;east_siberia_region;47;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kurannakh;Kuraanax Ürex;Asie;east_siberia_region;52;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+nemkuchen;Nemkuçen;Asie;east_siberia_region;43;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+orotko;Orotko;Asie;east_siberia_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ot_kyuyel;Ot-Kyuyel;Asie;east_siberia_region;44;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+oymyakon;Kheium;Asie;east_siberia_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+salylyk;Sayyliik;Asie;east_siberia_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+selennyakh;Sileenneex;Asie;east_siberia_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+sokurdakh;Sokurdakh;Asie;east_siberia_region;32;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+spirka;Spirka;Asie;east_siberia_region;35;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+tenkeli;Tenkeli;Asie;east_siberia_region;38;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+tumat;Tumat;Asie;east_siberia_region;40;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ukyulyakh;Ukyulyaax;Asie;east_siberia_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ust_kuiga;Uus Kuyga;Asie;east_siberia_region;51;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+uyandi;Uyaancii;Asie;east_siberia_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+yarok;Yarok;Asie;east_siberia_region;34;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+yrgychen;Yrgiiçen;Asie;east_siberia_region;44;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+dyagaryn;Dyagaryn;Asie;east_siberia_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+omoloy;Omoloy;Asie;east_siberia_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kyubeme;Kyubeme;Asie;east_siberia_region;43;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement • Relief extrême, identifiant terrestre non exclu par default.map
+razvika;Razvika;Asie;east_siberia_region;41;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement • Relief extrême, identifiant terrestre non exclu par default.map
+aly_kyuyel;Aly-Kyuyel;Asie;east_siberia_region;38;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+andryushkino;Andryushkino;Asie;east_siberia_region;54;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+argaxtaax;Argaxtaax;Asie;east_siberia_region;49;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+cokuurdaax;Çokuurdaax;Asie;east_siberia_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+dyryn_ebe;Dyryn-Ebe;Asie;east_siberia_region;38;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ebeex;Ebeex;Asie;east_siberia_region;49;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+esteriktyaax;Esteriktyaax;Asie;east_siberia_region;66;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+indigiir;Indigiir;Asie;east_siberia_region;44;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kal_gatana;Kal'gatana;Asie;east_siberia_region;40;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kelyuyekyan;Kelyuyekyan;Asie;east_siberia_region;50;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+khachimcher;Khachimcher;Asie;east_siberia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+khargytyr;Khargytyr;Asie;east_siberia_region;51;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kholongsolokh;Kholongsolokh;Asie;east_siberia_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kurung_yuryakh;Kurunk-Yuruakh;Asie;east_siberia_region;50;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+nalimsk;Nalimsk;Asie;east_siberia_region;40;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+nicalaax;Nycalaax;Asie;east_siberia_region;44;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ocuogun;Ocuogun;Asie;east_siberia_region;51;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+olenegorsk;Olenegorsk;Asie;east_siberia_region;41;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+olooko_kuol;Ölöökö Küöl;Asie;east_siberia_region;41;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+oyotun;Oyotun;Asie;east_siberia_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+oyuuhardaax;Oyuuhardaax;Asie;east_siberia_region;40;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+shandrin;Shandrin;Asie;east_siberia_region;34;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+succun;Suççun;Asie;east_siberia_region;49;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+suoyungu;Suoyunu;Asie;east_siberia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+suturuoxa;Suturuoxa;Asie;east_siberia_region;55;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+sybaatayy;Sybaatay;Asie;east_siberia_region;48;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+sylgy_ytar;Sylgy Iytar;Asie;east_siberia_region;41;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+tuyandina;Tuyandina;Asie;east_siberia_region;57;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ulakh;Ulakh;Asie;east_siberia_region;41;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+vorontsovo;Vorontsovo;Asie;east_siberia_region;38;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+xatingnaax;Xatıŋnaax;Asie;east_siberia_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ynakh;Ynakh;Asie;east_siberia_region;57;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+karakol;Karaköl;Asie;khorasan_region;32;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khurgancha;Khurgancha;Asie;khorasan_region;87;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+orta_kuyu;Orta-Kuyu;Asie;khorasan_region;69;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+pulzhai;Pulzhai;Asie;khorasan_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+talaikhan_ata;Talaikhan Ata;Asie;khorasan_region;74;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bakharz;Bākharz;Asie;khorasan_region;78;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+beyarjomand;Beyārjomand;Asie;khorasan_region;96;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dehistan;Dehistan;Asie;khorasan_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+farumad;Fārūmād;Asie;khorasan_region;98;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+jajarm;Jājarm;Asie;khorasan_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kharturan;Kharturan;Asie;khorasan_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+fushun_liaoyang;Fushun;Asie;manchuria_region;1245;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer • Origine des super-mutants asiatiques à valider dans le scénario
+dalay;Dalay;Asie;mongolia_region;62;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+muumyangan;Muumyangan;Asie;mongolia_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+airag_nuur;Airag Nuur;Asie;mongolia_region;90;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+alxa;Alxa;Asie;mongolia_region;69;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bagh;Bagh;Asie;mongolia_region;43;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+banzart_khairkhan;Banzart Khairkhan;Asie;mongolia_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bayannurhong;Bayan Nurhong;Asie;mongolia_region;44;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+del_khad;Del Khad;Asie;mongolia_region;69;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khara_khoto;Khara Khoto;Asie;mongolia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khatanbulag;Khatanbulag;Asie;mongolia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+naraan_chilaun;Naran Chila'Un;Asie;mongolia_region;71;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+noyon_uul;Noyon Uul;Asie;mongolia_region;56;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+oiyin_korken;Oi-yin Körken;Asie;mongolia_region;62;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ooshiyn_gobi;Ooshiyn Gobi;Asie;mongolia_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+urad;Urad;Asie;mongolia_region;79;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zag_suujiyn_gobi;Zag Suujiyn Gobi;Asie;mongolia_region;81;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zhavklant_khairkhan;Zhavklant Khairkhan;Asie;mongolia_region;61;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+altayn_ovor_gobi;Altayn Ovor Gobi;Asie;mongolia_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+barkul;Barkul;Asie;mongolia_region;96;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+biger;Biger;Asie;mongolia_region;75;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+boontsagaan;Bööntsagaan;Asie;mongolia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bugat;Bugat;Asie;mongolia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+chikhan_agui;Chikhan Agui;Asie;mongolia_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+gaxun_gobi;Gaxun Gobi;Asie;mongolia_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khadat;Khadat;Asie;mongolia_region;77;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khalzan_shireg;Khalzan Shireg;Asie;mongolia_region;77;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+naran;Naran;Asie;mongolia_region;60;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+otegu_qulan;Otegu Qulan;Asie;mongolia_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+santokhe;Santokhe;Asie;mongolia_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+shargyn_gobi;Shargyn Gobi;Asie;mongolia_region;62;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+shira_qulusun;Shira Qulusun;Asie;mongolia_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tevsh_uul;Tevsh Uul;Asie;mongolia_region;61;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tost_uul;Tost Uul;Asie;mongolia_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tsagaan_agui;Tsagaan Agui;Asie;mongolia_region;71;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tsogt;Tsogt;Asie;mongolia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ukhaa_khudag;Ukhaa Khudag;Asie;mongolia_region;53;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer • Origine des super-mutants asiatiques à valider dans le scénario • Camp de moins de 100 personnes. Accès limité à l’eau
+zuun_garyn_gobi;Zuun Garyn Gobi;Asie;mongolia_region;90;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+al_tiz;Al Tiz;Asie;persia_region;89;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+awaran;Awārān;Asie;persia_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bampur;Bampūr;Asie;persia_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bandar_e_jask;Bandar-e Jāsk;Asie;persia_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bannajbur;Bannajbur;Asie;persia_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bashagard;Bashāgard;Asie;persia_region;55;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bazman;Bazmān;Asie;persia_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bent;Bint;Asie;persia_region;91;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+besima;Besīma;Asie;persia_region;52;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bih;Bīh;Asie;persia_region;84;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+buleda;Buleda;Asie;persia_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+chagai;Chagai;Asie;persia_region;90;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dalgan;Dalgān;Asie;persia_region;58;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+espakeh;Espakeh;Asie;persia_region;70;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+fahrej;Fahrej;Asie;persia_region;58;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+gwadar;Gwadar;Asie;persia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+gwatar;Gwatar;Asie;persia_region;91;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+irafshan;Īrafshān;Asie;persia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+jaleq;Jāleq;Asie;persia_region;71;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+jhao;Jhao;Asie;persia_region;74;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kalmat;Kalmat;Asie;persia_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+karvandar;Karvandar;Asie;persia_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khash;Khāsh;Asie;persia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khuzdar;Quṣdār;Asie;persia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kuddan;Kuddān;Asie;persia_region;66;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ladiz;Ladiz;Asie;persia_region;78;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+lakhsar;Lakhsar;Asie;persia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+mahgas;Mahgas;Asie;persia_region;98;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+mashkai;Mashkāi;Asie;persia_region;43;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+mashkel;Mashkel;Asie;persia_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+murt;Mūrt;Asie;persia_region;96;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+naalbandin;Naalbandin;Asie;persia_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nagh;Nāg;Asie;persia_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nushki;Nushki;Asie;persia_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+paroom;Paroom;Asie;persia_region;81;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qasr_e_qand;Qaşr-e Qand;Asie;persia_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+rameshk;Rāmīshk;Asie;persia_region;79;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+rask;Rāsak;Asie;persia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+saravan;Sarāvān;Asie;persia_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sarbaz;Sarbāz;Asie;persia_region;37;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+suran;Sūrān;Asie;persia_region;84;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tump;Tump;Asie;persia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+turbat;Turbat;Asie;persia_region;79;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+wadh;Wadh;Asie;persia_region;97;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zarabad;Zarābād;Asie;persia_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zik;Zik;Asie;persia_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+abarkuh;Abarkūh;Asie;persia_region;75;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ahel;Ahel;Asie;persia_region;90;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bagh_iran;Bāgh;Asie;persia_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bandar_charak;Bandar-e Chārak;Asie;persia_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bandar_khamir;Bandar Khamīr;Asie;persia_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bandar_lengeh;Bandar-e Lengeh;Asie;persia_region;77;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bastak;Bastak;Asie;persia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dehtal;Dehtal;Asie;persia_region;62;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+fin;Fīn;Asie;persia_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+hajjiabad_zarrindasht;Ḩājjīābād;Asie;persia_region;93;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+jannaba;Genāveh;Asie;persia_region;77;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khabar;Khabar;Asie;persia_region;89;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khatunabad;Khātūnābād;Asie;persia_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kish;Kīsh;Asie;persia_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+lar;Lār;Asie;persia_region;70;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+meshkan;Meshkān;Asie;persia_region;66;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+neyriz;Neyrīz;Asie;persia_region;82;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ruydar;Rūydar;Asie;persia_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+shahr_e_babak;Shahr-e Bābak;Asie;persia_region;87;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+siraf;Sīraf;Asie;persia_region;62;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tarom;Ţārom;Asie;persia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+anarak;Anārak;Asie;persia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dehagh;Dehaq;Asie;persia_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dowlatabad;Dowlatābād;Asie;persia_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+komshecheh;Komshecheh;Asie;persia_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+maranjab;Maranjab;Asie;persia_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+meybod;Meybod;Asie;persia_region;91;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+neyasar;Nīyāsar;Asie;persia_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ramsheh;Rāmsheh;Asie;persia_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+saryazd;Sar-e Yazd;Asie;persia_region;82;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sohrfiruzan;Sohrfīrūzān;Asie;persia_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+taft;Taft;Asie;persia_region;50;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zavareh;Zavāreh;Asie;persia_region;91;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+arzu;Ārzū;Asie;persia_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+baghin;Bāghīn;Asie;persia_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bahreman;Bahremān;Asie;persia_region;81;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bardsir;Bardsīr;Asie;persia_region;82;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+behabad;Behābād;Asie;persia_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dowlatabad_esfandaqeh;Dowlatābād-e Esfandaqeh;Asie;persia_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ernan;Ernān;Asie;persia_region;89;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ghobeyra;Ghobeyrā;Asie;persia_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+golashkerd;Golashkerd;Asie;persia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+hajjiabad;Ḩājjīābād;Asie;persia_region;60;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+jiroft;Jīroft;Asie;persia_region;74;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kahnuj;Kahnūj;Asie;persia_region;57;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khabr;Khabr;Asie;persia_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kuhbanan;Kūhbanān;Asie;persia_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+mahan;Māhān;Asie;persia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+manujan;Manūjān;Asie;persia_region;84;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+mardehek;Mardehek;Asie;persia_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+minab;Mīnāb;Asie;persia_region;59;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nowdezh;Nowdezh;Asie;persia_region;56;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qaleh_ganj;Qal'eh-e Ganj;Asie;persia_region;79;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+rabor;Rābor;Asie;persia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+rafsanjan;Rafsanjān;Asie;persia_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ravar;Rāvar;Asie;persia_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+rudkhaneh;Rūdkhaneh;Asie;persia_region;70;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sarduiyeh;Sārdūīyeh;Asie;persia_region;50;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+senderk;Senderk;Asie;persia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sepeh;Sepeh;Asie;persia_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+shahabad_kerman;Shāhābād;Asie;persia_region;96;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+shaqrud;Shaqrūd;Asie;persia_region;50;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sirik;Sīrīk;Asie;persia_region;89;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zakht;Zākht;Asie;persia_region;52;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zarand_iran;Zarand;Asie;persia_region;71;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+machul;Māchūl;Asie;persia_region;93;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+quban;Quban;Asie;persia_region;84;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+damghan;Dāmghān;Asie;persia_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qumis;Qōmis;Asie;persia_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+azghand;Azqand;Asie;persia_region;71;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dastgerdan;Dastgerdān;Asie;persia_region;69;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+gonabad;Gonābād;Asie;persia_region;98;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khvor;Khvor;Asie;persia_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+korit;Korīt;Asie;persia_region;90;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qala_zari;Qala-e Zari;Asie;persia_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ribat_ushturan;Ribat-i Ab-i Ushturān;Asie;persia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+shahrakht;Shāhrakht;Asie;persia_region;90;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tabas_al_tamr;Ṭabas al-Tamr;Asie;persia_region;96;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tun;Tūn;Asie;persia_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zohan;Zohān;Asie;persia_region;54;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+adraskan;Adraskan;Asie;persia_region;93;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+anardara;Anâr Darreh;Asie;persia_region;91;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+azab;Azāb;Asie;persia_region;54;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bahramchah;Bahrām Chāh;Asie;persia_region;67;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+delaram;Delārām;Asie;persia_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dowzdab;Dowzdāb;Asie;persia_region;89;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+firuzkuh_afghanistan;Fīrūzkūh;Asie;persia_region;93;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+khash_sistan;Khāsh;Asie;persia_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+lash_joveyn;Lāsh-e Juwayn;Asie;persia_region;82;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nehbandan;Nehbandān;Asie;persia_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+shahr_sabz;Shahr Sabz;Asie;persia_region;60;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+amnye_machen;Amnye Machen;Asie;tibet_region;41;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+balgatai;Balgatai;Asie;tibet_region;36;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+bayan_har;Bayan Har;Asie;tibet_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+buha;Buha;Asie;tibet_region;56;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+chodrak;Chodrak;Asie;tibet_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+chogyal_khar;Chogyal Khar;Asie;tibet_region;36;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+drichu;Drichu;Asie;tibet_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+dsun;Dsun;Asie;tibet_region;35;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+duolundu;Duolundu;Asie;tibet_region;59;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+gashun;Gashun;Asie;tibet_region;35;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+guolimu;Guolimu;Asie;tibet_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+hoh_xil;Hoh Xil;Asie;tibet_region;38;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+jilibulake;Jilibulake;Asie;tibet_region;58;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kunlun;Kunlun;Asie;tibet_region;22;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+lab;Lab;Asie;tibet_region;98;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+lungsho;Lungsho;Asie;tibet_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+madoi;Madoi;Asie;tibet_region;57;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+nalinggele;Nalinggele;Asie;tibet_region;33;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+qumarleb;Qumarleb;Asie;tibet_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+sanjiaocheng;Sānjiǎochéng;Asie;tibet_region;66;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+serkar;Serkar;Asie;tibet_region;81;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+sharu;Sharu;Asie;tibet_region;57;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+temirlik;Temirlik;Asie;tibet_region;34;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+tsaidam;Tsaidam;Asie;tibet_region;33;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+yuka;Yuka;Asie;tibet_region;33;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+bairab;Bairab;Asie;tibet_region;33;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+cemar;Cêmar;Asie;tibet_region;36;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+cozha;Cozha;Asie;tibet_region;34;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+dagze;Dagze;Asie;tibet_region;45;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+dogai;Dogai;Asie;tibet_region;22;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+dorsotung;Dorsotung;Asie;tibet_region;35;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+gerze_tibet;Gêrzê;Asie;tibet_region;45;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+namtso_doring;Namtso Doring;Asie;tibet_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ronglung;Ronglung;Asie;tibet_region;33;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+shantsa;Shantsa;Asie;tibet_region;57;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+tsedzong;Tsedzong;Asie;tibet_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+yurba;Yurba;Asie;tibet_region;35;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+zagya;Za'gya;Asie;tibet_region;34;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+barom;Barom;Asie;tibet_region;78;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+biru;Biru;Asie;tibet_region;61;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+nakchu;Nakchu;Asie;tibet_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+rongpo;Rongpo;Asie;tibet_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+sershul;Sershul;Asie;tibet_region;87;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+shukjung;Shukjung;Asie;tibet_region;96;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+sok;Sok;Asie;tibet_region;52;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+lamayuru;Lamayuru;Asie;tibet_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+mendong;Mendong;Asie;tibet_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+purang;Purang;Asie;tibet_region;71;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+rutok;Rutok;Asie;tibet_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+samten;Samten Jangchubling;Asie;tibet_region;33;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+selephu;Selephu;Asie;tibet_region;62;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tsherlung;Tsherlung;Asie;tibet_region;75;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tagmo_lingkha;Tagmo Lingkha;Asie;tibet_region;43;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+tsora;Tsora;Asie;tibet_region;34;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+anding_suzhou;Āndìng;Asie;west_china_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dangcheng;Dǎngchéng;Asie;west_china_region;54;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+guazhou;Guāzhōu;Asie;west_china_region;79;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+niuquanzi;Niúquānzi;Asie;west_china_region;58;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qidaban;Qīdábǎn;Asie;west_china_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+qilian;Qílián;Asie;west_china_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+yangguan;Yángguān;Asie;west_china_region;57;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+uele;Üöle;Asie;west_siberia_region;97;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+atanuul;Atanuul;Asie;xinjiang_region;57;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bodonch;Bodonch;Asie;xinjiang_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+geziyandun;Géziyāndūn;Asie;xinjiang_region;82;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+lukchun;Lukchun;Asie;xinjiang_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nazhi;Nàzhí;Asie;xinjiang_region;78;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+pichan;Pichan;Asie;xinjiang_region;66;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qocho;Qocho;Asie;xinjiang_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+zhekdeliq;Zhekdeliq;Asie;xinjiang_region;60;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+amtogor;Amtogor Tso;Asie;xinjiang_region;34;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+artush;Artush;Asie;xinjiang_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bailongdui;Báilóngduī;Asie;xinjiang_region;35;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+charchan;Charchan;Asie;xinjiang_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+dashahai;Dàshāhǎi;Asie;xinjiang_region;74;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+jingyu;Jingyu;Asie;xinjiang_region;35;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+karakax;Karakax;Asie;xinjiang_region;75;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kargilik;Kargilik;Asie;xinjiang_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+keriya;Keriya;Asie;xinjiang_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kuerchu;Kuerchu;Asie;xinjiang_region;91;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kumkol;Kumkol;Asie;xinjiang_region;33;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+kumtura;Kumtura;Asie;xinjiang_region;54;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kumux;Kümüx;Asie;xinjiang_region;78;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+lop;Lop;Asie;xinjiang_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+loulan;Loulan;Asie;xinjiang_region;35;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+mazar_tagh;Mazar Tagh;Asie;xinjiang_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+miran;Miran;Asie;xinjiang_region;34;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+niya;Niya;Asie;xinjiang_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qietai;Qietai;Asie;xinjiang_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+qira;Qira;Asie;xinjiang_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+raskam;Raskam;Asie;xinjiang_region;126;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+sanju;Sanju;Asie;xinjiang_region;26;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+tatrang;Tatrang;Asie;xinjiang_region;82;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tikenliq;Tikenliq;Asie;xinjiang_region;49;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tokkuzak;Tokkuzak;Asie;xinjiang_region;85;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+uqturpan;Uqturpan;Asie;xinjiang_region;58;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+waxxari;Waxxari;Asie;xinjiang_region;75;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+yalingkuo;Yalingkuo;Asie;xinjiang_region;50;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+yingisar;Yingisar;Asie;xinjiang_region;80;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+yopurga;Yopurga;Asie;xinjiang_region;79;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+altafjord;Altafjord;Europe;north_atlantic_islands_region;29;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+anavik;Anavik;Europe;north_atlantic_islands_region;41;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+arsuk;Arsuk;Europe;north_atlantic_islands_region;38;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+brattahlid;Brattahlid;Europe;north_atlantic_islands_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+dyrnes;Dyrnes;Europe;north_atlantic_islands_region;50;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+eggers_o;Eggers Ø;Europe;north_atlantic_islands_region;38;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+einarsfjord;Einarsfjord;Europe;north_atlantic_islands_region;43;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+gardr;Garðar;Europe;north_atlantic_islands_region;38;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+godthab;Godthåb;Europe;north_atlantic_islands_region;35;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+gronnedal;Grønnedal;Europe;north_atlantic_islands_region;43;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+herjolfsnes;Herjolfsnes;Europe;north_atlantic_islands_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+hvalsey;Hvalsey;Europe;north_atlantic_islands_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ivituut;Ivituut;Europe;north_atlantic_islands_region;37;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+kangeq;Kangeq;Europe;north_atlantic_islands_region;38;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+kapisillit;Kapisillit;Europe;north_atlantic_islands_region;45;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+ketilsfjord;Ketilsfjord;Europe;north_atlantic_islands_region;37;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+lundey;Lundey;Europe;north_atlantic_islands_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+lysufjord;Lysufjord;Europe;north_atlantic_islands_region;48;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+petursvik;Petursvik;Europe;north_atlantic_islands_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+sandnes;Sandnes;Europe;north_atlantic_islands_region;38;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+siglufjord;Siglufjord;Europe;north_atlantic_islands_region;40;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+vatnahverfi;Vatnahverfi;Europe;north_atlantic_islands_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+egilsstadir;Egilsstadir;Europe;north_atlantic_islands_region;93;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+holmur;Holmur;Europe;north_atlantic_islands_region;38;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+isafjordur;Isafjörður;Europe;north_atlantic_islands_region;78;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+olavsvik;Olavsvik;Europe;north_atlantic_islands_region;60;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+reydarfjordur;Reydarfjörður;Europe;north_atlantic_islands_region;49;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+seydisfjordur;Seyðisfjörður;Europe;north_atlantic_islands_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+torshofn;Torshofn;Europe;north_atlantic_islands_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+vopnafjordur;Vopnafjordur;Europe;north_atlantic_islands_region;74;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+solovetsky;Solovetsky;Europe;russian_region;44;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+bardodalen;Bardodalen;Europe;scandinavian_region;84;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+hattfjelldal;Hattfjelldal;Europe;scandinavian_region;97;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+raisa;Raisa;Europe;scandinavian_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+troms;Troms;Europe;scandinavian_region;97;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+trondenes;Trondenes;Europe;scandinavian_region;93;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+sarek;Sarek;Europe;scandinavian_region;91;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+eidfjord;Eidfjord;Europe;scandinavian_region;93;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+numedal;Numedal;Europe;scandinavian_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+teslin_trail;Teslin Trail;Amérique du Nord;alaska_region;161;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+alamamas;Alamamas;Amérique du Nord;aridoamerica_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+cauitaome;Cauitaome;Amérique du Nord;aridoamerica_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+cuencame;Cuencame;Amérique du Nord;aridoamerica_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+east_hanos;East hanos;Amérique du Nord;aridoamerica_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+guachichil;Cuauchichil;Amérique du Nord;aridoamerica_region;60;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+irritila;Irritila;Amérique du Nord;aridoamerica_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+miopacoas;Miopacoas;Amérique du Nord;aridoamerica_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+osatayogliglas;Osatayogliglas;Amérique du Nord;aridoamerica_region;66;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sisimbles;Sisimbles;Amérique du Nord;aridoamerica_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tu_e_dine_de;Tú é diné Ndé;Amérique du Nord;aridoamerica_region;61;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+orayvi;Lenaytupqa;Amérique du Nord;aridoamerica_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+shungopavi;Moenkopi;Amérique du Nord;aridoamerica_region;43;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tse_bitai;Tsé Bit'a'í;Amérique du Nord;aridoamerica_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tsoka_ne_nde;Tsoka-ne-nde;Amérique du Nord;aridoamerica_region;55;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+yavpe;Yavpe;Amérique du Nord;aridoamerica_region;90;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+niskibi;Niskibi;Amérique du Nord;canada_region;83;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+wapusk;Wapusk;Amérique du Nord;canada_region;90;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+mishikamau;Mishikamau;Amérique du Nord;canada_region;90;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+miquelon;Miquelon;Amérique du Nord;canada_region;190;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+amadjuak;Amadjuak;Amérique du Nord;canada_region;48;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+iglunga;Iglunga;Amérique du Nord;canada_region;44;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+iqaluit;Iqaluit;Amérique du Nord;canada_region;43;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+kimmirut;Kimmirut;Amérique du Nord;canada_region;41;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+kinngait;Kinngait;Amérique du Nord;canada_region;46;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+koroc;Koroc;Amérique du Nord;canada_region;26;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+mushuau;Mushuau;Amérique du Nord;canada_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+pangnirtung;Pangnirtung;Amérique du Nord;canada_region;36;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+tupirvialuit;Tupirvialuit;Amérique du Nord;canada_region;44;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+manhattan;Mannahatta;Amérique du Nord;east_coast_region;18212;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+anacostia;Anacostia;Amérique du Nord;east_coast_region;20032;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+monocacy;Monocacy;Amérique du Nord;east_coast_region;11999;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+shawmut;Shawmut;Amérique du Nord;east_coast_region;31372;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+schuylkill;Schuylkill;Amérique du Nord;east_coast_region;239;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+kanawha;Kanawha;Amérique du Nord;east_coast_region;13344;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+tenochtitlan;Tenōchtitlan;Amérique du Nord;mesoamerica_region;45899;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+magdalenas;Magdalenas;Amérique du Nord;mesoamerica_region;2014;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+bermuda;Bermuda;Amérique du Nord;north_atlantic_ocean_region;2294;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Île classée dans l’Atlantique par EU5, regroupement géographique de travail
+chochenyo;Chochenyo;Amérique du Nord;west_coast_region;45291;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+kitanemuk;Kitanemuk;Amérique du Nord;west_coast_region;22779;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+kukamonga;Kukamonga;Amérique du Nord;west_coast_region;29141;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+tachi;Tachi;Amérique du Nord;west_coast_region;23384;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+tulumni;Tulumni;Amérique du Nord;west_coast_region;22093;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+yaanga;Yaanga;Amérique du Nord;west_coast_region;64874;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+yashikumne;Yashikumne;Amérique du Nord;west_coast_region;29407;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+xat_sull;Xat'sull;Amérique du Nord;west_coast_region;95;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+akamba;Akamba;Amérique du Nord;west_coast_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+amargosa;Amargosa;Amérique du Nord;west_coast_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+cui_yui_ticutta;Cui yui Ticutta;Amérique du Nord;west_coast_region;11407;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+fish_lake;Fish Lake;Amérique du Nord;west_coast_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+havasu;Havasu;Amérique du Nord;west_coast_region;47;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+humbokado;Humbokado;Amérique du Nord;west_coast_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ivanpah;Ivanpah;Amérique du Nord;west_coast_region;9752;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+kawich;Kawich;Amérique du Nord;west_coast_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+koop_ticutta;Koop Ticutta;Amérique du Nord;west_coast_region;36;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kupadokado;Kupadokado;Amérique du Nord;west_coast_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kutsipiuti;Kutsipiuti;Amérique du Nord;west_coast_region;36;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kuzedika;Kuzedika;Amérique du Nord;west_coast_region;31;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+mahaguatikka;Mahaguatikka;Amérique du Nord;west_coast_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+makuhadokado;Makuhadokado;Amérique du Nord;west_coast_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+moapa;Moapa;Amérique du Nord;west_coast_region;14075;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+pah_rimpi;Pah rimpi;Amérique du Nord;west_coast_region;47;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+panina_ticutta;Panina Ticutta;Amérique du Nord;west_coast_region;59;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+pierruiat;Pierruiat;Amérique du Nord;west_coast_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+richfield;Richfield;Amérique du Nord;west_coast_region;61;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+sawawaktodo;Sawawaktodo;Amérique du Nord;west_coast_region;63;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+seuhubeogoi;Seuhubeogoi;Amérique du Nord;west_coast_region;66;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+timbisha;Timbisha;Amérique du Nord;west_coast_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+toedokado;Toedokado;Amérique du Nord;west_coast_region;48;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tooele;Tooele;Amérique du Nord;west_coast_region;64;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tovusidokado;Tovusidokado;Amérique du Nord;west_coast_region;8344;Intégrée • À vérifier;Emprise régionale indicative. Implantation précise à confirmer
+tsaiduka;Tsaiduka;Amérique du Nord;west_coast_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tubatulabam;Tubatulabam;Amérique du Nord;west_coast_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tumpisa;Tümpisa;Amérique du Nord;west_coast_region;35;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+wadadokado;Wadadokado;Amérique du Nord;west_coast_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+waitikka;Waitikka;Amérique du Nord;west_coast_region;44;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+watatikka;Watatikka;Amérique du Nord;west_coast_region;49;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+iparuka;Iparuka;Océanie;australia_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kundal;Kundal;Océanie;australia_region;54;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nyangumarda;Nyangumarda;Océanie;australia_region;47;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ikala;Ikala;Océanie;australia_region;49;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ngandatha;Ngandatha;Océanie;australia_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+wanbiri;Wanbiri;Océanie;australia_region;46;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+windakan;Windakan;Océanie;australia_region;41;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+djalendi;Djalendi;Océanie;australia_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+jaburrara;Jaburrara;Océanie;australia_region;47;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+jinigudera;Jinigudera;Océanie;australia_region;39;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kariyarra;Kariyarra;Océanie;australia_region;56;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+martu;Martu;Océanie;australia_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+martuthunira;Martuthunira;Océanie;australia_region;62;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ngarla;Ngarla;Océanie;australia_region;54;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ngarluma;Ngarluma;Océanie;australia_region;53;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nhuwala;Nhuwala;Océanie;australia_region;47;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+noanamaronga;Noanamaronga;Océanie;australia_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+nyamal;Nyamal;Océanie;australia_region;41;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+palyku;Palyku;Océanie;australia_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+yindjibarndi;Yindjibarndi;Océanie;australia_region;42;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+carteret_atoll;Carteret Atoll;Océanie;melanesia_region;190;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+qelelevu_atoll;Qelelevu Atoll;Océanie;melanesia_region;98;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+motu_maha;Motu Maha;Océanie;new_zealand_region;344;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+hurunui;Hurunui;Océanie;new_zealand_region;165;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+te_tai_aorere;Te Tai Aorere;Océanie;new_zealand_region;148;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+motutunga_atoll;Motutunga Atoll;Océanie;polynesia_region;160;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+nganaa_nui_atoll;Nganaa-Nui Atoll;Océanie;polynesia_region;207;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+tahanea_atoll;Tahanea Atoll;Océanie;polynesia_region;158;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+taunga_tauranga_atoll;Taunga Tauranga Atoll;Océanie;polynesia_region;185;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+aopuni_atoll;Aopuni Atoll;Océanie;polynesia_region;144;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+antofagasta;Antofagasta;Amérique du Sud;andes_region;94;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+ckara_ama;Ckara Ama;Amérique du Sud;andes_region;88;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+huantajaya;Huantajaya;Amérique du Sud;andes_region;82;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+iki_iki;Iki Iki;Amérique du Sud;andes_region;97;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tarapaca;Tarapaca;Amérique du Sud;andes_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+tulor;Tulor;Amérique du Sud;andes_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+aruni;Aruni;Amérique du Sud;andes_region;92;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+pissis;Pissis;Amérique du Sud;andes_region;86;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+isabela_island;Isabela Island;Amérique du Sud;andes_region;269;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+santa_cruz_islands;Santa Cruz Islands;Amérique du Sud;andes_region;456;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+santiago_islands;Santiago Islands;Amérique du Sud;andes_region;407;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+antofalla;Antofalla;Amérique du Sud;andes_region;51;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+carangas;Carangas;Amérique du Sud;andes_region;72;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+isluga;Isluga;Amérique du Sud;andes_region;40;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+kolla;Kolla;Amérique du Sud;andes_region;26;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Accès limité à l’eau
+lickanantay;Lickanantay;Amérique du Sud;andes_region;81;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+loa;Loa;Amérique du Sud;andes_region;44;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+puma;Puma;Amérique du Sud;andes_region;86;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+susques;Susques;Amérique du Sud;andes_region;69;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+uru;Uru;Amérique du Sud;andes_region;93;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+uyuni;Uyuni;Amérique du Sud;andes_region;97;Intégrée • À vérifier;Camp de moins de 100 personnes. Accès limité à l’eau
+bocaiuva;Bocaiuva;Amérique du Sud;brazil_region;385;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+itaparica;Itaparica;Amérique du Sud;brazil_region;367;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+ashca;Ashca;Amérique du Sud;chaco_region;324;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+saipuru;Saipuru;Amérique du Sud;chaco_region;338;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+hacarigua;Hacarigua;Amérique du Sud;colombia_region;326;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+guamontey;Guamontey;Amérique du Sud;colombia_region;372;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+guaquire;Guaquire;Amérique du Sud;colombia_region;307;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+guarico;Guarico;Amérique du Sud;colombia_region;315;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+ipire;Ipire;Amérique du Sud;colombia_region;383;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+anaco;Anaco;Amérique du Sud;colombia_region;284;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+east_falkland;East Falkland;Amérique du Sud;la_plata_region;54;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+west_falkland;West Falkland;Amérique du Sud;la_plata_region;55;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique • Camp de moins de 100 personnes. Froid et isolement
+umbu;Umbu;Amérique du Sud;la_plata_region;386;Intégrée • À vérifier;Aucune population en 1337. Couple issu du terrain et refuge hypothétique
+chuainisin;Chuainisin;Amérique du Sud;la_plata_region;45;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+haiyuwel;Haiyuwel;Amérique du Sud;la_plata_region;75;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+hamenk;Hamenk;Amérique du Sud;la_plata_region;73;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+ilalumaala;Ilalumaala;Amérique du Sud;la_plata_region;99;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+inalumaala;Inalumaala;Amérique du Sud;la_plata_region;70;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+kauwes;Kauwes;Amérique du Sud;la_plata_region;65;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+masaks;Masaks;Amérique du Sud;la_plata_region;82;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+utumaala;Utumaala;Amérique du Sud;la_plata_region;69;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+wakimaala;Wakimaala;Amérique du Sud;la_plata_region;76;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+yeskumaala;Yeskumaala;Amérique du Sud;la_plata_region;68;Intégrée • À vérifier;Camp de moins de 100 personnes. Froid et isolement
+bul_toha;Bul Toha;Inconnu;Inconnue;0;Exclue;Couleur absente de locations.png et aucune définition territoriale active
+kaurareg;Kaurareg;Inconnu;Inconnue;0;Exclue;Couleur absente de locations.png et aucune définition territoriale active
+quasmigdo;Quasmigdo;Inconnu;Inconnue;0;Exclue;Couleur absente de locations.png et aucune définition territoriale active
+the_outback;The Outback;Inconnu;Inconnue;0;Exclue;Couleur absente de locations.png et aucune définition territoriale active

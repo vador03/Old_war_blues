@@ -34,12 +34,13 @@ const races=['human','ghoul','robot','mutant'];
 const pools=races.flatMap(r=>['land','sea'].map(b=>'owb_'+r+'_'+b));
 let state;
 function init() {
-  state={stock:Object.fromEntries(pools.map(k=>[k,300])), count:{}, scopes:{}, gold:200, policy:new Set(), missing:new Set(),spawn:true, ports:1, success:0};
+  state={stock:Object.fromEntries(pools.map(k=>[k,300])), count:{}, scopes:{}, gold:200, policy:new Set(), missing:new Set(),spawn:true, ports:1, success:0, stability:0, satisfaction:{}};
 }
 function number(expr){
   if (!Array.isArray(expr)) {
     if(!isNaN(Number(expr)))return Number(expr);
     if(expr==='gold')return state.gold;
+    if(expr==='pop_size')return state.pops[state.currentPop];
     if(expr==='num_of_ports')return state.ports;
     if(expr.startsWith('var:'))return state.stock[expr.slice(4)];
     if(expr.startsWith('scope:'))return state.scopes[expr.slice(6)];
@@ -73,6 +74,7 @@ function test(list,mode='every') {
     if(key==='OR')return test(val,'some');
     if(key==='limit')return test(val);
     if(key==='has_policy')return state.policy.has(val);
+    if(key==='pop_type')return val==='pop_type:'+state.currentPop;
     if(key==='has_variable')return val in state.stock;
     if(key==='has_building'||key==='has_advance')return !state.missing.has(val);
     if(key==='capital'||key==='any_owned_location')return test(val);
@@ -100,6 +102,16 @@ function execute(list){
     if(k==='save_scope_value_as')state.scopes[first(v,'name')]=number(first(v,'value'));
     else if(k==='set_variable')state.stock[first(v,'name')]=number(first(v,'value'));
     else if(k==='add_gold')state.gold+=number(v);
+    else if(k==='add_stability')state.stability+=number(v);
+    else if(k==='add_pop_size')state.pops[state.currentPop]+=number(v);
+    else if(k==='add_pop_satisfaction')state.satisfaction[state.currentPop]=(state.satisfaction[state.currentPop]||0)+number(v);
+    else if(k==='every_pop'){
+      for (const t of Object.keys(state.pops)){
+        state.currentPop=t;
+        if(!first(v,'limit')||test(first(v,'limit')))execute(v);
+      }
+      delete state.currentPop;
+    }
     else if(['capital','random_owned_location','every_owned_location','root','owner'].includes(k)){
       if(!first(v,'limit')||test(first(v,'limit')))execute(v);
     }
@@ -115,6 +127,54 @@ function execute(list){
   });
 }
 const panel=read('in_game/gui/army_builder.gui');
+// Une population isolée ne doit alimenter que les stocks prévus pour son métier.
+for (const r of races) {
+  for (const [role,land,sea] of [['workers',40,10],['soldiers',500,0],['sailors',0,600],['slaves',0,0]]) {
+    init();
+    const type=r==='human'&&role!=='sailors'?(role==='workers'?'laborers':role):'owb_'+r+'_'+role;
+    state.population=0;
+    state.pops={[type]:1};
+    assert.equal(number('owb_'+r+'_population'),1000);
+    for (const k of pools) {
+      const [,group,branch]=k.split('_');
+      const expected=group===r?(branch==='land'?land:sea):0;
+      assert.equal(number(k+'_cap'),expected,type+' → '+k);
+    }
+    state.ports=0;
+    assert.equal(number('owb_'+r+'_sea_cap'),0);
+  }
+}
+console.log('OK · contributions de 16 populations isolées aux huit plafonds');
+const workers=['laborers','owb_ghoul_workers','owb_robot_workers','owb_mutant_workers'];
+for (const [i,r] of races.entries()) {
+  for (const [status,stability,satisfaction,labor] of [
+    ['citizen',0,0,1],['resident',-1,-0.01,0.8],['enslaved',-3,-0.05,0.6],
+    ['segregated',-2,-0.03,0.4],['eradication',-10,-0.15,0]
+  ]){
+    init();
+    state.population=0;
+    state.pops=Object.fromEntries(workers.map(t=>[t,1]));
+    state.missing.add('building_type:owb_robot_factory');
+    const policy='owb_'+r+'_'+status;
+    const activation=first(first(policies['owb_rights_'+r],policy),'on_activate');
+    state.policy.add(policy);
+    execute(activation);
+    assert.equal(state.stability,stability);
+    assert.equal(number('owb_'+r+'_labor'),labor);
+    assert.ok(Math.abs(number('owb_'+r+'_contract')-labor*0.1)<1e-8);
+    execute(effects.owb_tick);
+    for (const [j,t] of workers.entries()) {
+      assert.equal(state.satisfaction[t]??0,i===j?satisfaction:0,policy+' → '+t);
+      assert.equal(state.pops[t],i===j&&status==='eradication'?0.99:1,policy+' → '+t);
+    }
+    init();
+    state.population=0;
+    state.pops={};
+    execute(activation);
+    assert.equal(state.stability,0,'Aucune population concernée par '+policy);
+  }
+}
+console.log('OK · 20 politiques avec et sans population concernée');
 for (const k of pools) {
   const [,r,b]=k.split('_'),sea=b==='sea', special=['robot','mutant'].includes(r);
   const u=(sea?'n':'a')+'_owb_'+r;
@@ -212,7 +272,10 @@ assert.equal((panel.match(/# OWB_BEGIN/g)||[]).length,1);
 for(const lang of ['english','french']) {
   const data=read('main_menu/localization/'+lang+'/owb_reserves_l_'+lang+'.yml');
   const keys=new Set([...data.matchAll(/^ (\S+): /gm)].map(m=>m[1]));
-  for(const name of modifierKeys[0])assert.ok(keys.has('MODIFIER_TYPE_NAME_'+name),name);
+  for(const name of modifierKeys[0]){
+    assert.ok(keys.has('MODIFIER_TYPE_NAME_'+name),name);
+    assert.ok(keys.has('MODIFIER_TYPE_DESC_'+name),name);
+  }
   for(const [,key] of data.matchAll(/MakeScope\.ScriptValue\('([^']+)'\)/g))assert.ok(formulas[key],key);
   for(const [,key] of panel.matchAll(/(?:text|tooltip) = "(owb_\w+|[na]_owb_\w+)"/g))assert.ok(keys.has(key),key);
 }
