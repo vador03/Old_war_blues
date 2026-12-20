@@ -431,6 +431,20 @@ for (const key of sources.keys()) {
   if (filtered !== data) masks.set(key, filtered);
 }
 
+// Les actualités reprennent la fenêtre dédiée, sans changer l'illustration ou les options.
+for (const key of sources.keys()) {
+  if (!key.startsWith('in_game/events/')) continue;
+  const data = masks.get(key) ?? source(key).replace(/\r/g, '');
+  if (!/^[ \t]*major[ \t]*=[ \t]*yes\b/m.test(data)) continue;
+  const parts = data.split(/(?=^[\w]+\.\d+\s*=\s*\{)/m);
+  const result = parts.map(part => {
+    if (/^\s*event_window_type\s*=/m.test(part)) return part;
+    return part.replace(/^([ \t]*)(major[ \t]*=[ \t]*yes\b)/m,
+      '$1event_window_type = owb_news_window\n$1$2');
+  }).join('');
+  if (result !== data) masks.set(key, result);
+}
+
 // Les deux listes d'exploration doivent garder leurs poids et probabilités exacts.
 const exploration = 'in_game/common/on_action/exploration_mission_monthly.txt';
 function pools(data) {
@@ -451,6 +465,9 @@ for (const rel of ['generic_actions/explorers', 'generic_actions/expeditions',
 for (const key of sources.keys()) {
   if (masks.has(key)) continue;
   const local = path.join(mod, key);
+  if (/^in_game\/common\/music_player_tracks\/(00|D008|D009)_music_player_tracks\.txt$/.test(key)
+      && fs.existsSync(path.join(mod, 'in_game/common/music_player_tracks/owb_music.txt'))
+      && fs.existsSync(local) && read(local).trim() === '# OWB — Musiques vanilla désactivées.') continue;
   if (fs.existsSync(local) && !clean(read(local)).trim()) throw Error('Masque hors sélection : ' + key);
 }
 for (const key of sources.keys()) {

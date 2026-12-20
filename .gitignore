@@ -1,0 +1,6 @@
+# Outils téléchargés et caches audio reproductibles
+/tools/vendor/
+/tools/music-cache/
+/tools/music-source.xml
+/tools/music-verified.xml
+/tools/__pycache__/

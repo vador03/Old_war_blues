@@ -11781,6 +11781,7 @@ societal_values.2304 = {
 		10 = regular
 		10 = interior
 	}
+	event_window_type = owb_news_window
 	major = yes
 	major_trigger = {
 		this = scope:target_mkio_leader

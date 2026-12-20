@@ -26,6 +26,11 @@ def field(o, name):
 
 def val(o,name): return int(field(o,name).get('value'))
 source_bank=(GAME/BANK/'sb_music_logic.bnk').read_bytes()
+cache=MOD/'tools/music-source.xml'
+if not cache.exists() or cache.stat().st_mtime < (GAME/BANK/'sb_music_logic.bnk').stat().st_mtime:
+    subprocess.run([PYTHON,str(MOD/'tools/vendor/wwiser/wwiser.py'),'-d','xml','-dn',
+        str(MOD/'tools/music-source'),str(GAME/BANK/'sb_music_logic.bnk')],check=True,
+        capture_output=True,creationflags=subprocess.CREATE_NO_WINDOW)
 root=ET.parse(MOD/'tools/music-source.xml')
 assert root.getroot().get('version')=='172'
 objects=root.findall('.//list[@name="listLoadedItem"]/object')
@@ -48,7 +53,7 @@ def patch(o, changes):
 def record(typ, ident, content): return bytes([typ])+u32(4+len(content))+u32(ident)+content
 def event(ident, actions):
     assert len(actions)<128
-    return record(4,ident,bytes([len(actions)])+b''.join(u32(a) for a in actions))
+    return record(4,ident,b'\0'*7+bytes([len(actions)])+b''.join(u32(a) for a in actions))
 
 tracks=[]
 used=set(byid)
@@ -60,13 +65,25 @@ for source in sorted((SOURCE/'music').rglob('*.ogg')):
     used.update(ids.values())
     dest=MOD/BANK/'Media'/f'{ids["_wem"]}.wem'
     dest.parent.mkdir(parents=True,exist_ok=True)
-    if not dest.exists(): converter.ogg_to_wem(source,dest)
+    if not dest.exists() or dest.stat().st_size<128:
+        try:
+            converter.ogg_to_wem(source,dest)
+        except RuntimeError as err:
+            if 'Codebook' not in str(err): raise
+            ffmpeg=next((MOD/'tools/vendor/python/imageio_ffmpeg/binaries').glob('*.exe'))
+            temporary=MOD/'tools/music-cache'/f'{ids["_wem"]}.ogg'
+            temporary.parent.mkdir(parents=True,exist_ok=True)
+            subprocess.run([str(ffmpeg),'-v','error','-nostdin','-y','-i',str(source),
+                '-map','0:a:0','-c:a','libvorbis','-ar','44100','-ac','2','-q:a','4',str(temporary)],
+                check=True,capture_output=True,creationflags=subprocess.CREATE_NO_WINDOW)
+            converter.ogg_to_wem(temporary,dest)
     wem=dest.read_bytes()
     assert wem[:4]==b'RIFF' and wem[8:12]==b'WAVE',source
     duration=converter.wem_duration(wem)
     assert 5<duration<3600,(source,duration)
     title=re.sub(r'^\d+_','',source.stem)
     title=re.sub(r'([a-z])([A-Z])',r'\1 \2',title).replace('_',' ').strip()
+    title=title[:1].upper()+title[1:]
     tracks.append(dict(source=rel,key=key,title=title,ids=ids,duration=duration,size=len(wem)))
     if len(tracks)%25==0: print('Convertis',len(tracks),flush=True)
 
