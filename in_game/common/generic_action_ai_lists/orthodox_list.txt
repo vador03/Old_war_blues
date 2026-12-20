@@ -1,0 +1,9 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+orthodox_list = {
+	potential = {
+		religion = religion:orthodox
+	}
+	actions = {
+		periphora
+	}
+}

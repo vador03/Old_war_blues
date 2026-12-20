@@ -1,0 +1,21 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+middle_kingdom_list = {
+	potential = {
+		exists = international_organization:middle_kingdom
+		is_leader_of_international_organization = international_organization:middle_kingdom
+	}
+	actions = {
+		proclaim_decree
+		exempt_from_tribute
+	}
+}
+middle_kingdom_member_list = {
+	potential = {
+		exists = international_organization:middle_kingdom
+		is_member_of_international_organization = international_organization:middle_kingdom
+	}
+	actions = {
+		reshape_bureaucracy
+		strengthen_ministry
+	}
+}

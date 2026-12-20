@@ -1,0 +1,11 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+catholic_list = {
+	potential = {
+		religion = religion:catholic
+	}
+	actions = {
+		request_aid
+		placitum_regium
+		appoint_dynasty_cardinal
+	}
+}

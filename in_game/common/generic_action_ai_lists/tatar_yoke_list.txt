@@ -1,0 +1,9 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+tatar_yoke_list = {
+	potential = {
+		is_member_of_international_organization_of_type = { type = tatar_yoke }
+	}
+	actions = {
+		break_the_yoke
+	}
+}

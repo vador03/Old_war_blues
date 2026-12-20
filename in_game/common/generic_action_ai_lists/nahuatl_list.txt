@@ -1,0 +1,12 @@
+﻿# Old War Blues - neutralisation du contenu historique.
+nahuatl_list = {
+	potential = {
+		religion = religion:nahuatl
+	}
+	actions = {
+		appease_the_gods
+		open_war_path
+		pilgrimage_to_cholula
+		reform_society_action
+	}
+}
