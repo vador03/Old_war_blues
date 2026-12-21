@@ -55,6 +55,35 @@ def event(ident, actions):
     assert len(actions)<128
     return record(4,ident,b'\0'*7+bytes([len(actions)])+b''.join(u32(a) for a in actions))
 
+def prepare_vorbis(wem, media_id):
+    """Normalise les métadonnées des WEM issus d'OggToWem, sans toucher aux paquets."""
+    assert wem[:4]==b'RIFF' and wem[8:16]==b'WAVEfmt '
+    assert struct.unpack_from('<IHH',wem,16)==(66,0xffff,2)
+    assert wem[84:86]==bytes([8,11]) and media_id!=0
+    data=12
+    while wem[data:data+4]!=b'data':
+        length=struct.unpack_from('<I',wem,data+4)[0]
+        data+=8+length+(length%2)
+        assert data+8<=len(wem)
+    data+=8
+    setup,audio=struct.unpack_from('<II',wem,60)
+    assert setup<audio and data+audio<len(wem)
+    assert setup+2+struct.unpack_from('<H',wem,data+setup)[0]==audio
+    # Le convertisseur alloue 8/16 Kio même aux configurations stéréo qui
+    # dépassent 19 Kio dans EU5. Prévoir de la marge et isoler les décodeurs.
+    fixed=bytearray(wem)
+    struct.pack_into('<III',fixed,72,32768,32768,media_id)
+    # La table de recherche et les paramètres Vorbis doivent tenir en mémoire.
+    # Finir sur un paquet complet, avec au moins quatre paquets disponibles.
+    end=data+audio
+    packets=0
+    while end<8192 or packets<4:
+        n=struct.unpack_from('<H',wem,end)[0]
+        end+=2+n
+        assert end<=len(wem)
+        packets+=1
+    return bytes(fixed),end
+
 tracks=[]
 used=set(byid)
 for source in sorted((SOURCE/'music').rglob('*.ogg')):
@@ -78,13 +107,18 @@ for source in sorted((SOURCE/'music').rglob('*.ogg')):
                 check=True,capture_output=True,creationflags=subprocess.CREATE_NO_WINDOW)
             converter.ogg_to_wem(temporary,dest)
     wem=dest.read_bytes()
-    assert wem[:4]==b'RIFF' and wem[8:12]==b'WAVE',source
+    repaired,prefetch=prepare_vorbis(wem,ids['_wem'])
+    if repaired!=wem:
+        temp=dest.with_suffix('.wem.owb-tmp')
+        with temp.open('xb') as handle: handle.write(repaired)
+        temp.replace(dest)
+    wem=repaired
     duration=converter.wem_duration(wem)
     assert 5<duration<3600,(source,duration)
     title=re.sub(r'^\d+_','',source.stem)
     title=re.sub(r'([a-z])([A-Z])',r'\1 \2',title).replace('_',' ').strip()
     title=title[:1].upper()+title[1:]
-    tracks.append(dict(source=rel,key=key,title=title,ids=ids,duration=duration,size=len(wem)))
+    tracks.append(dict(source=rel,key=key,title=title,ids=ids,duration=duration,size=len(wem),prefetch=prefetch))
     if len(tracks)%25==0: print('Convertis',len(tracks),flush=True)
 
 pool=byid[995813412]
@@ -120,7 +154,7 @@ records.append(play_pool)
 audio_nodes=[]
 for t in tracks:
     ids=t['ids']; ms=t['duration']*1000
-    tr=patch(track,{'ulID':ids['_track'],'DirectParentID':ids['_seg'],'uInMemoryMediaSize':min(t['size'],8192)})
+    tr=patch(track,{'ulID':ids['_track'],'DirectParentID':ids['_seg'],'uInMemoryMediaSize':t['prefetch']})
     # Le second élément de playlist est le signal de fin, avec sourceID nul.
     base=int(field(track,'eHircType').get('offset'))
     for f in track.findall('.//field'):
@@ -175,7 +209,11 @@ while pos<len(startup):
         data=u32(len(kept))+b''.join(kept)
     result+=tag+u32(len(data))+data; pos+=8+size
 write(BANK/'sb_logic.bnk',result)
-entries=[(t['ids']['_wem'],(MOD/BANK/'Media'/f'{t["ids"]["_wem"]}.wem').read_bytes()[:8192]) for t in tracks]
+entries=[]
+for t in tracks:
+    wid=t['ids']['_wem']
+    with (MOD/BANK/'Media'/f'{wid}.wem').open('rb') as f:
+        entries.append((wid,f.read(t['prefetch'])))
 mediaid=converter.bank_crc32('owb_music_media')
 write(BANK/'owb_music_media.bnk',converter.build_media_bank(172,mediaid,entries,'owb_music'))
 
@@ -186,9 +224,10 @@ logic=next(b for b in banks if b['ShortName']=='sb_music_logic')
 for t in tracks:
     logic.setdefault('Events',[]).append({'Id':str(t['ids']['']),'Name':t['key'],'DurationType':'OneShot',
         'DurationMin':str(t['duration']),'DurationMax':str(t['duration']),'MediaRefs':[{'Id':str(t['ids']['_wem'])}]})
-media=[{'Id':str(t['ids']['_wem']),'ShortName':str(t['ids']['_wem'])+'.wem','Path':'Media/'+str(t['ids']['_wem'])+'.wem','Streaming':'true'} for t in tracks]
+media=[{'Id':str(t['ids']['_wem']),'ShortName':str(t['ids']['_wem'])+'.wem','Path':'Media/'+str(t['ids']['_wem'])+'.wem','Streaming':'true',
+        'Language':'SFX','Location':'Memory','ContainsPrefetch':'true','PrefetchSize':str(t['prefetch'])} for t in tracks]
 banks.append({'Id':str(mediaid),'Language':'SFX','ShortName':'owb_music_media','Path':'owb_music_media.bnk','Media':media})
-logic.setdefault('Media',[]).extend(media)
+logic.setdefault('Media',[]).extend(dict(m,Location='OtherBank',ContainsPrefetch='false') for m in media)
 write(BANK/'SoundbanksInfo.json',json.dumps(info,ensure_ascii=False,indent=1).encode('utf-8'))
 for base in [GAME,*sorted((GAME/'dlc').iterdir())]:
     folder=base/'in_game/common/music_player_tracks'

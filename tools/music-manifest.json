@@ -11,7 +11,8 @@
       "_play": 1414392568
     },
     "duration": 211.8,
-    "size": 4020377
+    "size": 4020377,
+    "prefetch": 8383
   },
   {
     "source": "0_nevada_is_home.ogg",
@@ -25,7 +26,8 @@
       "_play": 63589900
     },
     "duration": 78.456,
-    "size": 1179382
+    "size": 1179382,
+    "prefetch": 8302
   },
   {
     "source": "0_reunited_states.ogg",
@@ -39,7 +41,8 @@
       "_play": 3217846669
     },
     "duration": 175.04860416666668,
-    "size": 2322045
+    "size": 2322045,
+    "prefetch": 8347
   },
   {
     "source": "0_the_enclave_forever.ogg",
@@ -53,7 +56,8 @@
       "_play": 982336570
     },
     "duration": 84.912,
-    "size": 1681194
+    "size": 1681194,
+    "prefetch": 8253
   },
   {
     "source": "10_american_patrol.ogg",
@@ -67,7 +71,8 @@
       "_play": 336049060
     },
     "duration": 198.12,
-    "size": 2565183
+    "size": 2565183,
+    "prefetch": 8297
   },
   {
     "source": "10_grafted_into_the_army.ogg",
@@ -81,7 +86,8 @@
       "_play": 2510576175
     },
     "duration": 151.8065,
-    "size": 2503287
+    "size": 2503287,
+    "prefetch": 8478
   },
   {
     "source": "10_in_the_army_now.ogg",
@@ -95,7 +101,8 @@
       "_play": 4294391491
     },
     "duration": 281.7531666666667,
-    "size": 5186480
+    "size": 5186480,
+    "prefetch": 10593
   },
   {
     "source": "10_operation_brutus.ogg",
@@ -109,7 +116,8 @@
       "_play": 1203211950
     },
     "duration": 62.112,
-    "size": 1043403
+    "size": 1043403,
+    "prefetch": 8444
   },
   {
     "source": "10_shadow_lucky_eight.ogg",
@@ -123,7 +131,8 @@
       "_play": 2712024594
     },
     "duration": 131.184,
-    "size": 1977591
+    "size": 1977591,
+    "prefetch": 8353
   },
   {
     "source": "10_stand_by_me.ogg",
@@ -137,7 +146,8 @@
       "_play": 3485626266
     },
     "duration": 177.6,
-    "size": 3211281
+    "size": 3211281,
+    "prefetch": 8483
   },
   {
     "source": "10_streets_of_dc.ogg",
@@ -151,7 +161,8 @@
       "_play": 1398689173
     },
     "duration": 348.7398333333333,
-    "size": 6208173
+    "size": 6208173,
+    "prefetch": 12525
   },
   {
     "source": "10_time_after_time.ogg",
@@ -165,7 +176,8 @@
       "_play": 2108688277
     },
     "duration": 242.84079166666666,
-    "size": 4255294
+    "size": 4255294,
+    "prefetch": 8215
   },
   {
     "source": "10_well_meet_again.ogg",
@@ -179,7 +191,8 @@
       "_play": 1190342164
     },
     "duration": 181.56,
-    "size": 2392837
+    "size": 2392837,
+    "prefetch": 8302
   },
   {
     "source": "11_american_melody.ogg",
@@ -193,7 +206,8 @@
       "_play": 224758345
     },
     "duration": 144.528,
-    "size": 2132020
+    "size": 2132020,
+    "prefetch": 8206
   },
   {
     "source": "11_any_bonds_today.ogg",
@@ -207,7 +221,8 @@
       "_play": 1773549815
     },
     "duration": 94.176,
-    "size": 1127165
+    "size": 1127165,
+    "prefetch": 8445
   },
   {
     "source": "11_army_we_were_there.ogg",
@@ -221,7 +236,8 @@
       "_play": 185044595
     },
     "duration": 124.52352083333334,
-    "size": 1371949
+    "size": 1371949,
+    "prefetch": 8241
   },
   {
     "source": "11_freedom_PSA.ogg",
@@ -235,7 +251,8 @@
       "_play": 116063555
     },
     "duration": 211.65697916666667,
-    "size": 3430563
+    "size": 3430563,
+    "prefetch": 8367
   },
   {
     "source": "11_frozen_north.ogg",
@@ -249,7 +266,8 @@
       "_play": 706238906
     },
     "duration": 67.104,
-    "size": 991611
+    "size": 991611,
+    "prefetch": 8476
   },
   {
     "source": "11_the_army_of_the_free.ogg",
@@ -263,7 +281,8 @@
       "_play": 1397703826
     },
     "duration": 129.5665,
-    "size": 2561656
+    "size": 2561656,
+    "prefetch": 8227
   },
   {
     "source": "11_the_army_song.ogg",
@@ -277,7 +296,8 @@
       "_play": 1350117001
     },
     "duration": 73.70977083333334,
-    "size": 1323368
+    "size": 1323368,
+    "prefetch": 8258
   },
   {
     "source": "11_the_capital.ogg",
@@ -291,7 +311,8 @@
       "_play": 165234698
     },
     "duration": 369.7665,
-    "size": 6703103
+    "size": 6703103,
+    "prefetch": 13237
   },
   {
     "source": "11_wouldnt_it_be_nice.ogg",
@@ -305,7 +326,8 @@
       "_play": 1576156953
     },
     "duration": 153.768,
-    "size": 2701462
+    "size": 2701462,
+    "prefetch": 8246
   },
   {
     "source": "12_american_boys.ogg",
@@ -319,7 +341,8 @@
       "_play": 4064516055
     },
     "duration": 71.568,
-    "size": 1072388
+    "size": 1072388,
+    "prefetch": 8410
   },
   {
     "source": "12_gi_jive.ogg",
@@ -333,7 +356,8 @@
       "_play": 548278662
     },
     "duration": 204.336,
-    "size": 2359877
+    "size": 2359877,
+    "prefetch": 8357
   },
   {
     "source": "12_god_bless_the_usa.ogg",
@@ -347,7 +371,8 @@
       "_play": 123532365
     },
     "duration": 194.25304166666666,
-    "size": 3433503
+    "size": 3433503,
+    "prefetch": 8271
   },
   {
     "source": "12_officers_of_the_future.ogg",
@@ -361,7 +386,8 @@
       "_play": 2558626914
     },
     "duration": 145.848,
-    "size": 2639024
+    "size": 2639024,
+    "prefetch": 8569
   },
   {
     "source": "12_operation_houston.ogg",
@@ -375,7 +401,8 @@
       "_play": 1246548147
     },
     "duration": 325.368,
-    "size": 5485487
+    "size": 5485487,
+    "prefetch": 10302
   },
   {
     "source": "12_respect.ogg",
@@ -389,7 +416,8 @@
       "_play": 3394515809
     },
     "duration": 150.144,
-    "size": 2940295
+    "size": 2940295,
+    "prefetch": 8219
   },
   {
     "source": "12_riding_with_private_malone.ogg",
@@ -403,7 +431,8 @@
       "_play": 368174962
     },
     "duration": 257.5041875,
-    "size": 2822562
+    "size": 2822562,
+    "prefetch": 8232
   },
   {
     "source": "12_the_army_strong.ogg",
@@ -417,7 +446,8 @@
       "_play": 4247031010
     },
     "duration": 163.59316666666666,
-    "size": 3060931
+    "size": 3060931,
+    "prefetch": 8299
   },
   {
     "source": "12_the_why_and_the_wherefore.ogg",
@@ -431,7 +461,8 @@
       "_play": 755354397
     },
     "duration": 134.43316666666666,
-    "size": 2721840
+    "size": 2721840,
+    "prefetch": 8202
   },
   {
     "source": "13_armed_forces_melody.ogg",
@@ -445,7 +476,8 @@
       "_play": 1169550741
     },
     "duration": 208.272,
-    "size": 3659749
+    "size": 3659749,
+    "prefetch": 8224
   },
   {
     "source": "13_for_auld_lang_syne.ogg",
@@ -459,7 +491,8 @@
       "_play": 825814151
     },
     "duration": 136.128,
-    "size": 2394090
+    "size": 2394090,
+    "prefetch": 8522
   },
   {
     "source": "13_from_roots_to_needles.ogg",
@@ -473,7 +506,8 @@
       "_play": 2274031809
     },
     "duration": 402.13983333333334,
-    "size": 7805291
+    "size": 7805291,
+    "prefetch": 15118
   },
   {
     "source": "13_grimm_six_eight.ogg",
@@ -487,7 +521,8 @@
       "_play": 3741698089
     },
     "duration": 151.848,
-    "size": 2316429
+    "size": 2316429,
+    "prefetch": 8445
   },
   {
     "source": "13_lincoln_and_liberty.ogg",
@@ -501,7 +536,8 @@
       "_play": 2944663701
     },
     "duration": 190.57983333333334,
-    "size": 3293082
+    "size": 3293082,
+    "prefetch": 8202
   },
   {
     "source": "13_nuclear_war.ogg",
@@ -515,7 +551,8 @@
       "_play": 745641371
     },
     "duration": 203.544,
-    "size": 3332261
+    "size": 3332261,
+    "prefetch": 8323
   },
   {
     "source": "13_opposition_end.ogg",
@@ -529,7 +566,8 @@
       "_play": 593938324
     },
     "duration": 167.208,
-    "size": 3162371
+    "size": 3162371,
+    "prefetch": 8374
   },
   {
     "source": "13_ragged_old_flag.ogg",
@@ -543,7 +581,8 @@
       "_play": 1015469591
     },
     "duration": 190.09666666666666,
-    "size": 3608715
+    "size": 3608715,
+    "prefetch": 8452
   },
   {
     "source": "13_thunderstruck.ogg",
@@ -557,7 +596,8 @@
       "_play": 3187573862
     },
     "duration": 292.9378541666667,
-    "size": 5588612
+    "size": 5588612,
+    "prefetch": 10338
   },
   {
     "source": "14_clear_the_tracks.ogg",
@@ -571,7 +611,8 @@
       "_play": 2710425643
     },
     "duration": 171.95316666666668,
-    "size": 2984323
+    "size": 2984323,
+    "prefetch": 8385
   },
   {
     "source": "14_courtsey_of_the_red_white_and_blue.ogg",
@@ -585,7 +626,8 @@
       "_play": 1628033614
     },
     "duration": 199.152,
-    "size": 3381049
+    "size": 3381049,
+    "prefetch": 8227
   },
   {
     "source": "14_dream.ogg",
@@ -599,7 +641,8 @@
       "_play": 3084356046
     },
     "duration": 168.192,
-    "size": 1935683
+    "size": 1935683,
+    "prefetch": 8262
   },
   {
     "source": "14_four_freedoms_PSA.ogg",
@@ -613,7 +656,8 @@
       "_play": 3675069320
     },
     "duration": 157.00897916666668,
-    "size": 1602574
+    "size": 1602574,
+    "prefetch": 8320
   },
   {
     "source": "14_masters_of_war.ogg",
@@ -627,7 +671,8 @@
       "_play": 899678901
     },
     "duration": 272.976,
-    "size": 5667163
+    "size": 5667163,
+    "prefetch": 10542
   },
   {
     "source": "14_memoriam_to_the_fallen.ogg",
@@ -641,7 +686,8 @@
       "_play": 3699315435
     },
     "duration": 73.392,
-    "size": 1259516
+    "size": 1259516,
+    "prefetch": 8304
   },
   {
     "source": "14_military_industrial_complex_PSA.ogg",
@@ -655,7 +701,8 @@
       "_play": 2922080710
     },
     "duration": 155.61504166666666,
-    "size": 1862781
+    "size": 1862781,
+    "prefetch": 8380
   },
   {
     "source": "14_rock_anthem_for_saving_the_united_states.ogg",
@@ -669,7 +716,8 @@
       "_play": 3623580886
     },
     "duration": 210.65983333333332,
-    "size": 4178244
+    "size": 4178244,
+    "prefetch": 8757
   },
   {
     "source": "14_the_humans_are_coming.ogg",
@@ -683,7 +731,8 @@
       "_play": 2659319590
     },
     "duration": 72.552,
-    "size": 1090009
+    "size": 1090009,
+    "prefetch": 8395
   },
   {
     "source": "1_ball_of_confusion.ogg",
@@ -697,7 +746,8 @@
       "_play": 858615135
     },
     "duration": 248.832,
-    "size": 4531136
+    "size": 4531136,
+    "prefetch": 8482
   },
   {
     "source": "1_End_Of_The_World.ogg",
@@ -711,7 +761,8 @@
       "_play": 2667818311
     },
     "duration": 356.872,
-    "size": 6561383
+    "size": 6561383,
+    "prefetch": 12126
   },
   {
     "source": "1_home_on_the_range.ogg",
@@ -725,7 +776,8 @@
       "_play": 1329404304
     },
     "duration": 158.568,
-    "size": 2068686
+    "size": 2068686,
+    "prefetch": 8306
   },
   {
     "source": "1_johnny_goes_marching_home.ogg",
@@ -739,7 +791,8 @@
       "_play": 1045774490
     },
     "duration": 154.728,
-    "size": 2217749
+    "size": 2217749,
+    "prefetch": 8399
   },
   {
     "source": "1_mutant_scum.ogg",
@@ -753,7 +806,8 @@
       "_play": 3386927091
     },
     "duration": 76.704,
-    "size": 1195835
+    "size": 1195835,
+    "prefetch": 8262
   },
   {
     "source": "1_over_there.ogg",
@@ -767,7 +821,8 @@
       "_play": 1126775308
     },
     "duration": 147.522875,
-    "size": 2768048
+    "size": 2768048,
+    "prefetch": 8211
   },
   {
     "source": "1_stayin_alive.ogg",
@@ -781,7 +836,8 @@
       "_play": 879997179
     },
     "duration": 249.51654166666665,
-    "size": 5056173
+    "size": 5056173,
+    "prefetch": 9442
   },
   {
     "source": "1_when_johnny_comes_marching_home.ogg",
@@ -795,7 +851,8 @@
       "_play": 215317138
     },
     "duration": 131.83316666666667,
-    "size": 2293338
+    "size": 2293338,
+    "prefetch": 8379
   },
   {
     "source": "2.0 Stuff/11_memories_of_europe.ogg",
@@ -809,7 +866,8 @@
       "_play": 562987543
     },
     "duration": 78.072,
-    "size": 1160407
+    "size": 1160407,
+    "prefetch": 8334
   },
   {
     "source": "2.0 Stuff/12_washington_march.ogg",
@@ -823,7 +881,8 @@
       "_play": 1674860218
     },
     "duration": 89.304,
-    "size": 1428039
+    "size": 1428039,
+    "prefetch": 8256
   },
   {
     "source": "2.0 Stuff/1_dixieland.ogg",
@@ -837,7 +896,8 @@
       "_play": 3110633750
     },
     "duration": 84.912,
-    "size": 1681194
+    "size": 1681194,
+    "prefetch": 8253
   },
   {
     "source": "2.0 Stuff/2_the_country_we_left_behind_us.ogg",
@@ -851,7 +911,8 @@
       "_play": 102276018
     },
     "duration": 78.456,
-    "size": 1179382
+    "size": 1179382,
+    "prefetch": 8302
   },
   {
     "source": "2.0 Stuff/3_along_the_riverside.ogg",
@@ -865,7 +926,8 @@
       "_play": 956832345
     },
     "duration": 80.28,
-    "size": 1240058
+    "size": 1240058,
+    "prefetch": 8259
   },
   {
     "source": "2.0 Stuff/4_rally_round_the_old_flag.ogg",
@@ -879,7 +941,8 @@
       "_play": 491191499
     },
     "duration": 80.208,
-    "size": 1221463
+    "size": 1221463,
+    "prefetch": 8199
   },
   {
     "source": "2.0 Stuff/5_the_last_americans.ogg",
@@ -893,7 +956,8 @@
       "_play": 2111570310
     },
     "duration": 44.952,
-    "size": 677994
+    "size": 677994,
+    "prefetch": 8469
   },
   {
     "source": "2.0 Stuff/6_liberty_march.ogg",
@@ -907,7 +971,8 @@
       "_play": 1719279894
     },
     "duration": 80.544,
-    "size": 1239671
+    "size": 1239671,
+    "prefetch": 8215
   },
   {
     "source": "2.0 Stuff/7_the_american_soldier.ogg",
@@ -921,7 +986,8 @@
       "_play": 2180881735
     },
     "duration": 78.72,
-    "size": 1186763
+    "size": 1186763,
+    "prefetch": 8250
   },
   {
     "source": "2.0 Stuff/8_star_spangled_banner_forever.ogg",
@@ -935,7 +1001,8 @@
       "_play": 89108793
     },
     "duration": 116.904,
-    "size": 1776267
+    "size": 1776267,
+    "prefetch": 8341
   },
   {
     "source": "2.0 Stuff/9_march_of_the_union.ogg",
@@ -949,7 +1016,8 @@
       "_play": 3123407611
     },
     "duration": 87.168,
-    "size": 1305590
+    "size": 1305590,
+    "prefetch": 8458
   },
   {
     "source": "2_all_american.ogg",
@@ -963,7 +1031,8 @@
       "_play": 3397875446
     },
     "duration": 101.77983333333333,
-    "size": 1826276
+    "size": 1826276,
+    "prefetch": 8593
   },
   {
     "source": "2_battle_cry_of_freedom_army_band.ogg",
@@ -977,7 +1046,8 @@
       "_play": 4033744418
     },
     "duration": 106.248,
-    "size": 1769613
+    "size": 1769613,
+    "prefetch": 8322
   },
   {
     "source": "2_battle_cry_of_freedom_lady_reno.ogg",
@@ -991,7 +1061,8 @@
       "_play": 3150442956
     },
     "duration": 120.096,
-    "size": 1872352
+    "size": 1872352,
+    "prefetch": 8220
   },
   {
     "source": "2_bonnie_blue_flag.ogg",
@@ -1005,7 +1076,8 @@
       "_play": 3670029113
     },
     "duration": 73.248,
-    "size": 1099917
+    "size": 1099917,
+    "prefetch": 8202
   },
   {
     "source": "2_escape_from_navarro.ogg",
@@ -1019,7 +1091,8 @@
       "_play": 2271532956
     },
     "duration": 288.072,
-    "size": 5037068
+    "size": 5037068,
+    "prefetch": 9643
   },
   {
     "source": "2_fleeing_navarro.ogg",
@@ -1033,7 +1106,8 @@
       "_play": 1821629124
     },
     "duration": 82.47727891156462,
-    "size": 1206468
+    "size": 1206468,
+    "prefetch": 8365
   },
   {
     "source": "2_twistin_USA.ogg",
@@ -1047,7 +1121,8 @@
       "_play": 339662602
     },
     "duration": 151.152,
-    "size": 1983982
+    "size": 1983982,
+    "prefetch": 8464
   },
   {
     "source": "2_what_a_night.ogg",
@@ -1061,7 +1136,8 @@
       "_play": 1034811955
     },
     "duration": 212.03952083333334,
-    "size": 4035434
+    "size": 4035434,
+    "prefetch": 8328
   },
   {
     "source": "2_yankee_doodle.ogg",
@@ -1075,7 +1151,8 @@
       "_play": 1387805467
     },
     "duration": 228.3665,
-    "size": 4067279
+    "size": 4067279,
+    "prefetch": 8718
   },
   {
     "source": "3_american_sailor.ogg",
@@ -1089,7 +1166,8 @@
       "_play": 2441890922
     },
     "duration": 323.49983333333336,
-    "size": 5685198
+    "size": 5685198,
+    "prefetch": 11608
   },
   {
     "source": "3_battle_cry_of_freedom_folk.ogg",
@@ -1103,7 +1181,8 @@
       "_play": 2031633904
     },
     "duration": 183.2065,
-    "size": 3226685
+    "size": 3226685,
+    "prefetch": 8330
   },
   {
     "source": "3_dont_be_cruel.ogg",
@@ -1117,7 +1196,8 @@
       "_play": 749765974
     },
     "duration": 122.904,
-    "size": 1599394
+    "size": 1599394,
+    "prefetch": 8230
   },
   {
     "source": "3_more_than_a_feeling.ogg",
@@ -1131,7 +1211,8 @@
       "_play": 1966495939
     },
     "duration": 285.55389583333334,
-    "size": 5859275
+    "size": 5859275,
+    "prefetch": 11690
   },
   {
     "source": "3_providing_victory.ogg",
@@ -1145,7 +1226,8 @@
       "_play": 3183150478
     },
     "duration": 232.18283333333332,
-    "size": 4329257
+    "size": 4329257,
+    "prefetch": 8284
   },
   {
     "source": "3_sympathy_for_the_devil.ogg",
@@ -1159,7 +1241,8 @@
       "_play": 1205771191
     },
     "duration": 376.848,
-    "size": 7962146
+    "size": 7962146,
+    "prefetch": 15303
   },
   {
     "source": "3_the_thundering_eagles.ogg",
@@ -1173,7 +1256,8 @@
       "_play": 61336763
     },
     "duration": 168.96,
-    "size": 2897955
+    "size": 2897955,
+    "prefetch": 8557
   },
   {
     "source": "3_these_boots_are_made_for_walkin.ogg",
@@ -1187,7 +1271,8 @@
       "_play": 3113805026
     },
     "duration": 159.864,
-    "size": 2973365
+    "size": 2973365,
+    "prefetch": 8549
   },
   {
     "source": "3_yellow_rose_of_texas.ogg",
@@ -1201,7 +1286,8 @@
       "_play": 3770956313
     },
     "duration": 73.872,
-    "size": 859429
+    "size": 859429,
+    "prefetch": 8254
   },
   {
     "source": "4_ackerson_melody.ogg",
@@ -1215,7 +1301,8 @@
       "_play": 1572441799
     },
     "duration": 152.232,
-    "size": 2291824
+    "size": 2291824,
+    "prefetch": 8236
   },
   {
     "source": "4_cutting_through.ogg",
@@ -1229,7 +1316,8 @@
       "_play": 2451681218
     },
     "duration": 421.6598333333333,
-    "size": 7864026
+    "size": 7864026,
+    "prefetch": 15551
   },
   {
     "source": "4_for_what_its_worth.ogg",
@@ -1243,7 +1331,8 @@
       "_play": 2479512522
     },
     "duration": 157.416,
-    "size": 3116532
+    "size": 3116532,
+    "prefetch": 8277
   },
   {
     "source": "4_from_the_shadows.ogg",
@@ -1257,7 +1346,8 @@
       "_play": 406856828
     },
     "duration": 277.344,
-    "size": 4919960
+    "size": 4919960,
+    "prefetch": 9286
   },
   {
     "source": "4_hawaiian_march.ogg",
@@ -1271,7 +1361,8 @@
       "_play": 1568135320
     },
     "duration": 234.01502083333332,
-    "size": 2912436
+    "size": 2912436,
+    "prefetch": 8229
   },
   {
     "source": "4_marching_along.ogg",
@@ -1285,7 +1376,8 @@
       "_play": 150382185
     },
     "duration": 250.05983333333333,
-    "size": 4168990
+    "size": 4168990,
+    "prefetch": 8237
   },
   {
     "source": "4_new_york_new_york.ogg",
@@ -1299,7 +1391,8 @@
       "_play": 3627547217
     },
     "duration": 205.00897959183675,
-    "size": 3724488
+    "size": 3724488,
+    "prefetch": 8272
   },
   {
     "source": "4_we_must_fight.ogg",
@@ -1313,7 +1406,8 @@
       "_play": 4111643921
     },
     "duration": 215.35997916666668,
-    "size": 3430571
+    "size": 3430571,
+    "prefetch": 8266
   },
   {
     "source": "4_we_the_people_PSA.ogg",
@@ -1327,7 +1421,8 @@
       "_play": 2809875613
     },
     "duration": 232.7865625,
-    "size": 3419688
+    "size": 3419688,
+    "prefetch": 8238
   },
   {
     "source": "5_battle_hymn_of_the_republic.ogg",
@@ -1341,7 +1436,8 @@
       "_play": 3730205141
     },
     "duration": 74.016,
-    "size": 1115544
+    "size": 1115544,
+    "prefetch": 8224
   },
   {
     "source": "5_born_too_late.ogg",
@@ -1355,7 +1451,8 @@
       "_play": 2444151124
     },
     "duration": 138.552,
-    "size": 2725147
+    "size": 2725147,
+    "prefetch": 8385
   },
   {
     "source": "5_brass_mounted_army.ogg",
@@ -1369,7 +1466,8 @@
       "_play": 2076863253
     },
     "duration": 178.3665,
-    "size": 2979833
+    "size": 2979833,
+    "prefetch": 8412
   },
   {
     "source": "5_duck_and_cover.ogg",
@@ -1383,7 +1481,8 @@
       "_play": 349247128
     },
     "duration": 132.8749375,
-    "size": 1792625
+    "size": 1792625,
+    "prefetch": 8373
   },
   {
     "source": "5_ghosts_of_navarro.ogg",
@@ -1397,7 +1496,8 @@
       "_play": 1549361057
     },
     "duration": 77.136,
-    "size": 1369027
+    "size": 1369027,
+    "prefetch": 8240
   },
   {
     "source": "5_in_the_summertime.ogg",
@@ -1411,7 +1511,8 @@
       "_play": 395107759
     },
     "duration": 210.1819375,
-    "size": 4291693
+    "size": 4291693,
+    "prefetch": 8232
   },
   {
     "source": "5_into_the_jungle.ogg",
@@ -1425,7 +1526,8 @@
       "_play": 3936871813
     },
     "duration": 188.03316666666666,
-    "size": 3442548
+    "size": 3442548,
+    "prefetch": 8230
   },
   {
     "source": "5_march_of_the_first_army.ogg",
@@ -1439,7 +1541,8 @@
       "_play": 1626081403
     },
     "duration": 185.928,
-    "size": 3271470
+    "size": 3271470,
+    "prefetch": 8442
   },
   {
     "source": "5_the_times_are_changing.ogg",
@@ -1453,7 +1556,8 @@
       "_play": 3909882808
     },
     "duration": 193.632,
-    "size": 3464903
+    "size": 3464903,
+    "prefetch": 8216
   },
   {
     "source": "6_dream_lover.ogg",
@@ -1467,7 +1571,8 @@
       "_play": 2732766448
     },
     "duration": 147.12,
-    "size": 2773520
+    "size": 2773520,
+    "prefetch": 8287
   },
   {
     "source": "6_ecstatic_fanfare.ogg",
@@ -1481,7 +1586,8 @@
       "_play": 1674574252
     },
     "duration": 200.616,
-    "size": 3734750
+    "size": 3734750,
+    "prefetch": 8283
   },
   {
     "source": "6_san_francisco.ogg",
@@ -1495,7 +1601,8 @@
       "_play": 343752461
     },
     "duration": 174.9665,
-    "size": 2480485
+    "size": 2480485,
+    "prefetch": 8479
   },
   {
     "source": "6_stand_up_for_uncle_sam.ogg",
@@ -1509,7 +1616,8 @@
       "_play": 2841351580
     },
     "duration": 127.79316666666666,
-    "size": 2191191
+    "size": 2191191,
+    "prefetch": 8574
   },
   {
     "source": "6_sultans_of_swing.ogg",
@@ -1523,7 +1631,8 @@
       "_play": 296262885
     },
     "duration": 346.8778125,
-    "size": 6767589
+    "size": 6767589,
+    "prefetch": 12538
   },
   {
     "source": "6_surfin_usa.ogg",
@@ -1537,7 +1646,8 @@
       "_play": 3703773079
     },
     "duration": 146.712,
-    "size": 2459681
+    "size": 2459681,
+    "prefetch": 8326
   },
   {
     "source": "6_through_california.ogg",
@@ -1551,7 +1661,8 @@
       "_play": 280812760
     },
     "duration": 147.192,
-    "size": 2696618
+    "size": 2696618,
+    "prefetch": 8264
   },
   {
     "source": "6_traitors_of_california.ogg",
@@ -1565,7 +1676,8 @@
       "_play": 854880933
     },
     "duration": 78.432,
-    "size": 1166440
+    "size": 1166440,
+    "prefetch": 8265
   },
   {
     "source": "6_triumphant_at_last.ogg",
@@ -1579,7 +1691,8 @@
       "_play": 2398460861
     },
     "duration": 203.0571875,
-    "size": 3335300
+    "size": 3335300,
+    "prefetch": 8377
   },
   {
     "source": "7_battle_hymm_of_the_republic.ogg",
@@ -1593,7 +1706,8 @@
       "_play": 2340469106
     },
     "duration": 203.13983333333334,
-    "size": 4023181
+    "size": 4023181,
+    "prefetch": 8515
   },
   {
     "source": "7_good_morning_soldier.ogg",
@@ -1607,7 +1721,8 @@
       "_play": 1768002150
     },
     "duration": 227.6549375,
-    "size": 3229484
+    "size": 3229484,
+    "prefetch": 8192
   },
   {
     "source": "7_mr_sandman.ogg",
@@ -1621,7 +1736,8 @@
       "_play": 2708634463
     },
     "duration": 153.552,
-    "size": 1935864
+    "size": 1935864,
+    "prefetch": 8245
   },
   {
     "source": "7_stars_and_stripes_forever.ogg",
@@ -1635,7 +1751,8 @@
       "_play": 1858299307
     },
     "duration": 180.288,
-    "size": 2932813
+    "size": 2932813,
+    "prefetch": 8341
   },
   {
     "source": "7_sweet_home_alabama.ogg",
@@ -1649,7 +1766,8 @@
       "_play": 774639283
     },
     "duration": 283.9745,
-    "size": 4947541
+    "size": 4947541,
+    "prefetch": 9342
   },
   {
     "source": "7_the_enclave_and_ackerson_forever.ogg",
@@ -1663,7 +1781,8 @@
       "_play": 2199972114
     },
     "duration": 81.6,
-    "size": 1233372
+    "size": 1233372,
+    "prefetch": 8200
   },
   {
     "source": "7_time_of_the_season.ogg",
@@ -1677,7 +1796,8 @@
       "_play": 2107866772
     },
     "duration": 214.104,
-    "size": 3641644
+    "size": 3641644,
+    "prefetch": 8475
   },
   {
     "source": "7_traffic_jam.ogg",
@@ -1691,7 +1811,8 @@
       "_play": 2727195283
     },
     "duration": 352.4198333333333,
-    "size": 6184689
+    "size": 6184689,
+    "prefetch": 12585
   },
   {
     "source": "7_walk_in_the_night.ogg",
@@ -1705,7 +1826,8 @@
       "_play": 2002190101
     },
     "duration": 113.16,
-    "size": 1871822
+    "size": 1871822,
+    "prefetch": 8485
   },
   {
     "source": "8_across_the_colorado.ogg",
@@ -1719,7 +1841,8 @@
       "_play": 3123904653
     },
     "duration": 147.192,
-    "size": 2607442
+    "size": 2607442,
+    "prefetch": 8223
   },
   {
     "source": "8_arsenal_of_democracy.ogg",
@@ -1733,7 +1856,8 @@
       "_play": 2287105814
     },
     "duration": 460.73685416666666,
-    "size": 6060399
+    "size": 6060399,
+    "prefetch": 11606
   },
   {
     "source": "8_colonel_callahan_march.ogg",
@@ -1747,7 +1871,8 @@
       "_play": 2750646095
     },
     "duration": 230.4,
-    "size": 3671488
+    "size": 3671488,
+    "prefetch": 8209
   },
   {
     "source": "8_operation_columbia.ogg",
@@ -1761,7 +1886,8 @@
       "_play": 3041206580
     },
     "duration": 268.951625,
-    "size": 5188346
+    "size": 5188346,
+    "prefetch": 9554
   },
   {
     "source": "8_oriley.ogg",
@@ -1775,7 +1901,8 @@
       "_play": 4165912676
     },
     "duration": 301.344,
-    "size": 5746924
+    "size": 5746924,
+    "prefetch": 10566
   },
   {
     "source": "8_put_your_head_on_my_shoulder.ogg",
@@ -1789,7 +1916,8 @@
       "_play": 1181937422
     },
     "duration": 162.96,
-    "size": 3055443
+    "size": 3055443,
+    "prefetch": 8502
   },
   {
     "source": "8_the_media_elitest_complex.ogg",
@@ -1803,7 +1931,8 @@
       "_play": 3914866204
     },
     "duration": 259.4430625,
-    "size": 3680258
+    "size": 3680258,
+    "prefetch": 8451
   },
   {
     "source": "8_this_is_our_land.ogg",
@@ -1817,7 +1946,8 @@
       "_play": 716995834
     },
     "duration": 96.984,
-    "size": 1641446
+    "size": 1641446,
+    "prefetch": 8285
   },
   {
     "source": "8_we_are_marching_on_to_richmond.ogg",
@@ -1831,7 +1961,8 @@
       "_play": 2768917338
     },
     "duration": 196.05983333333333,
-    "size": 3778414
+    "size": 3778414,
+    "prefetch": 8213
   },
   {
     "source": "9_awakening_giant.ogg",
@@ -1845,7 +1976,8 @@
       "_play": 94039184
     },
     "duration": 71.328,
-    "size": 1070135
+    "size": 1070135,
+    "prefetch": 8317
   },
   {
     "source": "9_ceaser_legion.ogg",
@@ -1859,7 +1991,8 @@
       "_play": 2350833821
     },
     "duration": 187.224,
-    "size": 3649742
+    "size": 3649742,
+    "prefetch": 8354
   },
   {
     "source": "9_danger_zone.ogg",
@@ -1873,7 +2006,8 @@
       "_play": 3801116561
     },
     "duration": 212.86383333333333,
-    "size": 3759039
+    "size": 3759039,
+    "prefetch": 8265
   },
   {
     "source": "9_i_fought_the_law.ogg",
@@ -1887,7 +2021,8 @@
       "_play": 3818698687
     },
     "duration": 138.68408163265306,
-    "size": 3085426
+    "size": 3085426,
+    "prefetch": 8297
   },
   {
     "source": "9_karma_chameleon.ogg",
@@ -1901,7 +2036,8 @@
       "_play": 3154821646
     },
     "duration": 252.7665,
-    "size": 5181385
+    "size": 5181385,
+    "prefetch": 9718
   },
   {
     "source": "9_like_a_rolling_stone.ogg",
@@ -1915,7 +2051,8 @@
       "_play": 3695613848
     },
     "duration": 369.648,
-    "size": 7976208
+    "size": 7976208,
+    "prefetch": 15117
   },
   {
     "source": "9_the_better_man.ogg",
@@ -1929,7 +2066,8 @@
       "_play": 2618338974
     },
     "duration": 113.1265,
-    "size": 2100176
+    "size": 2100176,
+    "prefetch": 8416
   },
   {
     "source": "9_the_girl_I_left_behind_me.ogg",
@@ -1943,7 +2081,8 @@
       "_play": 249451253
     },
     "duration": 116.5265,
-    "size": 2152325
+    "size": 2152325,
+    "prefetch": 8197
   },
   {
     "source": "9_ventura_academy_march.ogg",
@@ -1957,7 +2096,8 @@
       "_play": 2619777945
     },
     "duration": 153.288,
-    "size": 2766529
+    "size": 2766529,
+    "prefetch": 8224
   },
   {
     "source": "AccentuateThePositive.ogg",
@@ -1971,7 +2111,8 @@
       "_play": 3642283542
     },
     "duration": 159.2749886621315,
-    "size": 1216948
+    "size": 1216948,
+    "prefetch": 8375
   },
   {
     "source": "AGoodManIsHardToFind.ogg",
@@ -1985,7 +2126,8 @@
       "_play": 1749882002
     },
     "duration": 157.3773469387755,
-    "size": 2941827
+    "size": 2941827,
+    "prefetch": 8466
   },
   {
     "source": "AintThatAKickInTheHead.ogg",
@@ -1999,7 +2141,8 @@
       "_play": 3722942129
     },
     "duration": 142.5249886621315,
-    "size": 1827471
+    "size": 1827471,
+    "prefetch": 8335
   },
   {
     "source": "AKissToBuildADreamOn.ogg",
@@ -2013,7 +2156,8 @@
       "_play": 1346938436
     },
     "duration": 181.94285714285715,
-    "size": 1968818
+    "size": 1968818,
+    "prefetch": 8318
   },
   {
     "source": "AmericanSwing.ogg",
@@ -2027,7 +2171,8 @@
       "_play": 1014132843
     },
     "duration": 91.12498866213151,
-    "size": 1264266
+    "size": 1264266,
+    "prefetch": 8487
   },
   {
     "source": "AnythingGoes.ogg",
@@ -2041,7 +2186,8 @@
       "_play": 4115945263
     },
     "duration": 186.62498866213153,
-    "size": 1926325
+    "size": 1926325,
+    "prefetch": 8197
   },
   {
     "source": "AtomBombBaby.ogg",
@@ -2055,7 +2201,8 @@
       "_play": 1943581774
     },
     "duration": 135.4249886621315,
-    "size": 1308066
+    "size": 1308066,
+    "prefetch": 8326
   },
   {
     "source": "AWonderfulGuy.ogg",
@@ -2069,7 +2216,8 @@
       "_play": 3696452569
     },
     "duration": 112.12498866213151,
-    "size": 1018766
+    "size": 1018766,
+    "prefetch": 8271
   },
   {
     "source": "BeginAgain.ogg",
@@ -2083,7 +2231,8 @@
       "_play": 2704103252
     },
     "duration": 130.8675963718821,
-    "size": 2351179
+    "size": 2351179,
+    "prefetch": 8567
   },
   {
     "source": "BigIron.ogg",
@@ -2097,7 +2246,8 @@
       "_play": 1005202203
     },
     "duration": 234.72498866213152,
-    "size": 2903903
+    "size": 2903903,
+    "prefetch": 8415
   },
   {
     "source": "BlueMoon.ogg",
@@ -2111,7 +2261,8 @@
       "_play": 1617353338
     },
     "duration": 168.5249886621315,
-    "size": 2004624
+    "size": 2004624,
+    "prefetch": 8367
   },
   {
     "source": "BluesForYou.ogg",
@@ -2125,7 +2276,8 @@
       "_play": 932691984
     },
     "duration": 145.7400680272109,
-    "size": 3475950
+    "size": 3475950,
+    "prefetch": 8350
   },
   {
     "source": "BoogieMan.ogg",
@@ -2139,7 +2291,8 @@
       "_play": 2562524558
     },
     "duration": 142.88455782312926,
-    "size": 1212299
+    "size": 1212299,
+    "prefetch": 8311
   },
   {
     "source": "ButcherPete.ogg",
@@ -2153,7 +2306,8 @@
       "_play": 1762549624
     },
     "duration": 305.049977324263,
-    "size": 2395299
+    "size": 2395299,
+    "prefetch": 8279
   },
   {
     "source": "Civilization.ogg",
@@ -2167,7 +2321,8 @@
       "_play": 1756641070
     },
     "duration": 180.37498866213153,
-    "size": 1619653
+    "size": 1619653,
+    "prefetch": 8336
   },
   {
     "source": "CrawlOutThroughTheFallout.ogg",
@@ -2181,7 +2336,8 @@
       "_play": 3220163011
     },
     "duration": 138.0249886621315,
-    "size": 1279890
+    "size": 1279890,
+    "prefetch": 8204
   },
   {
     "source": "CrazyHeCallsMe.ogg",
@@ -2195,7 +2351,8 @@
       "_play": 908553102
     },
     "duration": 182.1749886621315,
-    "size": 1704489
+    "size": 1704489,
+    "prefetch": 8298
   },
   {
     "source": "DearHeartsAndGentlePeople.ogg",
@@ -2209,7 +2366,8 @@
       "_play": 696657479
     },
     "duration": 128.5249886621315,
-    "size": 1225381
+    "size": 1225381,
+    "prefetch": 8416
   },
   {
     "source": "EasyLiving.ogg",
@@ -2223,7 +2381,8 @@
       "_play": 3886185552
     },
     "duration": 179.6749886621315,
-    "size": 1626603
+    "size": 1626603,
+    "prefetch": 8406
   },
   {
     "source": "FoxBoogie.ogg",
@@ -2237,7 +2396,8 @@
       "_play": 2003917657
     },
     "duration": 195.1539455782313,
-    "size": 1769699
+    "size": 1769699,
+    "prefetch": 8294
   },
   {
     "source": "GoinUnder.ogg",
@@ -2251,7 +2411,8 @@
       "_play": 3235911918
     },
     "duration": 177.35598639455782,
-    "size": 4310258
+    "size": 4310258,
+    "prefetch": 8274
   },
   {
     "source": "GoodRockinTonight.ogg",
@@ -2265,7 +2426,8 @@
       "_play": 3226644659
     },
     "duration": 175.72498866213152,
-    "size": 1544753
+    "size": 1544753,
+    "prefetch": 8314
   },
   {
     "source": "GrandmaPlaysTheNumbers.ogg",
@@ -2279,7 +2441,8 @@
       "_play": 380580347
     },
     "duration": 156.2749886621315,
-    "size": 1313580
+    "size": 1313580,
+    "prefetch": 8354
   },
   {
     "source": "HalloMisterX.ogg",
@@ -2293,7 +2456,8 @@
       "_play": 1163062201
     },
     "duration": 129.64401360544218,
-    "size": 3019471
+    "size": 3019471,
+    "prefetch": 8265
   },
   {
     "source": "HangoverHeart.ogg",
@@ -2307,7 +2471,8 @@
       "_play": 53749561
     },
     "duration": 121.3750566893424,
-    "size": 2330994
+    "size": 2330994,
+    "prefetch": 8372
   },
   {
     "source": "HappyTimes.ogg",
@@ -2321,7 +2486,8 @@
       "_play": 787759611
     },
     "duration": 161.12498866213153,
-    "size": 1482905
+    "size": 1482905,
+    "prefetch": 8369
   },
   {
     "source": "HeartachesByTheNumber.ogg",
@@ -2335,7 +2501,8 @@
       "_play": 3774546490
     },
     "duration": 152.32498866213152,
-    "size": 1929728
+    "size": 1929728,
+    "prefetch": 8239
   },
   {
     "source": "HesADemonHesADevilHesADoll.ogg",
@@ -2349,7 +2516,8 @@
       "_play": 4159993644
     },
     "duration": 191.9249886621315,
-    "size": 2109335
+    "size": 2109335,
+    "prefetch": 8283
   },
   {
     "source": "hoi4mainthemeallies.ogg",
@@ -2363,7 +2531,8 @@
       "_play": 1331914159
     },
     "duration": 201.96716553287982,
-    "size": 3785047
+    "size": 3785047,
+    "prefetch": 8242
   },
   {
     "source": "IDontWantToSeeTomorrow.ogg",
@@ -2377,7 +2546,8 @@
       "_play": 4159778886
     },
     "duration": 155.97201814058957,
-    "size": 3648490
+    "size": 3648490,
+    "prefetch": 8553
   },
   {
     "source": "IDontWantToSetTheWorldOnFire.ogg",
@@ -2391,7 +2561,8 @@
       "_play": 1420373702
     },
     "duration": 183.22498866213152,
-    "size": 1866511
+    "size": 1866511,
+    "prefetch": 8296
   },
   {
     "source": "ImMovingOut.ogg",
@@ -2405,7 +2576,8 @@
       "_play": 2656467751
     },
     "duration": 175.27598639455783,
-    "size": 4000748
+    "size": 4000748,
+    "prefetch": 8482
   },
   {
     "source": "ImSoBlue.ogg",
@@ -2419,7 +2591,8 @@
       "_play": 2773847183
     },
     "duration": 216.9026530612245,
-    "size": 4799175
+    "size": 4799175,
+    "prefetch": 8688
   },
   {
     "source": "ImTickledPink.ogg",
@@ -2433,7 +2606,8 @@
       "_play": 2097214243
     },
     "duration": 109.92197278911564,
-    "size": 881783
+    "size": 881783,
+    "prefetch": 8266
   },
   {
     "source": "InTheShadowOfTheValley.ogg",
@@ -2447,7 +2621,8 @@
       "_play": 2424498698
     },
     "duration": 187.25467120181406,
-    "size": 4784884
+    "size": 4784884,
+    "prefetch": 8520
   },
   {
     "source": "IntoEachLifeSomeRainMustFall.ogg",
@@ -2461,7 +2636,8 @@
       "_play": 3280504396
     },
     "duration": 185.9249886621315,
-    "size": 2145204
+    "size": 2145204,
+    "prefetch": 8333
   },
   {
     "source": "ItsAllOverButTheCrying.ogg",
@@ -2475,7 +2651,8 @@
       "_play": 1595286754
     },
     "duration": 166.72498866213152,
-    "size": 1490586
+    "size": 1490586,
+    "prefetch": 8384
   },
   {
     "source": "ItsAMan.ogg",
@@ -2489,7 +2666,8 @@
       "_play": 832718280
     },
     "duration": 142.5249886621315,
-    "size": 1405243
+    "size": 1405243,
+    "prefetch": 8296
   },
   {
     "source": "ItsASin.ogg",
@@ -2503,7 +2681,8 @@
       "_play": 2555672566
     },
     "duration": 146.47598639455782,
-    "size": 2336419
+    "size": 2336419,
+    "prefetch": 8502
   },
   {
     "source": "ItsASinToTellALie.ogg",
@@ -2517,7 +2696,8 @@
       "_play": 4290128631
     },
     "duration": 140.95183673469387,
-    "size": 1722898
+    "size": 1722898,
+    "prefetch": 8323
   },
   {
     "source": "JazzBlues.ogg",
@@ -2531,7 +2711,8 @@
       "_play": 3933295673
     },
     "duration": 298.36401360544215,
-    "size": 7322130
+    "size": 7322130,
+    "prefetch": 13184
   },
   {
     "source": "JazzClubBlues.ogg",
@@ -2545,7 +2726,8 @@
       "_play": 1607593705
     },
     "duration": 219.43598639455783,
-    "size": 4930859
+    "size": 4930859,
+    "prefetch": 8896
   },
   {
     "source": "JazzyInterlude.ogg",
@@ -2559,7 +2741,8 @@
       "_play": 265977641
     },
     "duration": 169.62936507936507,
-    "size": 1484123
+    "size": 1484123,
+    "prefetch": 8313
   },
   {
     "source": "JazzyInterlude2.ogg",
@@ -2573,7 +2756,8 @@
       "_play": 3740586235
     },
     "duration": 99.45816326530613,
-    "size": 1089554
+    "size": 1089554,
+    "prefetch": 8396
   },
   {
     "source": "JingleJangleJingle.ogg",
@@ -2587,7 +2771,8 @@
       "_play": 1356876494
     },
     "duration": 199.52315192743765,
-    "size": 2161718
+    "size": 2161718,
+    "prefetch": 8200
   },
   {
     "source": "JoeCool.ogg",
@@ -2601,7 +2786,8 @@
       "_play": 3891771528
     },
     "duration": 145.99598639455783,
-    "size": 3321834
+    "size": 3321834,
+    "prefetch": 8205
   },
   {
     "source": "JohnnyGuitar.ogg",
@@ -2615,7 +2801,8 @@
       "_play": 837624593
     },
     "duration": 177.4249886621315,
-    "size": 1639006
+    "size": 1639006,
+    "prefetch": 8279
   },
   {
     "source": "JollyDays.ogg",
@@ -2629,7 +2816,8 @@
       "_play": 979056898
     },
     "duration": 99.75750566893424,
-    "size": 819020
+    "size": 819020,
+    "prefetch": 8361
   },
   {
     "source": "KeepAKnockin.ogg",
@@ -2643,7 +2831,8 @@
       "_play": 1044830920
     },
     "duration": 146.6749886621315,
-    "size": 1447457
+    "size": 1447457,
+    "prefetch": 8381
   },
   {
     "source": "LazyDayBlues.ogg",
@@ -2657,7 +2846,8 @@
       "_play": 3900055678
     },
     "duration": 168.6226530612245,
-    "size": 3180182
+    "size": 3180182,
+    "prefetch": 8540
   },
   {
     "source": "LetsGoSunning.ogg",
@@ -2671,7 +2861,8 @@
       "_play": 2072942191
     },
     "duration": 100.93757369614512,
-    "size": 844556
+    "size": 844556,
+    "prefetch": 8202
   },
   {
     "source": "LetsRideIntoTheSunsetTogether.ogg",
@@ -2685,7 +2876,8 @@
       "_play": 614142066
     },
     "duration": 183.84133786848074,
-    "size": 4058514
+    "size": 4058514,
+    "prefetch": 8655
   },
   {
     "source": "LoneStar.ogg",
@@ -2699,7 +2891,8 @@
       "_play": 2829554659
     },
     "duration": 150.55868480725624,
-    "size": 3895968
+    "size": 3895968,
+    "prefetch": 8250
   },
   {
     "source": "LoveMeAsThoughThereWereNoTomorrow.ogg",
@@ -2713,7 +2906,8 @@
       "_play": 2075977563
     },
     "duration": 152.0249886621315,
-    "size": 1437872
+    "size": 1437872,
+    "prefetch": 8309
   },
   {
     "source": "MadAboutTheBoy.ogg",
@@ -2727,7 +2921,8 @@
       "_play": 1394961539
     },
     "duration": 125.42498866213153,
-    "size": 1050905
+    "size": 1050905,
+    "prefetch": 8316
   },
   {
     "source": "maintheme.ogg",
@@ -2741,7 +2936,8 @@
       "_play": 3437974257
     },
     "duration": 201.96716553287982,
-    "size": 2113265
+    "size": 2113265,
+    "prefetch": 8324
   },
   {
     "source": "maintitle.ogg",
@@ -2755,7 +2951,8 @@
       "_play": 2673038966
     },
     "duration": 201.96716553287982,
-    "size": 2113265
+    "size": 2113265,
+    "prefetch": 8324
   },
   {
     "source": "Manhattan.ogg",
@@ -2769,7 +2966,8 @@
       "_play": 2990239939
     },
     "duration": 81.69467120181406,
-    "size": 1895976
+    "size": 1895976,
+    "prefetch": 8201
   },
   {
     "source": "Maybe.ogg",
@@ -2783,7 +2981,8 @@
       "_play": 2628300583
     },
     "duration": 170.97498866213152,
-    "size": 1508149
+    "size": 1508149,
+    "prefetch": 8233
   },
   {
     "source": "MightyMightyMan.ogg",
@@ -2797,7 +2996,8 @@
       "_play": 3027748591
     },
     "duration": 152.37498866213153,
-    "size": 1381194
+    "size": 1381194,
+    "prefetch": 8258
   },
   {
     "source": "MrSandman.ogg",
@@ -2811,7 +3011,8 @@
       "_play": 23615628
     },
     "duration": 143.44401360544217,
-    "size": 2961524
+    "size": 2961524,
+    "prefetch": 8202
   },
   {
     "source": "OneMoreTomorrow.ogg",
@@ -2825,7 +3026,8 @@
       "_play": 3405306209
     },
     "duration": 197.07498866213152,
-    "size": 1761771
+    "size": 1761771,
+    "prefetch": 8309
   },
   {
     "source": "OrangeColoredSky.ogg",
@@ -2839,7 +3041,8 @@
       "_play": 1649859342
     },
     "duration": 149.57498866213152,
-    "size": 1347388
+    "size": 1347388,
+    "prefetch": 8356
   },
   {
     "source": "Personality.ogg",
@@ -2853,7 +3056,8 @@
       "_play": 3778305779
     },
     "duration": 164.82498866213152,
-    "size": 1616482
+    "size": 1616482,
+    "prefetch": 8243
   },
   {
     "source": "PistolPackinMama.ogg",
@@ -2867,7 +3071,8 @@
       "_play": 1070530426
     },
     "duration": 178.37498866213153,
-    "size": 1595868
+    "size": 1595868,
+    "prefetch": 8293
   },
   {
     "source": "RhythmForYou.ogg",
@@ -2881,7 +3086,8 @@
       "_play": 1823088961
     },
     "duration": 179.34861678004535,
-    "size": 1679692
+    "size": 1679692,
+    "prefetch": 8244
   },
   {
     "source": "RightBehindYouBaby.ogg",
@@ -2895,7 +3101,8 @@
       "_play": 2366804342
     },
     "duration": 141.6749886621315,
-    "size": 1222935
+    "size": 1222935,
+    "prefetch": 8273
   },
   {
     "source": "RingOfFire.ogg",
@@ -2909,7 +3116,8 @@
       "_play": 730801684
     },
     "duration": 180.14,
-    "size": 4954028
+    "size": 4954028,
+    "prefetch": 10491
   },
   {
     "source": "Rocket69.ogg",
@@ -2923,7 +3131,8 @@
       "_play": 4247599282
     },
     "duration": 160.62498866213153,
-    "size": 1659797
+    "size": 1659797,
+    "prefetch": 8328
   },
   {
     "source": "RoundhouseRock.ogg",
@@ -2937,7 +3146,8 @@
       "_play": 784434166
     },
     "duration": 168.1826530612245,
-    "size": 3890236
+    "size": 3890236,
+    "prefetch": 8396
   },
   {
     "source": "SitAndDream.ogg",
@@ -2951,7 +3161,8 @@
       "_play": 3974386887
     },
     "duration": 90.05201814058957,
-    "size": 1910526
+    "size": 1910526,
+    "prefetch": 8497
   },
   {
     "source": "SixteenTons.ogg",
@@ -2965,7 +3176,8 @@
       "_play": 2790191141
     },
     "duration": 155.4808163265306,
-    "size": 1644506
+    "size": 1644506,
+    "prefetch": 8214
   },
   {
     "source": "SixtyMinuteMan.ogg",
@@ -2979,7 +3191,8 @@
       "_play": 2428210330
     },
     "duration": 146.22498866213152,
-    "size": 1536096
+    "size": 1536096,
+    "prefetch": 8203
   },
   {
     "source": "SleepyTownBlues.ogg",
@@ -2993,7 +3206,8 @@
       "_play": 2262462124
     },
     "duration": 159.32931972789115,
-    "size": 3466633
+    "size": 3466633,
+    "prefetch": 8592
   },
   {
     "source": "SlowBounce.ogg",
@@ -3007,7 +3221,8 @@
       "_play": 2414668406
     },
     "duration": 124.67333333333333,
-    "size": 2634471
+    "size": 2634471,
+    "prefetch": 8458
   },
   {
     "source": "SomethingsGottaGive.ogg",
@@ -3021,7 +3236,8 @@
       "_play": 709850288
     },
     "duration": 118.97498866213152,
-    "size": 1220139
+    "size": 1220139,
+    "prefetch": 8221
   },
   {
     "source": "StarsOfTheMidnightRange.ogg",
@@ -3035,7 +3251,8 @@
       "_play": 3451395919
     },
     "duration": 173.3773469387755,
-    "size": 2871895
+    "size": 2871895,
+    "prefetch": 8309
   },
   {
     "source": "StrahlendeTropete.ogg",
@@ -3049,7 +3266,8 @@
       "_play": 1246638390
     },
     "duration": 186.79299319727892,
-    "size": 4612679
+    "size": 4612679,
+    "prefetch": 8440
   },
   {
     "source": "SwingDoors.ogg",
@@ -3063,7 +3281,8 @@
       "_play": 185827452
     },
     "duration": 178.69174603174602,
-    "size": 1514003
+    "size": 1514003,
+    "prefetch": 8283
   },
   {
     "source": "TakeMeHomeCountryRoads.ogg",
@@ -3077,7 +3296,8 @@
       "_play": 2158754904
     },
     "duration": 182.0212244897959,
-    "size": 2233425
+    "size": 2233425,
+    "prefetch": 8298
   },
   {
     "source": "TheEndOfTheWorld.ogg",
@@ -3091,7 +3311,8 @@
       "_play": 440590055
     },
     "duration": 155.0249886621315,
-    "size": 1952638
+    "size": 1952638,
+    "prefetch": 8380
   },
   {
     "source": "TheWanderer.ogg",
@@ -3105,7 +3326,8 @@
       "_play": 51963914
     },
     "duration": 163.57498866213152,
-    "size": 2046385
+    "size": 2046385,
+    "prefetch": 8375
   },
   {
     "source": "Undecided.ogg",
@@ -3119,7 +3341,8 @@
       "_play": 3484661486
     },
     "duration": 194.32498866213152,
-    "size": 1707225
+    "size": 1707225,
+    "prefetch": 8275
   },
   {
     "source": "UraniumFever.ogg",
@@ -3133,7 +3356,8 @@
       "_play": 76104886
     },
     "duration": 137.0249886621315,
-    "size": 1317221
+    "size": 1317221,
+    "prefetch": 8390
   },
   {
     "source": "UraniumRock.ogg",
@@ -3147,7 +3371,8 @@
       "_play": 4162696399
     },
     "duration": 123.97498866213152,
-    "size": 1154199
+    "size": 1154199,
+    "prefetch": 8231
   },
   {
     "source": "VonSpanienNachSudamerika.ogg",
@@ -3161,7 +3386,8 @@
       "_play": 840988584
     },
     "duration": 105.79013605442177,
-    "size": 2567295
+    "size": 2567295,
+    "prefetch": 8237
   },
   {
     "source": "WayBackHome.ogg",
@@ -3175,7 +3401,8 @@
       "_play": 3427668360
     },
     "duration": 170.07498866213152,
-    "size": 1668098
+    "size": 1668098,
+    "prefetch": 8274
   },
   {
     "source": "WhereHaveYouBeenAllMyLife.ogg",
@@ -3189,7 +3416,8 @@
       "_play": 2434927082
     },
     "duration": 172.5249886621315,
-    "size": 2216312
+    "size": 2216312,
+    "prefetch": 8317
   },
   {
     "source": "WholeLottaShakinGoinOn.ogg",
@@ -3203,7 +3431,8 @@
       "_play": 1411410754
     },
     "duration": 163.62498866213153,
-    "size": 1617756
+    "size": 1617756,
+    "prefetch": 8330
   },
   {
     "source": "WhyDontYouDoRight.ogg",
@@ -3217,7 +3446,8 @@
       "_play": 2138424810
     },
     "duration": 202.47786848072562,
-    "size": 3406175
+    "size": 3406175,
+    "prefetch": 8281
   },
   {
     "source": "WorryWorryWorry.ogg",
@@ -3231,7 +3461,8 @@
       "_play": 82913404
     },
     "duration": 150.5249886621315,
-    "size": 1514373
+    "size": 1514373,
+    "prefetch": 8362
   },
   {
     "source": "WouldntItBeNice.ogg",
@@ -3245,6 +3476,7 @@
       "_play": 601378589
     },
     "duration": 146.19283446712018,
-    "size": 1415185
+    "size": 1415185,
+    "prefetch": 8344
   }
 ]

@@ -44,8 +44,31 @@ assert '<error' not in dump and 'name="gap"' not in dump
 media=dict(chunks((BANK/'owb_music_media.bnk').read_bytes()))
 indices=list(struct.iter_unpack('<III',media[b'DIDX']))
 assert len(indices)==len(manifest)
+sizes={t['ids']['_wem']:t['prefetch'] for t in manifest}
+assert set(sizes)=={wid for wid,_,_ in indices}
+info=json.loads((BANK/'SoundbanksInfo.json').read_bytes())['SoundBanksInfo']['SoundBanks']
+for name,prefetched in [('owb_music_media','true'),('sb_music_logic','false')]:
+    records_info=next(b['Media'] for b in info if b['ShortName']==name)
+    chosen=[item for item in records_info if int(item['Id']) in sizes]
+    assert len(chosen)==len(sizes)
+    assert all(int(item['PrefetchSize'])==sizes[int(item['Id'])] and item['ContainsPrefetch']==prefetched for item in chosen)
 for wid,start,size in indices:
-    assert media[b'DATA'][start:start+size]==(BANK/'Media'/f'{wid}.wem').read_bytes()[:size]
+    with (BANK/'Media'/f'{wid}.wem').open('rb') as f:
+        header=f.read(size)
+    assert start%16==0 and size==sizes[wid] and len(header)==size
+    assert media[b'DATA'][start:start+size]==header
+    assert struct.unpack_from('<IHH',header,16)==(66,0xffff,2)
+    x86,x64,setup_id=struct.unpack_from('<III',header,72)
+    assert min(x86,x64)>=32768 and setup_id==wid!=0
+    first=header.index(b'data',86)+8
+    setup,audio=struct.unpack_from('<II',header,60)
+    assert setup+2+struct.unpack_from('<H',header,first+setup)[0]==audio
+    cursor=first+audio
+    packets=0
+    while cursor+2<=size:
+        cursor+=2+struct.unpack_from('<H',header,cursor)[0]
+        packets+=1
+    assert cursor==size and packets>=4,(wid,packets,cursor,size)
 parsed=ET.fromstring(dump)
 objects=parsed.findall('.//list[@name="listLoadedItem"]/object')
 byid={int(o.find('field[@name="ulID"]').get('value')):o for o in objects}
@@ -82,6 +105,7 @@ for key in (auto,569466241): assert startup[key]==records[key]
 assert {int(f.get('value')) for f in pool.findall('.//field[@name="SegmentID"]') if f.get('value')!='0'}=={t['ids']['_seg'] for t in manifest}
 for t in manifest:
     track=byid[t['ids']['_track']]
+    assert int(track.find('.//field[@name="uInMemoryMediaSize"]').get('value'))==t['prefetch']
     assert {int(f.get('value')) for f in track.findall('.//field[@name="sourceID"]') if f.get('value')!='0'}=={t['ids']['_wem']}
     durations=[float(f.get('value')) for f in track.findall('.//field[@name="fSrcDuration"]') if float(f.get('value'))]
     assert durations==[t['duration']*1000]
