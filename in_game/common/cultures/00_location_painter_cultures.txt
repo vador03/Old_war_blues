@@ -9,3 +9,21 @@ Enclave_culture = {
 	opinions = {
 	}
 }
+
+OWB_Canada_culture = {
+	culture_groups = { Canada_group }
+	language = english_language
+	color = rgb { 222 161 161 }
+	tags = { english_gfx }
+	opinions = {
+	}
+}
+
+OWB_Chinese_Red_Army = {
+	culture_groups = { chinese_group }
+	language = classical_chinese_language
+	color = rgb { 213 52 52 }
+	tags = { japanese_gfx }
+	opinions = {
+	}
+}

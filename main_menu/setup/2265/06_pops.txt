@@ -159007,11 +159007,31 @@ locations = {
     define_pop = { type = peasants size = 0.507 culture = asinikawithini_culture religion = midewiwin_religion }
   }
   winnange = {
-    define_pop = { type = owb_ghoul_workers size = 0.006 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.082 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.098 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.116 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.006
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.082
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.098
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.116
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   wabaseemong = {
     define_pop = { type = owb_ghoul_workers size = 0.046 culture = asinikawithini_culture religion = midewiwin_religion }
     define_pop = { type = burghers size = 0.052 culture = asinikawithini_culture religion = midewiwin_religion }
@@ -159021,60 +159041,255 @@ locations = {
     define_pop = { type = owb_robot_workers size = 0.003 culture = asinikawithini_culture religion = midewiwin_religion }
   }
   wabigoon = {
-    define_pop = { type = owb_ghoul_workers size = 0.026 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = burghers size = 0.067 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.363 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.579 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.780 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.026
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.067
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.363
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.579
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.78
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   obishikokaang = {
-    define_pop = { type = owb_ghoul_workers size = 0.030 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = burghers size = 0.046 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.248 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.396 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.534 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_robot_workers size = 0.004 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.03
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.046
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.248
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.396
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.534
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.004
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   waaninaawangang = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.003 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = soldiers size = 0.050 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = burghers size = 0.063 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.070 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.343 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.545 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.736 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_robot_workers size = 0.003 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.003
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.05
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.063
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.07
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.343
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.545
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.736
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.003
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   matapesatakun = {
-    define_pop = { type = owb_ghoul_workers size = 0.053 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.137 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.218 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.294 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.053
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.137
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.218
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.294
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   miniss = {
-    define_pop = { type = owb_ghoul_workers size = 0.013 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.151 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.180 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.243 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.013
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.151
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.18
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.243
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   atikokiwam = {
-    define_pop = { type = owb_ghoul_workers size = 0.015 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.137 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.218 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.295 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.015
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.137
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.218
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.295
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   petawanga = {
-    define_pop = { type = owb_ghoul_workers size = 0.045 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.128 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.153 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.207 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.045
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.128
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.153
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.207
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   pichinamei = {
-    define_pop = { type = owb_ghoul_workers size = 0.039 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.112 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.179 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.242 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.039
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.112
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.179
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.242
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   makokibatan = {
     define_pop = { type = owb_ghoul_workers size = 0.047 culture = ilili_culture religion = midewiwin_religion }
     define_pop = { type = laborers size = 0.130 culture = ilili_culture religion = midewiwin_religion }
@@ -159378,88 +159593,383 @@ locations = {
     define_pop = { type = laborers size = 0.047 culture = innini_culture religion = midewiwin_religion }
   }
   wabuk = {
-    define_pop = { type = burghers size = 0.006 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.007 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.049 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.066 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.035 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_robot_workers size = 0.002 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = burghers
+		size = 0.006
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.007
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.049
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.066
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.035
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.002
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   ministik = {
-    define_pop = { type = burghers size = 0.005 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.018 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.041 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.060 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.033 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_robot_workers size = 0.002 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = burghers
+		size = 0.005
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.018
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.041
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.06
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.033
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.002
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   shagamu = {
-    define_pop = { type = burghers size = 0.007 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.007 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.057 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.086 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.047 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_robot_workers size = 0.003 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = burghers
+		size = 0.007
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.007
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.057
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.086
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.047
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.003
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   washeo = {
-    define_pop = { type = owb_ghoul_workers size = 0.005 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = burghers size = 0.006 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.029 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.046 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.062 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.005
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.006
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.029
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.046
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.062
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   niskibi = {
-    define_pop = { type = burghers size = 0.003 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.018 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.028 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.034 culture = nehina_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = burghers
+		size = 0.003
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.018
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.028
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.034
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   winisk = {
-    define_pop = { type = owb_ghoul_workers size = 0.025 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.171 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.204 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.275 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.025
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.171
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.204
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.275
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   asheweig = {
-    define_pop = { type = owb_ghoul_workers size = 0.018 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.111 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.176 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.238 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.018
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.111
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.176
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.238
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   tabasokwia = {
-    define_pop = { type = owb_ghoul_workers size = 0.028 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.110 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.175 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.236 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.028
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.11
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.175
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.236
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   shibogama = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.001 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = soldiers size = 0.011 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.029 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.145 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.174 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.234 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.001
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.011
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.029
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.145
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.174
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.234
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   wapikopa = {
-    define_pop = { type = owb_ghoul_workers size = 0.017 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.147 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.234 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.316 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.017
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.147
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.234
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.316
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   wapitotem = {
-    define_pop = { type = owb_ghoul_workers size = 0.048 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.176 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.210 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.284 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.048
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.176
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.21
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.284
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   wunnumin = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.002 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = soldiers size = 0.022 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.045 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.129 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.205 culture = innini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.276 culture = innini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.002
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.022
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.045
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.129
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.205
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.276
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   olimisk = {
     define_pop = { type = owb_ghoul_sailors size = 0.005 culture = iyiniyu_culture religion = midewiwin_religion }
     define_pop = { type = burghers size = 0.056 culture = iyiniyu_culture religion = midewiwin_religion }
@@ -167336,11 +167846,31 @@ locations = {
     define_pop = { type = peasants size = 0.246 culture = denesoline_culture religion = dene_shamanism }
   }
   tethul = {
-    define_pop = { type = owb_ghoul_workers size = 0.017 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.159 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.254 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.343 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.017
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.159
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.254
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.343
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+}
   mikkwa = {
     define_pop = { type = owb_ghoul_workers size = 0.023 culture = danezaa_culture religion = dene_shamanism }
     define_pop = { type = soldiers size = 0.038 culture = danezaa_culture religion = dene_shamanism }
@@ -167621,18 +168151,63 @@ locations = {
     define_pop = { type = peasants size = 0.726 culture = mahmikiwini_culture religion = midewiwin_religion }
   }
   namew = {
-    define_pop = { type = soldiers size = 0.004 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.009 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.028 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.044 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.052 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.004
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.009
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.028
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.044
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.052
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   kipahigan = {
-    define_pop = { type = owb_ghoul_workers size = 0.021 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.145 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.231 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.312 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.021
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.145
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.231
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.312
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   mistahi_sakahikan = {
     define_pop = { type = owb_ghoul_workers size = 0.031 culture = nihithaw_culture religion = midewiwin_religion }
     define_pop = { type = laborers size = 0.130 culture = nihithaw_culture religion = midewiwin_religion }
@@ -167640,23 +168215,83 @@ locations = {
     define_pop = { type = peasants size = 0.210 culture = nihithaw_culture religion = midewiwin_religion }
   }
   wapiskau_sk = {
-    define_pop = { type = owb_ghoul_workers size = 0.017 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.090 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.143 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.194 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.017
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.09
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.143
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.194
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   kiheewapiw = {
-    define_pop = { type = owb_ghoul_workers size = 0.009 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.096 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.152 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.206 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.009
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.096
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.152
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.206
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   misekumaw = {
-    define_pop = { type = owb_ghoul_workers size = 0.024 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.185 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.221 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.297 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.024
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.185
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.221
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.297
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   sakitawahk = {
     define_pop = { type = owb_ghoul_workers size = 0.011 culture = nihithaw_culture religion = midewiwin_religion }
     define_pop = { type = laborers size = 0.134 culture = nihithaw_culture religion = midewiwin_religion }
@@ -167682,23 +168317,83 @@ locations = {
     define_pop = { type = peasants size = 0.330 culture = matiyinini_culture religion = midewiwin_religion }
   }
   gani_koe = {
-    define_pop = { type = owb_ghoul_workers size = 0.026 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.151 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.241 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.324 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.026
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.151
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.241
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.324
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   tazin = {
-    define_pop = { type = soldiers size = 0.003 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.041 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.050 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.059 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.003
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.041
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.05
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.059
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   tipinuwak = {
-    define_pop = { type = owb_ghoul_workers size = 0.003 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.034 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.053 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.063 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.003
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.034
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.053
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.063
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   opaskwayak = {
     define_pop = { type = owb_ghoul_soldiers size = 0.002 culture = mahmikiwini_culture religion = midewiwin_religion }
     define_pop = { type = soldiers size = 0.034 culture = mahmikiwini_culture religion = midewiwin_religion }
@@ -167808,11 +168503,31 @@ locations = {
     define_pop = { type = peasants size = 0.525 culture = asinikawithini_culture religion = midewiwin_religion }
   }
   kinosao_sipi = {
-    define_pop = { type = owb_ghoul_workers size = 0.021 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.095 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.151 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.203 culture = asinikawithini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.021
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.095
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.151
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.203
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   manigotagan = {
     define_pop = { type = burghers size = 0.051 culture = asinikawithini_culture religion = midewiwin_religion }
     define_pop = { type = owb_ghoul_workers size = 0.090 culture = asinikawithini_culture religion = midewiwin_religion }
@@ -167827,10 +168542,25 @@ locations = {
     define_pop = { type = peasants size = 0.101 culture = asinikawithini_culture religion = midewiwin_religion }
   }
   mukutawa = {
-    define_pop = { type = laborers size = 0.032 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.038 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.045 culture = asinikawithini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = laborers
+		size = 0.032
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.038
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.045
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   oceko_sipiy = {
     define_pop = { type = owb_ghoul_workers size = 0.013 culture = mahmikiwini_culture religion = midewiwin_religion }
     define_pop = { type = laborers size = 0.057 culture = mahmikiwini_culture religion = midewiwin_religion }
@@ -167865,325 +168595,1445 @@ locations = {
     define_pop = { type = peasants size = 0.494 culture = mahmikiwini_culture religion = midewiwin_religion }
   }
   pikwitonei = {
-    define_pop = { type = laborers size = 0.123 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.196 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.264 culture = nehina_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = laborers
+		size = 0.123
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.196
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.264
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   anipitapiskow = {
-    define_pop = { type = owb_ghoul_workers size = 0.019 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.173 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.206 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.278 culture = nehina_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.019
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.173
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.206
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.278
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   poskatinak = {
-    define_pop = { type = owb_ghoul_workers size = 0.037 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.112 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.179 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.242 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = owb_robot_workers size = 0.005 culture = nehina_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.037
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.112
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.179
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.242
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.005
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   nunatonowago = {
-    define_pop = { type = soldiers size = 0.011 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.017 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.174 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.208 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.281 culture = nehina_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.011
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.017
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.174
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.208
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.281
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   kanaskipenaski = {
-    define_pop = { type = owb_ghoul_workers size = 0.022 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.116 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.184 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.249 culture = nehina_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.022
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.116
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.184
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.249
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   kaministikowak = {
-    define_pop = { type = owb_ghoul_workers size = 0.016 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.149 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.238 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.321 culture = asinikawithini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.016
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.149
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.238
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.321
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   echimamish = {
-    define_pop = { type = soldiers size = 0.014 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.027 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.167 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.200 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.269 culture = asinikawithini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.014
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.027
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.167
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.2
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.269
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   eyapaysis = {
-    define_pop = { type = laborers size = 0.179 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.214 culture = asinikawithini_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.289 culture = asinikawithini_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = laborers
+		size = 0.179
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.214
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.289
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   numaykoos = {
-    define_pop = { type = owb_ghoul_workers size = 0.026 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.108 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.172 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.233 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.026
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.108
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.172
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.233
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   mistutikumak = {
-    define_pop = { type = soldiers size = 0.010 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.011 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.141 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.168 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.227 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.01
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.011
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.141
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.168
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.227
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   opuskowin = {
-    define_pop = { type = owb_ghoul_workers size = 0.014 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.093 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.149 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.201 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.014
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.093
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.149
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.201
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   kapuskaywak = {
-    define_pop = { type = owb_ghoul_workers size = 0.007 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.133 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.158 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.214 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = owb_robot_workers size = 0.003 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.007
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.133
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.158
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.214
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.003
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   shethanei = {
-    define_pop = { type = owb_ghoul_workers size = 0.008 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.121 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.192 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.260 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.008
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.121
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.192
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.26
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   tadoule = {
-    define_pop = { type = owb_ghoul_workers size = 0.011 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.117 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.186 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.250 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.011
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.117
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.186
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.25
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   kapuskaypachik = {
-    define_pop = { type = owb_ghoul_workers size = 0.007 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.122 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.145 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.196 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.007
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.122
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.145
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.196
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   thlewiaza = {
-    define_pop = { type = owb_ghoul_workers size = 0.018 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.113 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.179 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.242 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.018
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.113
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.179
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.242
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   mistahi = {
-    define_pop = { type = owb_ghoul_workers size = 0.009 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.116 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.184 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.249 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.009
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.116
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.184
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.249
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   kamisak = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.001 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = soldiers size = 0.012 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = burghers size = 0.017 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.031 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.143 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.214 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.117 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = owb_robot_workers size = 0.007 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = owb_robot_sailors size = 0.001 culture = nehina_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.001
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.012
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.017
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.031
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.143
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.214
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.117
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.007
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_robot_sailors
+		size = 0.001
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   machichi = {
-    define_pop = { type = burghers size = 0.021 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.022 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.176 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.237 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.126 culture = nehina_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = burghers
+		size = 0.021
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.022
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.176
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.237
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.126
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   kichekokotic = {
-    define_pop = { type = burghers size = 0.004 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.004 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.021 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.033 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.039 culture = nehina_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = burghers
+		size = 0.004
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.004
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.021
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.033
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.039
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   sowunusiske = {
-    define_pop = { type = owb_ghoul_sailors size = 0.002 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = burghers size = 0.022 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.035 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.186 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.252 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.134 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = owb_robot_workers size = 0.004 culture = nehina_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.002
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.022
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.035
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.186
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.252
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.134
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.004
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   wapusk = {
-    define_pop = { type = burghers size = 0.003 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.003 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.019 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.030 culture = nehina_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.035 culture = nehina_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = burghers
+		size = 0.003
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.003
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.019
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.03
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.035
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   des_nedhe = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.003 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_sailors size = 0.004 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = soldiers size = 0.017 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = burghers size = 0.021 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.056 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.181 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.299 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.148 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.003
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_sailors
+		size = 0.004
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.017
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.021
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.056
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.181
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.299
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.148
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   nunalla = {
-    define_pop = { type = burghers size = 0.012 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.013 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = tribesmen size = 0.099 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = peasants size = 0.118 culture = nihithaw_culture religion = midewiwin_religion }
-    define_pop = { type = laborers size = 0.071 culture = nihithaw_culture religion = midewiwin_religion }
-  }
+	define_pop = {
+		type = burghers
+		size = 0.012
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.013
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.099
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.118
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.071
+		culture = OWB_Canada_culture
+		religion = midewiwin_religion
+	}
+}
   klewi = {
-    define_pop = { type = owb_ghoul_workers size = 0.008 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = soldiers size = 0.010 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.117 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.140 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.188 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.008
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.01
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.117
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.14
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.188
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+}
   tu_nedhe = {
-    define_pop = { type = owb_ghoul_workers size = 0.010 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = soldiers size = 0.022 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.118 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.188 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.254 culture = dehcho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.01
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.022
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.118
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.188
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.254
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   tucho = {
-    define_pop = { type = owb_ghoul_workers size = 0.013 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.125 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.150 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.202 culture = dehcho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.013
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.125
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.15
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.202
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   tidee = {
-    define_pop = { type = owb_ghoul_workers size = 0.003 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.033 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.053 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.063 culture = tlicho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.003
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.033
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.053
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.063
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   kakisa = {
-    define_pop = { type = owb_ghoul_workers size = 0.017 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.117 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.186 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.252 culture = dehcho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.017
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.117
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.186
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.252
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   wecho = {
-    define_pop = { type = owb_ghoul_workers size = 0.017 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.165 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.197 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.265 culture = tlicho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.017
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.165
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.197
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.265
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   soombak_e = {
-    define_pop = { type = soldiers size = 0.014 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.020 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.131 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.208 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.310 culture = tsatsaotine_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.014
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.02
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.131
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.208
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.31
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   utsingi = {
-    define_pop = { type = soldiers size = 0.003 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.008 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.037 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.045 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.053 culture = tsatsaotine_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.003
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.008
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.037
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.045
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.053
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   kahochella = {
-    define_pop = { type = owb_ghoul_soldiers size = 0.001 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = soldiers size = 0.014 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.033 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.145 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.231 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.312 culture = tsatsaotine_culture religion = dene_shamanism }
-    define_pop = { type = owb_robot_workers size = 0.002 culture = tsatsaotine_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_soldiers
+		size = 0.001
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.014
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.033
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.145
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.231
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.312
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.002
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   thubun = {
-    define_pop = { type = owb_ghoul_workers size = 0.004 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.126 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.150 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.202 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.004
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.126
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.15
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.202
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+}
   tronka_chua = {
-    define_pop = { type = owb_ghoul_workers size = 0.011 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.119 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.142 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.191 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.011
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.119
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.142
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.191
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+}
   tatsan = {
-    define_pop = { type = owb_ghoul_workers size = 0.006 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.123 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.195 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.263 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.006
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.123
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.195
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.263
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   nonacho = {
-    define_pop = { type = owb_ghoul_workers size = 0.011 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.152 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.181 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.244 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.011
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.152
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.181
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.244
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   lutselk_e = {
-    define_pop = { type = owb_ghoul_workers size = 0.021 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.158 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.252 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.374 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = owb_robot_workers size = 0.007 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.021
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.158
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.252
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.374
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.007
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+}
   deskenetlata = {
-    define_pop = { type = owb_ghoul_workers size = 0.006 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.098 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.157 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.211 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.006
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.098
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.157
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.211
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+}
   natalkai = {
-    define_pop = { type = owb_ghoul_workers size = 0.012 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.125 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.199 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.268 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = owb_robot_workers size = 0.004 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.012
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.125
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.199
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.268
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.004
+		culture = OWB_Chinese_Red_Army
+		religion = dene_shamanism
+	}
+}
   thoa = {
-    define_pop = { type = soldiers size = 0.013 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.013 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.134 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.161 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.217 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.013
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.013
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.134
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.161
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.217
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   dubawnt = {
-    define_pop = { type = owb_ghoul_workers size = 0.011 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.098 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.156 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.211 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.011
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.098
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.156
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.211
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   abitau = {
-    define_pop = { type = owb_ghoul_workers size = 0.021 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.113 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.181 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.243 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.021
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.113
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.181
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.243
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   kasba = {
-    define_pop = { type = owb_ghoul_workers size = 0.009 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.145 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.173 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.234 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.009
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.145
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.173
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.234
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   nueltin = {
-    define_pop = { type = soldiers size = 0.011 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.016 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.113 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.135 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.182 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.011
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.016
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.113
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.135
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.182
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   tatinnai = {
-    define_pop = { type = owb_ghoul_workers size = 0.007 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.151 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.180 culture = denesoline_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.243 culture = denesoline_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.007
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.151
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.18
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.243
+		culture = OWB_Canada_culture
+		religion = dene_shamanism
+	}
+}
   thaolintoa = {
-    define_pop = { type = soldiers size = 0.021 culture = inuit_culture religion = inuit_religion }
-    define_pop = { type = laborers size = 0.119 culture = inuit_culture religion = inuit_religion }
-    define_pop = { type = tribesmen size = 0.190 culture = inuit_culture religion = inuit_religion }
-    define_pop = { type = peasants size = 0.256 culture = inuit_culture religion = inuit_religion }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.021
+		culture = OWB_Canada_culture
+		religion = inuit_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.119
+		culture = OWB_Canada_culture
+		religion = inuit_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.19
+		culture = OWB_Canada_culture
+		religion = inuit_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.256
+		culture = OWB_Canada_culture
+		religion = inuit_religion
+	}
+}
   tha_anne = {
-    define_pop = { type = soldiers size = 0.013 culture = inuit_culture religion = inuit_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.013 culture = inuit_culture religion = inuit_religion }
-    define_pop = { type = burghers size = 0.025 culture = inuit_culture religion = inuit_religion }
-    define_pop = { type = tribesmen size = 0.218 culture = inuit_culture religion = inuit_religion }
-    define_pop = { type = peasants size = 0.360 culture = inuit_culture religion = inuit_religion }
-    define_pop = { type = laborers size = 0.178 culture = inuit_culture religion = inuit_religion }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.013
+		culture = OWB_Canada_culture
+		religion = inuit_religion
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.013
+		culture = OWB_Canada_culture
+		religion = inuit_religion
+	}
+	define_pop = {
+		type = burghers
+		size = 0.025
+		culture = OWB_Canada_culture
+		religion = inuit_religion
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.218
+		culture = OWB_Canada_culture
+		religion = inuit_religion
+	}
+	define_pop = {
+		type = peasants
+		size = 0.36
+		culture = OWB_Canada_culture
+		religion = inuit_religion
+	}
+	define_pop = {
+		type = laborers
+		size = 0.178
+		culture = OWB_Canada_culture
+		religion = inuit_religion
+	}
+}
   anambe = {
     define_pop = { type = owb_ghoul_soldiers size = 0.001 culture = anambe_culture religion = namandu_religion }
     define_pop = { type = soldiers size = 0.010 culture = anambe_culture religion = namandu_religion }
@@ -221052,28 +222902,103 @@ locations = {
     define_pop = { type = owb_robot_workers size = 0.003 culture = nahani_culture religion = dene_shamanism }
   }
   tyagacho = {
-    define_pop = { type = owb_ghoul_workers size = 0.028 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.144 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.228 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.308 culture = kaska_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.028
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.144
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.228
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.308
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+}
   ozanna = {
-    define_pop = { type = owb_ghoul_workers size = 0.013 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.133 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.211 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.285 culture = kaska_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.013
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.133
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.211
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.285
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+}
   tsay_iona = {
-    define_pop = { type = owb_ghoul_workers size = 0.029 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.135 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.215 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.290 culture = kaska_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.029
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.135
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.215
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.29
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+}
   teslin_trail = {
-    define_pop = { type = owb_ghoul_workers size = 0.003 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.050 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.108 culture = kaska_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.003
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.05
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.108
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+}
   saanya = {
     define_pop = { type = owb_ghoul_sailors size = 0.002 culture = tlingit_culture religion = dene_totemism }
     define_pop = { type = owb_ghoul_workers size = 0.035 culture = tlingit_culture religion = dene_totemism }
@@ -222190,224 +224115,979 @@ locations = {
     define_pop = { type = peasants size = 0.256 culture = dan_ki_culture religion = dene_shamanism }
   }
   ross_river = {
-    define_pop = { type = owb_ghoul_workers size = 0.013 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.151 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.240 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.324 culture = kaska_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.013
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.151
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.24
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.324
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+}
   tuchitua = {
-    define_pop = { type = owb_ghoul_workers size = 0.011 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = soldiers size = 0.017 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.143 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.227 culture = kaska_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.307 culture = kaska_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.011
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.017
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.143
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.227
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.307
+		culture = kaska_culture
+		religion = OWB_Maoism
+	}
+}
   ford_liard = {
-    define_pop = { type = soldiers size = 0.011 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.029 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.115 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.183 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.246 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = owb_robot_workers size = 0.005 culture = dehcho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.011
+		culture = dehcho_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.029
+		culture = dehcho_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.115
+		culture = dehcho_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.183
+		culture = dehcho_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.246
+		culture = dehcho_culture
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.005
+		culture = dehcho_culture
+		religion = OWB_Maoism
+	}
+}
   nahanni = {
-    define_pop = { type = soldiers size = 0.014 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.019 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.141 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.225 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.304 culture = dehcho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.014
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.019
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.141
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.225
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.304
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   fort_simpson = {
-    define_pop = { type = soldiers size = 0.014 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.027 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.140 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.223 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.300 culture = dehcho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.014
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.027
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.14
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.223
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.3
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   jean_marie_river = {
-    define_pop = { type = owb_ghoul_workers size = 0.017 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.118 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.187 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.252 culture = dehcho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.017
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.118
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.187
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.252
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   wrigley = {
-    define_pop = { type = soldiers size = 0.010 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.011 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.115 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.182 culture = dehcho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.246 culture = dehcho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.01
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.011
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.115
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.182
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.246
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   wha_ti = {
-    define_pop = { type = owb_ghoul_workers size = 0.062 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.124 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.198 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.267 culture = tlicho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.062
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.124
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.198
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.267
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   game_ti = {
-    define_pop = { type = owb_ghoul_workers size = 0.040 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.093 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.149 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.201 culture = tlicho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.04
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.093
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.149
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.201
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   wekwee_ti = {
-    define_pop = { type = soldiers size = 0.010 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.021 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.076 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.121 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.163 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = owb_robot_workers size = 0.004 culture = tlicho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.01
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.021
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.076
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.121
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.163
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.004
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   hottah_ti = {
-    define_pop = { type = owb_ghoul_workers size = 0.031 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.115 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.182 culture = tlicho_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.246 culture = tlicho_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.031
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.115
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.182
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.246
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   deline = {
-    define_pop = { type = owb_ghoul_workers size = 0.010 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = soldiers size = 0.012 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.125 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.150 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.202 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.01
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.012
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.125
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.15
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.202
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   mahony = {
-    define_pop = { type = owb_ghoul_workers size = 0.006 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.139 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.220 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.297 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.006
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.139
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.22
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.297
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   sahoyue = {
-    define_pop = { type = owb_ghoul_workers size = 0.002 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.031 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.048 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.057 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.002
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.031
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.048
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.057
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   turili = {
-    define_pop = { type = owb_ghoul_workers size = 0.013 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.151 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.240 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.357 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.013
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.151
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.24
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.357
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   kwita_tla = {
-    define_pop = { type = owb_ghoul_workers size = 0.024 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.146 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.233 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.315 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.024
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.146
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.233
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.315
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   tugacho = {
-    define_pop = { type = owb_ghoul_workers size = 0.008 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.021 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.034 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.040 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.008
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.021
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.034
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.04
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   edaula = {
-    define_pop = { type = owb_ghoul_workers size = 0.007 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.021 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.034 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.040 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.007
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.021
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.034
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.04
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   ehdacho = {
-    define_pop = { type = owb_ghoul_workers size = 0.033 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.126 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.201 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.298 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.033
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.126
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.201
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.298
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   tirato = {
-    define_pop = { type = owb_ghoul_workers size = 0.023 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.132 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.210 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.284 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.023
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.132
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.21
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.284
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   colville = {
-    define_pop = { type = owb_ghoul_workers size = 0.006 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.031 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.050 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.059 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.006
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.031
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.05
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.059
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   good_hope = {
-    define_pop = { type = laborers size = 0.149 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.236 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.319 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = laborers
+		size = 0.149
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.236
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.319
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   norman_wells = {
-    define_pop = { type = owb_ghoul_workers size = 0.018 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.112 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.179 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.241 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.018
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.112
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.179
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.241
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   tuyetah = {
-    define_pop = { type = soldiers size = 0.018 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = owb_ghoul_workers size = 0.021 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.115 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.184 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.248 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.018
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.021
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.115
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.184
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.248
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   tulita = {
-    define_pop = { type = owb_ghoul_workers size = 0.007 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = soldiers size = 0.020 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.125 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.198 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.267 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.007
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = soldiers
+		size = 0.02
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.125
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.198
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.267
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   blackwater = {
-    define_pop = { type = owb_ghoul_workers size = 0.018 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.123 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.195 culture = sahtu_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.264 culture = sahtu_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.018
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.123
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.195
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.264
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   qurliqtuq = {
-    define_pop = { type = soldiers size = 0.007 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.011 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = tribesmen size = 0.053 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = laborers size = 0.069 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = peasants size = 0.072 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = owb_robot_workers size = 0.003 culture = inuinnait_culture religion = inuit_religion }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.007
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.011
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.053
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.069
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.072
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.003
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   kogluktok = {
-    define_pop = { type = soldiers size = 0.012 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.012 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = laborers size = 0.082 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = tribesmen size = 0.130 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = peasants size = 0.175 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = owb_robot_workers size = 0.003 culture = inuinnait_culture religion = inuit_religion }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.012
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.012
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.082
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.13
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.175
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_robot_workers
+		size = 0.003
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   kamut = {
-    define_pop = { type = owb_ghoul_workers size = 0.020 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = laborers size = 0.092 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = tribesmen size = 0.146 culture = inuinnait_culture religion = inuit_religion }
-    define_pop = { type = peasants size = 0.197 culture = inuinnait_culture religion = inuit_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.02
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.092
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.146
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.197
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   mackenzie = {
-    define_pop = { type = owb_ghoul_workers size = 0.022 culture = gwichin_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.139 culture = gwichin_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.221 culture = gwichin_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.299 culture = gwichin_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.022
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.139
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.221
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.299
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   tsiigehtchik = {
-    define_pop = { type = owb_ghoul_workers size = 0.021 culture = gwichin_culture religion = dene_shamanism }
-    define_pop = { type = laborers size = 0.142 culture = gwichin_culture religion = dene_shamanism }
-    define_pop = { type = tribesmen size = 0.227 culture = gwichin_culture religion = dene_shamanism }
-    define_pop = { type = peasants size = 0.306 culture = gwichin_culture religion = dene_shamanism }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.021
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.142
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.227
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.306
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   aklaviq = {
-    define_pop = { type = soldiers size = 0.013 culture = inuviluq_culture religion = inuit_religion }
-    define_pop = { type = owb_ghoul_workers size = 0.016 culture = inuviluq_culture religion = inuit_religion }
-    define_pop = { type = laborers size = 0.110 culture = inuviluq_culture religion = inuit_religion }
-    define_pop = { type = tribesmen size = 0.176 culture = inuviluq_culture religion = inuit_religion }
-    define_pop = { type = peasants size = 0.237 culture = inuviluq_culture religion = inuit_religion }
-  }
+	define_pop = {
+		type = soldiers
+		size = 0.013
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.016
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.11
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.176
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.237
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   inuviq = {
-    define_pop = { type = owb_ghoul_workers size = 0.016 culture = inuviluq_culture religion = inuit_religion }
-    define_pop = { type = laborers size = 0.138 culture = inuviluq_culture religion = inuit_religion }
-    define_pop = { type = tribesmen size = 0.220 culture = inuviluq_culture religion = inuit_religion }
-    define_pop = { type = peasants size = 0.363 culture = inuviluq_culture religion = inuit_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.016
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.138
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.22
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.363
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   tuktoyukiuq = {
-    define_pop = { type = owb_ghoul_workers size = 0.008 culture = inuviluq_culture religion = inuit_religion }
-    define_pop = { type = laborers size = 0.100 culture = inuviluq_culture religion = inuit_religion }
-    define_pop = { type = tribesmen size = 0.158 culture = inuviluq_culture religion = inuit_religion }
-    define_pop = { type = peasants size = 0.236 culture = inuviluq_culture religion = inuit_religion }
-  }
+	define_pop = {
+		type = owb_ghoul_workers
+		size = 0.008
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = laborers
+		size = 0.1
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = tribesmen
+		size = 0.158
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+	define_pop = {
+		type = peasants
+		size = 0.236
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+	}
+}
   nuurvik = {
     define_pop = { type = owb_ghoul_sailors size = 0.003 culture = inupiaq_culture religion = inuit_religion }
     define_pop = { type = burghers size = 0.029 culture = inupiaq_culture religion = inuit_religion }

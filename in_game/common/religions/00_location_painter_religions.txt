@@ -11,3 +11,14 @@ OWB_Master = {
 	opinions = {
 	}
 }
+
+OWB_Maoism = {
+	group = Communist_group
+	language = classical_chinese_language
+	color = rgb { 213 52 84 }
+	definition_modifier = {
+	}
+	tags = { japanese_gfx }
+	opinions = {
+	}
+}
