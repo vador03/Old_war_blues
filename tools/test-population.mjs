@@ -9,8 +9,22 @@ const game = process.argv[2] || 'D:/SteamLibrary/steamapps/common/Europa Univers
 const read = (root, name) => fs.readFileSync(path.join(root, name), 'utf8').replace(/\r\n/g, '\n');
 const clean = str => str.replace(/^\uFEFF/gm, '').replace(/#.*/g, '');
 const bookmark = clean(read(mod, 'main_menu/common/bookmarks/00_bookmarks.txt'));
+assert.match(bookmark, /^\s*bookmark_1337\s*=\s*\{/);
 assert.match(bookmark, /\bstart_date\s*=\s*2265\.1\.1\b/);
 assert.match(bookmark, /\bsetup_folder\s*=\s*"setup\/2265"/);
+
+// EU5 crée les cultures avant de lire les populations, même sans pays jouable.
+const customCulture = clean(read(mod, 'in_game/common/cultures/00_location_painter_cultures.txt'));
+const customReligion = clean(read(mod, 'in_game/common/religions/00_location_painter_religions.txt'));
+assert.match(customCulture, /\bEnclave_culture\s*=\s*\{\s*culture_groups\s*=\s*\{\s*USA_group\s*\}/);
+assert.match(customCulture, /\btags\s*=\s*\{[^}]*\benglish_gfx\b/);
+assert.match(clean(read(mod, 'in_game/common/culture_groups/owb_groups.txt')), /\bUSA_group\s*=\s*\{/);
+assert.match(customReligion, /\bgroup\s*=\s*Supermutant_group\b/);
+assert.match(clean(read(mod, 'in_game/common/religion_groups/owb_groups.txt')), /\bSupermutant_group\s*=\s*\{/);
+assert.match(clean(read(game, 'in_game/common/languages/00_great_britain.txt')), /\benglish_dialect\s*=\s*\{/);
+for (const def of [customCulture, customReligion]) assert.match(def, /\blanguage\s*=\s*english_dialect\b/);
+const enclave = new Set('hilo ka_u kaua_i kohala kona lahaina maui moloka_i o_ahu tabuaeran'.split(' '));
+const cathedral = new Set('ineseno tepotahal tachi koyeti yawdanshi tulumni hometwoli'.split(' '));
 
 function csv(name) {
   const text = read(mod, 'tools/population-2265/' + name + '.csv');
@@ -73,7 +87,11 @@ const packed = s => Object.fromEntries(s.split(' | ').map(part => {
   return [k, Number(v)];
 }));
 const seen = new Set(), groups = new Map();
-const lines = read(mod, 'main_menu/setup/2265/06_pops.txt').trimEnd().split('\n');
+// Location Painter écrit les blocs sur plusieurs lignes et omet les zéros finaux.
+const lines = read(mod, 'main_menu/setup/2265/06_pops.txt').trimEnd()
+  .replace(/^\tdefine_pop = \{\n([^{}]+)\t\}$/gm, (_, body) =>
+    '    define_pop = { ' + body.trim().replace(/\s+/g,' ').replace(/size = (\d+\.)(\d{1,2})\b/, (_,n,f)=>'size = '+n+f.padEnd(3,'0')) + ' }')
+  .split('\n');
 assert(lines[0].startsWith('# Old War Blues | Population 2265'));
 assert.equal(lines[1], 'locations = {');
 assert.equal(lines.pop(), '}');
@@ -87,11 +105,20 @@ for (let i = 2; i < lines.length; i++) {
   const types = {}, pairs = {}, unique = new Set();
   const races = {humans: 0, ghouls: 0, super_mutants: 0, robots: 0};
   let n = 0;
-  while (lines[++i] !== '  }') {
+  while (lines[++i] !== '  }' && !((enclave.has(id) || cathedral.has(id)) && lines[i] === '}')) {
     const pop = /^    define_pop = \{ type = (\w+) size = (\d+)\.(\d{3}) culture = (\S+) religion = (\S+) \}$/.exec(lines[i]);
     assert(pop, id + ' ligne ' + (i + 1));
     const [, job, thousands, units, culture, religion] = pop;
-    const size = +thousands * 1000 + +units, pair = culture + '/' + religion;
+    // Les CSV de référence conservent les cultures d'origine. Pour les dix îles,
+    // contrôler explicitement la nouvelle culture et comparer les mêmes effectifs.
+    let referenceCulture = culture;
+    if (enclave.has(id)) {
+      assert.equal(culture, 'Enclave_culture', id);
+      referenceCulture = id === 'tabuaeran' ? 'enana_culture' : 'kanaka_maoli_culture';
+    }
+    if (cathedral.has(id)) assert.equal(religion, 'OWB_Master', id);
+    const size = +thousands * 1000 + +units;
+    const pair = referenceCulture + '/' + (cathedral.has(id) ? 'pomo_shamanism' : religion);
     assert(size > 0 && jobs.includes(job) && ref.pairs.has(pair), lines[i]);
     assert(!unique.has(job + pair), id);
     unique.add(job + pair);

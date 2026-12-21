@@ -98,7 +98,7 @@ const screen=`        size = { 100% 100% }
                 using = text_single_template
                 size = { 100% 22 }
                 align = center|nobaseline
-                font = ConsoleFont
+                font = StandardGameFont
                 fontsize = 14
                 fontcolor = { 0.78 0.96 0.66 1 }
                 text = "[GetLoadingScreenStatusText]"
@@ -239,7 +239,7 @@ frontend=replace(frontend,'template FrontEndGameTitle {',`    widget = {
             position = { 0 23 }
             size = { 100% 20 }
             using = text_single_template
-            font = ConsoleFont
+            font = StandardGameFont
             fontsize = 14
             fontcolor = { 0.66 0.84 0.49 1 }
             align = center|nobaseline

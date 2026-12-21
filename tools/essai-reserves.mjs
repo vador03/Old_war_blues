@@ -124,11 +124,11 @@ building_manager = {
 }`);
 // Le générateur automatique d'EU5 demande cette clé technique au démarrage.
 // Dans la copie d'essai elle pointe toujours sur la date et les données de 2265.
-const bookmarkKey = process.argv.includes('--startup')?'bookmark_1337':'bookmark_2265';
+const bookmarkKey = 'bookmark_1337';
 const bookmarkPath='main_menu/common/bookmarks/00_bookmarks.txt';
 const bookmark=fs.readFileSync(path.join(source,bookmarkPath),'utf8');
 if (!/start_date\s*=\s*2265\.1\.1\b/.test(bookmark)||!bookmark.includes('"setup/2265"'))throw Error('Départ de test incorrect.');
-put(bookmarkPath,bookmark.replace('bookmark_2265',bookmarkKey));
+put(bookmarkPath,bookmark);
 put('main_menu/common/scenarios/00_scenarios.txt',`QAW_scenario = {
     country = QAW
     player_playstyle = MILITARY

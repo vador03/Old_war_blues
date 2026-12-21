@@ -1,0 +1,5 @@
+﻿USA_group = {
+	country_modifier = {}
+	character_modifier = {}
+	location_modifier = {}
+}

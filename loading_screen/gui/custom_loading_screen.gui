@@ -782,7 +782,7 @@ types LoadingScreenTypes
                 using = text_single_template
                 size = { 100% 22 }
                 align = center|nobaseline
-                font = ConsoleFont
+                font = StandardGameFont
                 fontsize = 14
                 fontcolor = { 0.78 0.96 0.66 1 }
                 text = "[GetLoadingScreenStatusText]"

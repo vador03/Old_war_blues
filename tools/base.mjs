@@ -133,7 +133,7 @@ for (const [key, file] of sources) {
 const start = 2265, end = start + 499;
 const dates = 'start_date = ' + start + '.1.1\n\tend_date = ' + end + '.12.31';
 masks.set('main_menu/common/bookmarks/00_bookmarks.txt',
-  'bookmark_2265 = {\n\t' + dates + '\n\tsetup_folder = "setup/2265"\n}\n');
+  'bookmark_1337 = {\n\t' + dates + '\n\tsetup_folder = "setup/2265"\n}\n');
 masks.set('loading_screen/common/defines/zz_owb_dates.txt',
   'NGame = {\n\tSTART_DATE = "' + start + '.1.1"\n\tEND_DATE = "' + end + '.12.31"\n}\n');
 // Un seul départ. Le répertoire propre évite toute injection politique des DLC dans 1337.
@@ -484,6 +484,25 @@ for (const key of sources.keys()) {
     if (!ids.has(canonical(m[1]))) throw Error('Appel non résolu : ' + key + ' ' + m[1]);
   }
 }
+// Location Painter exporte les factions dans le dossier 1337. Ce fichier n'est
+// pas le départ actif. N'y accepter que des tags propres au mod, jamais un
+// pays historique ni une inclusion au niveau de la liste des pays.
+function painterExport(key, text) {
+  if (key !== 'main_menu/setup/1337/10_countries.txt') return false;
+  const file = path.join(mod, 'in_game/setup/countries/00_location_painter_countries.txt');
+  if (!fs.existsSync(file)) return false;
+  const declared = definitions(read(file));
+  const [age, outer, ...extra] = statements(clean(text));
+  if (extra.length || age?.key !== 'current_age' || age.val !== 'age_1_traditions' ||
+      outer?.key !== 'countries' || outer.val.length !== 1 || outer.val[0].key !== 'countries') return false;
+  const entries = outer.val[0].val;
+  if (!Array.isArray(entries) || !entries.length || new Set(entries.map(e=>e.key)).size !== entries.length) return false;
+  for (const {key:tag, op, val} of entries) {
+    if (!declared.has(tag) || !/^[A-Z0-9]{3}$/.test(tag) || op !== '=' || !Array.isArray(val)) return false;
+    if (new RegExp('^\\s*'+tag+'\\s*=\\s*\\{','m').test(clean(source(key)))) return false;
+  }
+  return true;
+}
 let created = 0, problems = 0;
 for (const [key, body] of masks) {
   const dest = path.join(mod, key);
@@ -494,7 +513,12 @@ for (const [key, body] of masks) {
     fs.writeFileSync(dest, expected, {flag: 'wx'});
     created++;
   }
-  if (!fs.existsSync(dest) || fs.readFileSync(dest, 'utf8').replace(/\r\n/g, '\n') !== expected) {
+  const actual = fs.existsSync(dest) ? fs.readFileSync(dest, 'utf8').replace(/\r\n/g, '\n') : null;
+  if (actual !== expected && actual && painterExport(key, actual)) {
+    console.log('Export Location Painter hors du scénario actif vérifié', key);
+    continue;
+  }
+  if (actual !== expected) {
     console.error(fs.existsSync(dest) ? 'Modifié, conservé' : 'Absent', key);
     problems++;
   }

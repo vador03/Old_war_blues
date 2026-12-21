@@ -1,0 +1,4 @@
+﻿Supermutant_group = {
+	color = rgb { 52 213 84 }
+	convert_slaves_at_start = no
+}
