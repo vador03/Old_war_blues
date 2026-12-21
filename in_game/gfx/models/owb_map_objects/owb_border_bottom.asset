@@ -1,0 +1,37 @@
+﻿pdxmesh = {
+	name = "owb_border_bottom_mesh"
+	file = "owb_border_bottom.mesh"
+
+	meshsettings = {
+		name = "Cube.002"
+		index = 0
+		texture_diffuse = "bottom_diffuse.dds"
+		texture_normal = "bottom_normal.dds"
+		texture_specular = "bottom_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+	meshsettings = {
+		name = "Cube.002"
+		index = 1
+		texture_diffuse = "psycho_d.dds"
+		texture_normal = "psycho_n.dds"
+		texture_specular = "psycho_s.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+	meshsettings = {
+		name = "Cube.002"
+		index = 2
+		texture_diffuse = "nuka_bottle_d.dds"
+		texture_normal = "nuka_bottle_n.dds"
+		texture_specular = "nuka_bottle_s.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_border_bottom_entity"
+	pdxmesh = "owb_border_bottom_mesh"
+}

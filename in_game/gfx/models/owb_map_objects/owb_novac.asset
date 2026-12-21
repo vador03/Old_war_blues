@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_novac_mesh"
+	file = "owb_novac.mesh"
+
+	meshsettings = {
+		name = "Cube.001"
+		index = 0
+		texture_diffuse = "novac.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_novac_entity"
+	pdxmesh = "owb_novac_mesh"
+}

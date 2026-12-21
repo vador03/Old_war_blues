@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_helios_1_mesh"
+	file = "owb_helios_1.mesh"
+
+	meshsettings = {
+		name = "HeliosOne-Runkel"
+		index = 0
+		texture_diffuse = "helios_1_d.dds"
+		texture_normal = "helios_1_n.dds"
+		texture_specular = "helios_1_s.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_helios_1_entity"
+	pdxmesh = "owb_helios_1_mesh"
+}

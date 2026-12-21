@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_dome_mesh"
+	file = "owb_dome.mesh"
+
+	meshsettings = {
+		name = "Sphere"
+		index = 0
+		texture_diffuse = "dome.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_dome_entity"
+	pdxmesh = "owb_dome_mesh"
+}

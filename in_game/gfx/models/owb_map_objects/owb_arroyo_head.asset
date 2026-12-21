@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_arroyo_head_mesh"
+	file = "owb_arroyo_head.mesh"
+
+	meshsettings = {
+		name = "ID8.002"
+		index = 0
+		texture_diffuse = "arroyo_head.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_arroyo_head_entity"
+	pdxmesh = "owb_arroyo_head_mesh"
+}

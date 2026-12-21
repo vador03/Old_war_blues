@@ -1,0 +1,12 @@
+# EU5 Location Painter objects v1
+# placement {"x":2118.5,"z":5501.5,"key":"awaswas","mesh":"owb_golden_gate_mesh","angle":0,"scale":1,"height":0.7}
+object={
+ name="lp_0"
+ clamp_to_water_level=no
+ render_under_water=no
+ generated_content=no
+ layer="cities_layer"
+ pdxmesh="owb_golden_gate_mesh"
+ count=1
+ transform="2118.500000 0.700000 5501.500000 0.000000 0.000000 0.000000 1.000000 1.000000 1.000000 1.000000"
+}

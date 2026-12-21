@@ -1,0 +1,56 @@
+# EU5 Location Painter objects v1
+# placement {"x":2118.5,"z":5501.5,"key":"awaswas","mesh":"owb_golden_gate_mesh","angle":0,"scale":1,"height":0.7}
+object={
+ name="lp_0"
+ clamp_to_water_level=no
+ render_under_water=no
+ generated_content=no
+ layer="cities_layer"
+ pdxmesh="owb_golden_gate_mesh"
+ count=1
+ transform="2118.500000 0.700000 5501.500000 0.000000 0.000000 0.000000 1.000000 1.000000 1.000000 1.000000"
+}
+# placement {"x":2471.5,"z":5387.5,"key":"moapa","mesh":"owb_hoover_dam_mesh","angle":0,"scale":1,"height":0.7}
+object={
+ name="lp_1"
+ clamp_to_water_level=no
+ render_under_water=no
+ generated_content=no
+ layer="cities_layer"
+ pdxmesh="owb_hoover_dam_mesh"
+ count=1
+ transform="2471.500000 0.700000 5387.500000 0.000000 0.000000 0.000000 1.000000 1.000000 1.000000 1.000000"
+}
+# placement {"x":2443.5,"z":5385.5,"key":"moapa","mesh":"owb_lucky_38_mesh","angle":0,"scale":1,"height":1}
+object={
+ name="lp_2"
+ clamp_to_water_level=no
+ render_under_water=no
+ generated_content=no
+ layer="cities_layer"
+ pdxmesh="owb_lucky_38_mesh"
+ count=1
+ transform="2443.500000 1.000000 5385.500000 0.000000 0.000000 0.000000 1.000000 1.000000 1.000000 1.000000"
+}
+# placement {"x":2239.5,"z":5367.5,"key":"tulumni","mesh":"owb_lost_hills_bunker_mesh","angle":0,"scale":1,"height":1}
+object={
+ name="lp_3"
+ clamp_to_water_level=no
+ render_under_water=no
+ generated_content=no
+ layer="cities_layer"
+ pdxmesh="owb_lost_hills_bunker_mesh"
+ count=1
+ transform="2239.500000 1.000000 5367.500000 0.000000 0.000000 0.000000 1.000000 1.000000 1.000000 1.000000"
+}
+# placement {"x":2268.5,"z":5447.5,"key":"gashowu","mesh":"owb_shady_mesh","angle":0,"scale":1,"height":1}
+object={
+ name="lp_4"
+ clamp_to_water_level=no
+ render_under_water=no
+ generated_content=no
+ layer="cities_layer"
+ pdxmesh="owb_shady_mesh"
+ count=1
+ transform="2268.500000 1.000000 5447.500000 0.000000 0.000000 0.000000 1.000000 1.000000 1.000000 1.000000"
+}

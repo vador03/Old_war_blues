@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Old War Blues · Objets de carte</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141a19;color:#ede8d3;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1180px;margin:auto;padding:3vh 3vw}header,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #49564a;padding-bottom:15px;justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:clamp(22px,3vw,34px);font-weight:550;letter-spacing:-.03em}
+h2{font-size:24px}code,.tag,output{font:14px Consolas,monospace;color:#9be5ae}.tag{letter-spacing:.13em;text-transform:uppercase}
+section{display:grid;grid-template-columns:265px 1fr;gap:22px;margin-top:22px}
+aside,article{min-width:0}aside{display:flex;flex-direction:column;gap:10px}
+nav{height:67vh;overflow:auto;scrollbar-color:#506958 #171d19}
+input,button{background:#1b2522;color:inherit;font:inherit;border:1px solid #4d6457;padding:8px 11px;border-radius:4px;min-width:0}
+input{width:100%}button{cursor:pointer}button:hover,button:focus{border-color:#a1e8b3}
+nav button{display:block;width:100%;border:0;text-align:left;background:none}
+nav button:hover{background:#253831}nav button[aria-current=true],.copy{color:#141d16;background:#a5e5ae;font-weight:600}
+canvas{display:block;width:100%;height:clamp(290px,44vh,540px);cursor:grab;touch-action:none;background:radial-gradient(ellipse,#34423d,#1b2422 78%);margin:14px 0 8px;border:1px solid #41544a;border-radius:5px}
+canvas:active{cursor:grabbing}.hint,label,small{color:#bdd0c2;font-size:13px}.line{justify-content:space-between}
+details{margin-top:16px;border-top:1px solid #46554c;padding:12px 0}summary{cursor:pointer;color:#f4cd86;font-weight:600}
+details p{margin:8px 0}form{display:flex;flex-wrap:wrap;gap:9px;align-items:end}label{flex:1;min-width:80px}
+#cmd{font:13px Consolas,monospace;margin:10px 0}a{color:#a5e5ae}
+@media(max-width:730px){section{grid-template-columns:1fr}nav{height:140px}canvas{height:320px}}
+</style>
+<main>
+<header><div><div class="tag">Old War Blues &nbsp; / &nbsp; EU5</div><h1>Objets de carte</h1></div><a href="OBJETS_CARTE.md">Guide de placement</a></header>
+<section>
+<aside>
+<input type="search" id="search" placeholder="Chercher un lieu, un abri…" aria-label="Filtrer les objets">
+<small id="count"></small><nav id="list" aria-label="Objets"></nav>
+</aside>
+<article>
+<div class="row line"><div><h2 id="title"></h2><code id="ident"></code></div><button id="copy" class="copy">Copier l’identifiant</button></div>
+<canvas id="view" aria-label="Aperçu du modèle. Glisser pour tourner." tabindex="0"></canvas>
+<div class="row line"><div class="hint">Glisser pour tourner · Molette pour zoomer · Double-clic pour réinitialiser</div><output id="dims"></output></div>
+<div class="hint">Couleurs indicatives, sans éclairage du jeu. Dimensions X × Y × Z.</div>
+<details open><summary>Placer avec l’éditeur EU5</summary><p>Dans les objets de carte, cherche <code>owb_</code> ou colle l’identifiant. Sélectionne le modèle, pose-le puis ajuste sa hauteur et son orientation. Enregistre dans le mod.</p></details>
+<details><summary>Préparer une commande de placement hors jeu</summary>
+<p>Renseigne les coordonnées du monde EU5. Exécute la commande dans PowerShell depuis le dossier Old_war_blues, jeu fermé. Chaque exécution ajoute une instance.</p>
+<form id="coords">
+<label>X<input name="X" required type="number" step="any" min="0"></label>
+<label>Z<input name="Z" required type="number" step="any" min="0"></label>
+<label>Hauteur Y<input name="Y" required type="number" step="any" value="0"></label>
+<label>Angle °<input name="Angle" required type="number" step="any" value="0"></label>
+<label>Échelle<input name="Scale" required type="number" step="any" min="0.001" value="1"></label>
+<button class="copy">Copier la commande</button></form>
+<input id="cmd" readonly aria-label="Commande PowerShell"><output id="status"></output>
+</details>
+</article></section></main>
+<script>
+const data=/*DATA*/{};
+const $=id=>document.getElementById(id);
+const names={
+alamo:"Fort Alamo",arroyo_head:"Tête d’Arroyo",bighorn:"Bighorn",black_mountain:"Black Mountain",border_logo:"Logo OWB",border_top:"Bordure haute",border_bottom:"Bordure basse",brahmin:"Brahmine",chichen_itza:"Chichén Itzá",cross:"Croix",dallas:"Dallas",devils_tower:"Devils Tower",golden_gate:"Pont du Golden Gate",halberd:"Halberd",helios_1:"HELIOS One",hoover_dam:"Barrage Hoover",lost_hills_bunker:"Bunker de Lost Hills",lucky_38:"Lucky 38",cathedral_crater:"Cratère de la Cathédrale",circus:"Cirque",dark_pyramid:"Pyramide noire",dome:"Dôme",junktown:"Junktown",plague_wall:"Mur de la peste",wendover:"Wendover",needle:"Space Needle",novac:"Novac",nuclear_crater:"Cratère nucléaire",reno:"Reno",rushmore:"Mont Rushmore",shady:"Shady Sands",the_glow:"Le Rayon · The Glow",vault_city:"Cité de l’Abri",vault_council:"Conseil de l’Abri"};
+function label(id){
+ const short=id.slice(4);
+ return names[short]||short.replace('vault_generic_', 'Abri ').replace('mexico_house_', 'Maison mexicaine ').replace('city_', 'Bâtiment urbain ');
+}
+const ids=Object.keys(data).sort((a,b)=>label(a).localeCompare(label(b),'fr'));
+const view=$('view'), ctx=view.getContext('2d');
+let selected,vertices,faces,yaw,pitch,zoom;
+function select(id){
+ selected=id;
+ $('ident').textContent=id;$('title').textContent=label(id);$('copy').textContent='Copier l’identifiant';
+ $('dims').textContent=data[id][0].join(' × ');
+ const bytes=Uint8Array.from(atob(data[id][1]),c=>c.charCodeAt(0)), v=new DataView(bytes.buffer);
+ const n=v.getUint32(0,true);
+ vertices=Array.from({length:n},(_,i)=>[4,6,8].map(k=>v.getInt16(k+6*i,true)/60000));
+ faces=[];
+ for(let j=4+6*n;j<v.byteLength;j+=9)
+   faces.push([v.getUint16(j,true),v.getUint16(j+2,true),v.getUint16(j+4,true),...bytes.slice(j+6,j+9)]);
+ for(const b of $('list').children)b.setAttribute('aria-current',b.dataset.id===id);
+ reset();command();
+}
+function reset(){yaw=-.55;pitch=.39;zoom=1;draw()}
+function draw(){
+ if(!vertices)return;
+ const d=Math.min(2,window.devicePixelRatio||1),w=view.width=Math.round(view.clientWidth*d),h=view.height=Math.round(view.clientHeight*d);
+ const co=Math.cos(yaw),si=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch),scale=Math.min(w,h)*.79*zoom;
+ const pts=vertices.map(([x,y,z])=>{
+  const a=x*co+z*si,b=z*co-x*si;
+  return [w/2+scale*a,h/2-scale*(y*cp-b*sp),y*sp+b*cp];
+ });
+ const depth=f=>pts[f[0]][2]+pts[f[1]][2]+pts[f[2]][2];
+ faces.sort((a,b)=>depth(a)-depth(b));
+ ctx.lineWidth=.55*d;
+ for(const [a,b,c,r,g,blue] of faces){
+  const [x,y,z]=pts[a],[u,v,t]=pts[b],[m,n,p]=pts[c];
+  const area=(u-x)*(n-y)-(v-y)*(m-x);
+  if(Math.abs(area)<.01)continue;
+  const nx=scale*((v-y)*(p-z)-(t-z)*(n-y)),ny=scale*((t-z)*(m-x)-(u-x)*(p-z));
+  const light=.72+.58*Math.abs((-.40*nx-.64*ny+.65*area)/Math.hypot(nx,ny,area));
+  ctx.fillStyle=ctx.strokeStyle='rgb('+[r,g,blue].map(k=>Math.min(255,Math.round((k+9)*light))).join(',')+')';
+  ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(u,v);ctx.lineTo(m,n);ctx.closePath();ctx.fill();ctx.stroke();
+ }
+}
+
+let frame=0;
+function refresh(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
+view.onpointerdown=e=>view.setPointerCapture(e.pointerId);
+view.onpointermove=e=>{if(view.hasPointerCapture(e.pointerId)){yaw+=e.movementX*.01;pitch=Math.max(-1.57,Math.min(1.57,pitch+e.movementY*.01));refresh()}};
+view.onwheel=e=>{e.preventDefault();zoom=Math.max(.35,Math.min(6,zoom*Math.exp(-e.deltaY*.001)));refresh()};
+view.ondblclick=reset;window.onresize=refresh;
+const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/_/g,' ');
+function filter(){
+ const q=normalize($('search').value.trim());
+ const items=ids.filter(id=>normalize(label(id)+' '+id).includes(q));
+ $('count').textContent=items.length+' / '+ids.length+' objets';
+ $('list').replaceChildren();
+ for(const id of items){
+  const b=document.createElement('button');b.textContent=label(id);b.dataset.id=id;b.title=id;
+  b.setAttribute('aria-current',selected===id);b.onclick=()=>select(id);$('list').append(b);
+ }
+ if(items.length&&!items.includes(selected))select(items[0]);
+}
+function command(){
+ $('status').textContent='';
+ $('cmd').value=$('coords').checkValidity()?'powershell.exe -NoProfile -File ".\\tools\\placer-objet.ps1" -Id '+selected+
+ Array.from(new FormData($('coords')),([k,v])=>' -'+k+' '+Number(v)).join(''):'';
+}
+async function copy(text,node){
+ try{await navigator.clipboard.writeText(text);node.textContent='Copié'}
+ catch{window.prompt('Copie avec Ctrl+C',text)}
+}
+$('search').oninput=filter;
+$('copy').onclick=()=>copy(selected,$('copy'));
+$('coords').oninput=command;
+$('coords').onsubmit=e=>{e.preventDefault();command();if($('cmd').value)copy($('cmd').value,$('status'))};
+if(ids.length){select('owb_hoover_dam');filter();$('list').querySelector('[aria-current=true]').scrollIntoView({block:'nearest'})}
+</script>
+</html>

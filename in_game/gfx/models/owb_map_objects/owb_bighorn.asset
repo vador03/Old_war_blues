@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_bighorn_mesh"
+	file = "owb_bighorn.mesh"
+
+	meshsettings = {
+		name = "Plane.011"
+		index = 0
+		texture_diffuse = "bighorn.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_bighorn_entity"
+	pdxmesh = "owb_bighorn_mesh"
+}

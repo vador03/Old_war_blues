@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_cross_mesh"
+	file = "owb_cross.mesh"
+
+	meshsettings = {
+		name = "Plane.012"
+		index = 0
+		texture_diffuse = "cross.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_cross_entity"
+	pdxmesh = "owb_cross_mesh"
+}

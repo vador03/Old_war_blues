@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_city_3_mesh"
+	file = "owb_city_3.mesh"
+
+	meshsettings = {
+		name = "ID8.003"
+		index = 0
+		texture_diffuse = "city_3_d.dds"
+		texture_normal = "city_3_n.dds"
+		texture_specular = "city_3_s.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_city_3_entity"
+	pdxmesh = "owb_city_3_mesh"
+}

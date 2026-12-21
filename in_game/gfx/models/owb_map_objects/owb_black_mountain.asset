@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_black_mountain_mesh"
+	file = "owb_black_mountain.mesh"
+
+	meshsettings = {
+		name = "ID8"
+		index = 0
+		texture_diffuse = "black_mountain_diffuse.dds"
+		texture_normal = "black_mountain_normal.dds"
+		texture_specular = "black_mountain_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_black_mountain_entity"
+	pdxmesh = "owb_black_mountain_mesh"
+}

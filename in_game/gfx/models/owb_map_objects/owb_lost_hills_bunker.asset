@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_lost_hills_bunker_mesh"
+	file = "owb_lost_hills_bunker.mesh"
+
+	meshsettings = {
+		name = "ID8"
+		index = 0
+		texture_diffuse = "lost_hills_bunker_diffuse.dds"
+		texture_normal = "lost_hills_bunker_normal.dds"
+		texture_specular = "lost_hills_bunker_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_lost_hills_bunker_entity"
+	pdxmesh = "owb_lost_hills_bunker_mesh"
+}

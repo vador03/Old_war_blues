@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_halberd_mesh"
+	file = "owb_halberd.mesh"
+
+	meshsettings = {
+		name = "Cube.001"
+		index = 0
+		texture_diffuse = "halberd.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_halberd_entity"
+	pdxmesh = "owb_halberd_mesh"
+}

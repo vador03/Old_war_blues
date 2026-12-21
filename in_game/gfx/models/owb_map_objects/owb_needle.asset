@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_needle_mesh"
+	file = "owb_needle.mesh"
+
+	meshsettings = {
+		name = "Plane.001"
+		index = 0
+		texture_diffuse = "needle.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_needle_entity"
+	pdxmesh = "owb_needle_mesh"
+}

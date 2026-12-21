@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_golden_gate_mesh"
+	file = "owb_golden_gate.mesh"
+
+	meshsettings = {
+		name = "Plane.006"
+		index = 0
+		texture_diffuse = "goldengate.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_golden_gate_entity"
+	pdxmesh = "owb_golden_gate_mesh"
+}

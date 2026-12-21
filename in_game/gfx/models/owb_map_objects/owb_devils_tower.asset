@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_devils_tower_mesh"
+	file = "owb_devils_tower.mesh"
+
+	meshsettings = {
+		name = "mesh1-geometry"
+		index = 0
+		texture_diffuse = "deviltower.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_devils_tower_entity"
+	pdxmesh = "owb_devils_tower_mesh"
+}

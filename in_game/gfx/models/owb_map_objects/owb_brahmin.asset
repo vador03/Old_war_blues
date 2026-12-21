@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_brahmin_mesh"
+	file = "owb_brahmin.mesh"
+
+	meshsettings = {
+		name = "Cube.004"
+		index = 0
+		texture_diffuse = "brahmin_dif.dds"
+		texture_normal = "brahmin_norm.dds"
+		texture_specular = "brahmin_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_brahmin_entity"
+	pdxmesh = "owb_brahmin_mesh"
+}

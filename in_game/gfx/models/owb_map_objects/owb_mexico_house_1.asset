@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_mexico_house_1_mesh"
+	file = "owb_mexico_house_1.mesh"
+
+	meshsettings = {
+		name = "ID8.002"
+		index = 0
+		texture_diffuse = "mexico_house_1_d.dds"
+		texture_normal = "mexico_house_1_n.dds"
+		texture_specular = "mexico_house_1_s.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_mexico_house_1_entity"
+	pdxmesh = "owb_mexico_house_1_mesh"
+}

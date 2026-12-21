@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_dallas_mesh"
+	file = "owb_dallas.mesh"
+
+	meshsettings = {
+		name = "Circle"
+		index = 0
+		texture_diffuse = "dallas.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_dallas_entity"
+	pdxmesh = "owb_dallas_mesh"
+}

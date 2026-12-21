@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_chichen_itza_mesh"
+	file = "owb_chichen_itza.mesh"
+
+	meshsettings = {
+		name = "ID8"
+		index = 0
+		texture_diffuse = "itza_d.dds"
+		texture_normal = "itza_n.dds"
+		texture_specular = "itza_s.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_chichen_itza_entity"
+	pdxmesh = "owb_chichen_itza_mesh"
+}

@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_vault_generic_3_mesh"
+	file = "owb_vault_generic_3.mesh"
+
+	meshsettings = {
+		name = "ID8"
+		index = 0
+		texture_diffuse = "vault_generic_3_diffuse.dds"
+		texture_normal = "vault_generic_3_normal.dds"
+		texture_specular = "vault_generic_3_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_vault_generic_3_entity"
+	pdxmesh = "owb_vault_generic_3_mesh"
+}

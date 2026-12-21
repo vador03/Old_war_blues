@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_reno_mesh"
+	file = "owb_reno.mesh"
+
+	meshsettings = {
+		name = "Plane"
+		index = 0
+		texture_diffuse = "reno.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_reno_entity"
+	pdxmesh = "owb_reno_mesh"
+}

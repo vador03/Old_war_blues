@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_nuclear_crater_mesh"
+	file = "owb_nuclear_crater.mesh"
+
+	meshsettings = {
+		name = "jorodoxShape"
+		index = 0
+		texture_diffuse = "nuclear_crater_diffuse.dds"
+		texture_normal = "nuclear_crater_normal.dds"
+		texture_specular = "nuclear_crater_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_nuclear_crater_entity"
+	pdxmesh = "owb_nuclear_crater_mesh"
+}

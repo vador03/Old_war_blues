@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_lucky_38_mesh"
+	file = "owb_lucky_38.mesh"
+
+	meshsettings = {
+		name = "ID8"
+		index = 0
+		texture_diffuse = "lucky38_d.dds"
+		texture_normal = "lucky38_n.dds"
+		texture_specular = "lucky38_s.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_lucky_38_entity"
+	pdxmesh = "owb_lucky_38_mesh"
+}

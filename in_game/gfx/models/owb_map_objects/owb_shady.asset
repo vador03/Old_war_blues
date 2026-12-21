@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_shady_mesh"
+	file = "owb_shady.mesh"
+
+	meshsettings = {
+		name = "Cube.002"
+		index = 0
+		texture_diffuse = "shady.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_shady_entity"
+	pdxmesh = "owb_shady_mesh"
+}

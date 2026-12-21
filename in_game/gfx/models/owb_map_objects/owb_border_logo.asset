@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_border_logo_mesh"
+	file = "owb_border_logo.mesh"
+
+	meshsettings = {
+		name = "CUText.000"
+		index = 0
+		texture_diffuse = "logo_d.dds"
+		texture_normal = "logo_n.dds"
+		texture_specular = "logo_s.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_border_logo_entity"
+	pdxmesh = "owb_border_logo_mesh"
+}

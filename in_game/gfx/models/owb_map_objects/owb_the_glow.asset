@@ -1,0 +1,19 @@
+﻿pdxmesh = {
+	name = "owb_the_glow_mesh"
+	file = "owb_the_glow.mesh"
+
+	meshsettings = {
+		name = "crater"
+		index = 0
+		texture_diffuse = "theglow.dds"
+		texture_normal = "no_normal.dds"
+		texture_specular = "no_spec.dds"
+		shader = "standard"
+		shader_file = "gfx/FX/pdxmesh.shader"
+	}
+}
+
+entity = {
+	name = "owb_the_glow_entity"
+	pdxmesh = "owb_the_glow_mesh"
+}

@@ -1,0 +1,450 @@
+﻿object={
+    name="owb_alamo"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_alamo_mesh"
+}
+object={
+    name="owb_arroyo_head"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_arroyo_head_mesh"
+}
+object={
+    name="owb_bighorn"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_bighorn_mesh"
+}
+object={
+    name="owb_black_mountain"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_black_mountain_mesh"
+}
+object={
+    name="owb_border_logo"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_border_logo_mesh"
+}
+object={
+    name="owb_border_bottom"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_border_bottom_mesh"
+}
+object={
+    name="owb_border_top"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_border_top_mesh"
+}
+object={
+    name="owb_brahmin"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_brahmin_mesh"
+}
+object={
+    name="owb_city_1"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="cities_layer"
+    pdxmesh="owb_city_1_mesh"
+}
+object={
+    name="owb_city_2"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="cities_layer"
+    pdxmesh="owb_city_2_mesh"
+}
+object={
+    name="owb_city_3"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="cities_layer"
+    pdxmesh="owb_city_3_mesh"
+}
+object={
+    name="owb_city_4"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="cities_layer"
+    pdxmesh="owb_city_4_mesh"
+}
+object={
+    name="owb_city_5"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="cities_layer"
+    pdxmesh="owb_city_5_mesh"
+}
+object={
+    name="owb_mexico_house_1"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="cities_layer"
+    pdxmesh="owb_mexico_house_1_mesh"
+}
+object={
+    name="owb_mexico_house_2"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="cities_layer"
+    pdxmesh="owb_mexico_house_2_mesh"
+}
+object={
+    name="owb_mexico_house_3"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="cities_layer"
+    pdxmesh="owb_mexico_house_3_mesh"
+}
+object={
+    name="owb_nuclear_crater"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_nuclear_crater_mesh"
+}
+object={
+    name="owb_cross"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_cross_mesh"
+}
+object={
+    name="owb_dallas"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_dallas_mesh"
+}
+object={
+    name="owb_hoover_dam"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_hoover_dam_mesh"
+}
+object={
+    name="owb_devils_tower"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_devils_tower_mesh"
+}
+object={
+    name="owb_golden_gate"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_golden_gate_mesh"
+}
+object={
+    name="owb_halberd"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_halberd_mesh"
+}
+object={
+    name="owb_helios_1"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_helios_1_mesh"
+}
+object={
+    name="owb_chichen_itza"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_chichen_itza_mesh"
+}
+object={
+    name="owb_lost_hills_bunker"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_lost_hills_bunker_mesh"
+}
+object={
+    name="owb_lucky_38"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_lucky_38_mesh"
+}
+object={
+    name="owb_cathedral_crater"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_cathedral_crater_mesh"
+}
+object={
+    name="owb_circus"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_circus_mesh"
+}
+object={
+    name="owb_dark_pyramid"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_dark_pyramid_mesh"
+}
+object={
+    name="owb_dome"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_dome_mesh"
+}
+object={
+    name="owb_junktown"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_junktown_mesh"
+}
+object={
+    name="owb_plague_wall"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_plague_wall_mesh"
+}
+object={
+    name="owb_wendover"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_wendover_mesh"
+}
+object={
+    name="owb_needle"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_needle_mesh"
+}
+object={
+    name="owb_novac"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_novac_mesh"
+}
+object={
+    name="owb_reno"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_reno_mesh"
+}
+object={
+    name="owb_rushmore"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_rushmore_mesh"
+}
+object={
+    name="owb_shady"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_shady_mesh"
+}
+object={
+    name="owb_the_glow"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_the_glow_mesh"
+}
+object={
+    name="owb_vault_city"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_vault_city_mesh"
+}
+object={
+    name="owb_vault_council"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_vault_council_mesh"
+}
+object={
+    name="owb_vault_generic_1"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_vault_generic_1_mesh"
+}
+object={
+    name="owb_vault_generic_2"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_vault_generic_2_mesh"
+}
+object={
+    name="owb_vault_generic_3"
+    clamp_to_water_level=no
+    render_under_water=no
+    generated_content=no
+    disable_transform_packing=no
+    disable_instance_clearing=no
+    layer="geographicalmonuments_layer"
+    pdxmesh="owb_vault_generic_3_mesh"
+}
