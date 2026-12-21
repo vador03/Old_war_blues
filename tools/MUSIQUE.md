@@ -4,6 +4,16 @@ Les 232 fichiers OGG fournis dans le dossier utilisateur sont intégrés aux ban
 
 Le lecteur propose les morceaux OWB. La lecture automatique dès le lancement utilise la même sélection, avec un tirage aléatoire et un historique évitant les répétitions immédiates. Les boutons de pause et de reprise ciblent le bus musical. La fin d’un morceau déclenche le suivant. Les anciens événements musicaux sont neutralisés, y compris les sélections culturelles et les morceaux des DLC installés. Les banques des bruitages, de l’interface et des ambiances sont préservées.
 
+La sélection manuelle appelle `MusicPlayer_TrackPicker_global` puis le segment du titre choisi. Le générateur inscrit un identifiant distinct par titre dans le bloc `hash` du WEM, les deux champs `cacheID` de la piste et les chemins `CachePath` des banques. Le contrôle vérifie cette correspondance pour les 232 titres.
+
+Les fichiers fournis contiennent trois paires identiques. Les six noms restent disponibles dans le lecteur.
+
+| Titre | Même enregistrement |
+|---|---|
+| Nevada is home | The country we left behind us |
+| The enclave forever | Dixieland |
+| Maintheme | Maintitle |
+
 Le DDS fourni remplace les cinq icônes de monnaie utilisées pour les ressources, textes, tris, affichages plats et traités. Les valeurs financières et le nom de la ressource ne changent pas.
 
 ## Fichiers

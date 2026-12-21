@@ -1,6 +1,7 @@
 """Import silencieux des médias utilisateur pour EU5 1.4.10, banque Wwise 172."""
 from pathlib import Path
 import sys, struct, json, re, subprocess, importlib.util, xml.etree.ElementTree as ET
+import hashlib, uuid
 
 MOD = Path(__file__).resolve().parents[1]
 GAME = Path('D:/SteamLibrary/steamapps/common/Europa Universalis V/game')
@@ -55,7 +56,7 @@ def event(ident, actions):
     assert len(actions)<128
     return record(4,ident,b'\0'*7+bytes([len(actions)])+b''.join(u32(a) for a in actions))
 
-def prepare_vorbis(wem, media_id):
+def prepare_vorbis(wem, media_id, key):
     """Normalise les métadonnées des WEM issus d'OggToWem, sans toucher aux paquets."""
     assert wem[:4]==b'RIFF' and wem[8:16]==b'WAVEfmt '
     assert struct.unpack_from('<IHH',wem,16)==(66,0xffff,2)
@@ -73,6 +74,12 @@ def prepare_vorbis(wem, media_id):
     # dépassent 19 Kio dans EU5. Prévoir de la marge et isoler les décodeurs.
     fixed=bytearray(wem)
     struct.pack_into('<III',fixed,72,32768,32768,media_id)
+    # EU5 reprend le GUID du bloc hash pour CachePath et son premier mot
+    # pour les deux cacheID de la source Wwise. Exclure ce bloc du calcul.
+    assert fixed[86:94]==b'hash'+u32(16)
+    fingerprint=hashlib.sha256(memoryview(fixed)[data:]).hexdigest()
+    guid=uuid.uuid5(uuid.NAMESPACE_URL,'old_war_blues/music/'+key+'/'+fingerprint)
+    fixed[94:110]=guid.bytes_le
     # La table de recherche et les paramètres Vorbis doivent tenir en mémoire.
     # Finir sur un paquet complet, avec au moins quatre paquets disponibles.
     end=data+audio
@@ -82,14 +89,17 @@ def prepare_vorbis(wem, media_id):
         end+=2+n
         assert end<=len(wem)
         packets+=1
-    return bytes(fixed),end
+    return bytes(fixed),end,guid
 
 tracks=[]
 used=set(byid)
+cache_ids={0,0xffffffff}
+for obj in objects:
+    cache_ids.update(int(f.get('value')) for f in obj.findall('.//field[@name="cacheID"]'))
 for source in sorted((SOURCE/'music').rglob('*.ogg')):
     rel=source.relative_to(SOURCE/'music').as_posix()
     key='owb_music_'+re.sub('[^a-z0-9_]+','_',rel[:-4].lower())
-    ids={k:fid(key+k) for k in ('','_wem','_track','_seg','_play')}
+    ids={k:fid(key+k) for k in ('','_wem','_track','_seg','_play','_setup')}
     assert not used.intersection(ids.values()), key
     used.update(ids.values())
     dest=MOD/BANK/'Media'/f'{ids["_wem"]}.wem'
@@ -107,7 +117,9 @@ for source in sorted((SOURCE/'music').rglob('*.ogg')):
                 check=True,capture_output=True,creationflags=subprocess.CREATE_NO_WINDOW)
             converter.ogg_to_wem(temporary,dest)
     wem=dest.read_bytes()
-    repaired,prefetch=prepare_vorbis(wem,ids['_wem'])
+    repaired,prefetch,guid=prepare_vorbis(wem,ids['_wem'],key)
+    assert guid.time_low not in cache_ids,key
+    cache_ids.add(guid.time_low)
     if repaired!=wem:
         temp=dest.with_suffix('.wem.owb-tmp')
         with temp.open('xb') as handle: handle.write(repaired)
@@ -118,17 +130,22 @@ for source in sorted((SOURCE/'music').rglob('*.ogg')):
     title=re.sub(r'^\d+_','',source.stem)
     title=re.sub(r'([a-z])([A-Z])',r'\1 \2',title).replace('_',' ').strip()
     title=title[:1].upper()+title[1:]
-    tracks.append(dict(source=rel,key=key,title=title,ids=ids,duration=duration,size=len(wem),prefetch=prefetch))
+    tracks.append(dict(source=rel,key=key,title=title,ids=ids,duration=duration,size=len(wem),
+                       prefetch=prefetch,cache_guid=str(guid).upper(),cache_id=guid.time_low))
     if len(tracks)%25==0: print('Convertis',len(tracks),flush=True)
 
 pool=byid[995813412]
 seg=byid[44209411]
 track=byid[605547846]
 stop=569466241  # Arrêt du bus Music uniquement, utilisé par le lecteur vanilla.
-play_template=byid[911856065]
+# Pour un clic, reprendre les deux actions de l'événement natif qui lit ce
+# segment. L'action de lecture automatique reste réservée à la playlist.
+manual_event=byid[832616276]
+setup_template,play_template=[byid[int(f.get('value'))] for f in manual_event.findall('.//field[@name="ulActionID"]')]
+assert val(setup_template,'idExt')==3704444327 and val(play_template,'idExt')==val(seg,'ulID')
 auto_action=fid('owb_music_autoplay_action')
 assert auto_action not in used
-play_pool=patch(play_template,{'ulID':auto_action,'idExt':995813412})
+play_pool=patch(byid[911856065],{'ulID':auto_action,'idExt':995813412})
 
 # Un seul morceau par tirage. Le marqueur de fin appelle mus_player_next_all.
 p=raw(pool)
@@ -162,7 +179,7 @@ for t in tracks:
         if off is None: continue
         at=int(off)-base
         if name=='sourceID' and int(f.get('value')): tr[at:at+4]=u32(ids['_wem'])
-        elif name=='cacheID': tr[at:at+4]=u32(0)
+        elif name=='cacheID' and int(f.get('value')): tr[at:at+4]=u32(t['cache_id'])
         elif name=='fSrcDuration' and float(f.get('value')): tr[at:at+8]=struct.pack('<d',ms)
         elif name=='fPlayAt' and float(f.get('value')): tr[at:at+8]=struct.pack('<d',max(0,ms-1))
     sg=patch(seg,{'ulID':ids['_seg'],'ulChildID':ids['_track'],'fDuration':ms})
@@ -171,7 +188,9 @@ for t in tracks:
         if float(f.get('value')):
             at=int(f.get('offset'))-base; sg[at:at+8]=struct.pack('<d',ms)
     audio_nodes.extend([tr,sg])
-    records.extend([patch(play_template,{'ulID':ids['_play'],'idExt':ids['_seg']}),event(ids[''],[stop,ids['_play']])])
+    records.extend([patch(setup_template,{'ulID':ids['_setup']}),
+                    patch(play_template,{'ulID':ids['_play'],'idExt':ids['_seg']}),
+                    event(ids[''],[ids['_setup'],ids['_play']])])
 # Wwise résout les enfants du conteneur pendant sa lecture. Charger d’abord
 # les pistes, puis leurs segments, le conteneur, les actions et les événements.
 records[records.index(p):records.index(p)]=audio_nodes
@@ -221,10 +240,13 @@ write(BANK/'owb_music_media.bnk',converter.build_media_bank(172,mediaid,entries,
 info=json.loads((GAME/BANK/'SoundbanksInfo.json').read_text('utf-8-sig'))
 banks=info['SoundBanksInfo']['SoundBanks']
 logic=next(b for b in banks if b['ShortName']=='sb_music_logic')
+picker=next(e['ActionPostEvent'] for e in logic['Events'] if int(e['Id'])==val(manual_event,'ulID'))
 for t in tracks:
     logic.setdefault('Events',[]).append({'Id':str(t['ids']['']),'Name':t['key'],'DurationType':'OneShot',
+        'ActionPostEvent':picker,
         'DurationMin':str(t['duration']),'DurationMax':str(t['duration']),'MediaRefs':[{'Id':str(t['ids']['_wem'])}]})
 media=[{'Id':str(t['ids']['_wem']),'ShortName':str(t['ids']['_wem'])+'.wem','Path':'Media/'+str(t['ids']['_wem'])+'.wem','Streaming':'true',
+        'CachePath':t['cache_guid'][:2]+'/{'+t['cache_guid']+'}.wem',
         'Language':'SFX','Location':'Memory','ContainsPrefetch':'true','PrefetchSize':str(t['prefetch'])} for t in tracks]
 banks.append({'Id':str(mediaid),'Language':'SFX','ShortName':'owb_music_media','Path':'owb_music_media.bnk','Media':media})
 logic.setdefault('Media',[]).extend(dict(m,Location='OtherBank',ContainsPrefetch='false') for m in media)

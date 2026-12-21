@@ -1,6 +1,6 @@
 """Vérification silencieuse des banques et décodage intégral sans sortie audio."""
 from pathlib import Path
-import json, struct, subprocess, sys, concurrent.futures
+import json, struct, subprocess, sys, concurrent.futures, uuid
 import xml.etree.ElementTree as ET
 MOD=Path(__file__).resolve().parents[1]
 BANK=MOD/'loading_screen/sound/banks/windows'
@@ -45,6 +45,10 @@ media=dict(chunks((BANK/'owb_music_media.bnk').read_bytes()))
 indices=list(struct.iter_unpack('<III',media[b'DIDX']))
 assert len(indices)==len(manifest)
 sizes={t['ids']['_wem']:t['prefetch'] for t in manifest}
+catalogue={t['ids']['_wem']:t for t in manifest}
+assert len(catalogue)==len(custom)==len(manifest)
+assert len({t['cache_id'] for t in manifest})==len(manifest)
+assert not {0,0xffffffff}.intersection(t['cache_id'] for t in manifest)
 assert set(sizes)=={wid for wid,_,_ in indices}
 info=json.loads((BANK/'SoundbanksInfo.json').read_bytes())['SoundBanksInfo']['SoundBanks']
 for name,prefetched in [('owb_music_media','true'),('sb_music_logic','false')]:
@@ -52,11 +56,19 @@ for name,prefetched in [('owb_music_media','true'),('sb_music_logic','false')]:
     chosen=[item for item in records_info if int(item['Id']) in sizes]
     assert len(chosen)==len(sizes)
     assert all(int(item['PrefetchSize'])==sizes[int(item['Id'])] and item['ContainsPrefetch']==prefetched for item in chosen)
+    for item in chosen:
+        guid=catalogue[int(item['Id'])]['cache_guid']
+        assert item['CachePath']==guid[:2]+'/{'+guid+'}.wem'
+        assert item['Path']=='Media/'+item['Id']+'.wem'
 for wid,start,size in indices:
     with (BANK/'Media'/f'{wid}.wem').open('rb') as f:
         header=f.read(size)
     assert start%16==0 and size==sizes[wid] and len(header)==size
     assert media[b'DATA'][start:start+size]==header
+    assert header[86:94]==b'hash\x10\0\0\0'
+    guid=uuid.UUID(bytes_le=header[94:110])
+    assert str(guid).upper()==catalogue[wid]['cache_guid']
+    assert guid.time_low==catalogue[wid]['cache_id']
     assert struct.unpack_from('<IHH',header,16)==(66,0xffff,2)
     x86,x64,setup_id=struct.unpack_from('<III',header,72)
     assert min(x86,x64)>=32768 and setup_id==wid!=0
@@ -103,8 +115,31 @@ assert int(byid[auto].find('.//field[@name="idExt"]').get('value'))==995813412
 assert startup.keys()-original.keys()=={569466241,auto}
 for key in (auto,569466241): assert startup[key]==records[key]
 assert {int(f.get('value')) for f in pool.findall('.//field[@name="SegmentID"]') if f.get('value')!='0'}=={t['ids']['_seg'] for t in manifest}
+def fields(oid,tag):
+    return [int(f.get('value')) for f in byid[oid].findall('.//field[@name="'+tag+'"]')]
+lookup={e['Name']:e for b in info if b['ShortName']=='sb_music_logic' for e in b['Events']}
+assert fields(3704444327,'ulActionID')==[569466241]
+assert fields(569466241,'idExt')==[3991942870]
+assert fields(3378130980,'ulActionID')==[569466241,auto]
+assert fields(3561993834,'ulActionID')==[569466241,auto]
 for t in manifest:
-    track=byid[t['ids']['_track']]
+    ids=t['ids']
+    # Suivre le clic depuis la clé du lecteur jusqu'au média, sans tirage aléatoire.
+    entry=lookup[t['key']]
+    assert int(entry['Id'])==ids['']
+    assert entry['MediaRefs']==[{'Id':str(ids['_wem'])}]
+    assert [int(e['Id']) for e in entry['ActionPostEvent']]==[3704444327]
+    assert fields(ids[''],'ulActionID')==[ids['_setup'],ids['_play']]
+    assert byid[ids['_setup']].get('name')=='CAkActionPlayEvent'
+    assert fields(ids['_setup'],'idExt')==[3704444327]
+    assert byid[ids['_play']].get('name')=='CAkActionPlay'
+    assert fields(ids['_play'],'idExt')==[ids['_seg']]
+    assert fields(ids['_seg'],'ulChildID')==[ids['_track']]
+    assert fields(ids['_track'],'DirectParentID')==[ids['_seg']]
+    assert fields(ids['_track'],'sourceID')==[ids['_wem'],ids['_wem'],0]
+    assert fields(ids['_track'],'cacheID')==[t['cache_id'],t['cache_id'],0]
+    assert fields(ids['_track'],'eventID')==[0,3378130980]
+    track=byid[ids['_track']]
     assert int(track.find('.//field[@name="uInMemoryMediaSize"]').get('value'))==t['prefetch']
     assert {int(f.get('value')) for f in track.findall('.//field[@name="sourceID"]') if f.get('value')!='0'}=={t['ids']['_wem']}
     durations=[float(f.get('value')) for f in track.findall('.//field[@name="fSrcDuration"]') if float(f.get('value'))]
