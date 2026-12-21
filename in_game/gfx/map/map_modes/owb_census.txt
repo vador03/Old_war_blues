@@ -1,0 +1,219 @@
+﻿owb_census_human = {
+    map_color = {
+        if = {
+            limit = { population > 0 }
+            if = { limit = { owb_census_human_pct >= 98 } value = owb_census_human_0 }
+            else_if = { limit = { owb_census_human_pct >= 96 } value = owb_census_human_1 }
+            else_if = { limit = { owb_census_human_pct >= 94 } value = owb_census_human_2 }
+            else_if = { limit = { owb_census_human_pct >= 90 } value = owb_census_human_3 }
+            else_if = { limit = { owb_census_human_count > 0 } value = owb_census_human_4 }
+            else = { value = owb_census_absent }
+        }
+    }
+    tooltip_key = {
+        if = { limit = { population > 0 } value = OWB_CENSUS_TT }
+        else = { value = OWB_CENSUS_EMPTY }
+    }
+    legend_key = { desc = "OWB_CENSUS_HUMAN_BAND_0" color = owb_census_human_0 }
+    legend_key = { desc = "OWB_CENSUS_HUMAN_BAND_1" color = owb_census_human_1 }
+    legend_key = { desc = "OWB_CENSUS_HUMAN_BAND_2" color = owb_census_human_2 }
+    legend_key = { desc = "OWB_CENSUS_HUMAN_BAND_3" color = owb_census_human_3 }
+    legend_key = { desc = "OWB_CENSUS_HUMAN_BAND_4" color = owb_census_human_4 }
+    legend_key = { desc = "OWB_CENSUS_ZERO" color = owb_census_absent }
+    small_map_names = location
+    medium_map_names = location
+    large_map_names = location
+    small_tooltip_context = location
+    medium_tooltip_context = location
+    large_tooltip_context = location
+    flatmap_behaviour = Always
+    force_brown_in_flatmap = only_in_rg_colorblind_mode
+    use_fow = no
+    category = population
+    index = 1
+    map_markers = {
+        market_marker = no
+        fort_marker = no
+        toll_marker = no
+        unit_marker = no
+    }
+    gradient_parameters = {
+        zoom_step = 2
+        gradient_alpha_inside = 1
+        gradient_alpha_outside = 1
+        gradient_width = 0.875
+        gradient_color_mult = 0.9
+        edge_width = 0
+        edge_sharpness = 0
+        edge_alpha = 0
+        edge_color_mult = 0
+        before_lighting_blend = 0.5
+        after_lighting_blend = 0.5
+    }
+    color_and_names_refresh_counters = { LocationPopulationChanged }
+}
+
+owb_census_ghoul = {
+    map_color = {
+        if = {
+            limit = { population > 0 }
+            if = { limit = { owb_census_ghoul_pct >= 9 } value = owb_census_ghoul_0 }
+            else_if = { limit = { owb_census_ghoul_pct >= 5 } value = owb_census_ghoul_1 }
+            else_if = { limit = { owb_census_ghoul_pct >= 3 } value = owb_census_ghoul_2 }
+            else_if = { limit = { owb_census_ghoul_pct >= 2 } value = owb_census_ghoul_3 }
+            else_if = { limit = { owb_census_ghoul_count > 0 } value = owb_census_ghoul_4 }
+            else = { value = owb_census_absent }
+        }
+    }
+    tooltip_key = {
+        if = { limit = { population > 0 } value = OWB_CENSUS_TT }
+        else = { value = OWB_CENSUS_EMPTY }
+    }
+    legend_key = { desc = "OWB_CENSUS_GHOUL_BAND_0" color = owb_census_ghoul_0 }
+    legend_key = { desc = "OWB_CENSUS_GHOUL_BAND_1" color = owb_census_ghoul_1 }
+    legend_key = { desc = "OWB_CENSUS_GHOUL_BAND_2" color = owb_census_ghoul_2 }
+    legend_key = { desc = "OWB_CENSUS_GHOUL_BAND_3" color = owb_census_ghoul_3 }
+    legend_key = { desc = "OWB_CENSUS_GHOUL_BAND_4" color = owb_census_ghoul_4 }
+    legend_key = { desc = "OWB_CENSUS_ZERO" color = owb_census_absent }
+    small_map_names = location
+    medium_map_names = location
+    large_map_names = location
+    small_tooltip_context = location
+    medium_tooltip_context = location
+    large_tooltip_context = location
+    flatmap_behaviour = Always
+    force_brown_in_flatmap = only_in_rg_colorblind_mode
+    use_fow = no
+    category = population
+    index = 1
+    map_markers = {
+        market_marker = no
+        fort_marker = no
+        toll_marker = no
+        unit_marker = no
+    }
+    gradient_parameters = {
+        zoom_step = 2
+        gradient_alpha_inside = 1
+        gradient_alpha_outside = 1
+        gradient_width = 0.875
+        gradient_color_mult = 0.9
+        edge_width = 0
+        edge_sharpness = 0
+        edge_alpha = 0
+        edge_color_mult = 0
+        before_lighting_blend = 0.5
+        after_lighting_blend = 0.5
+    }
+    color_and_names_refresh_counters = { LocationPopulationChanged }
+}
+
+owb_census_mutant = {
+    map_color = {
+        if = {
+            limit = { population > 0 }
+            if = { limit = { owb_census_mutant_pct >= 12 } value = owb_census_mutant_0 }
+            else_if = { limit = { owb_census_mutant_pct >= 9 } value = owb_census_mutant_1 }
+            else_if = { limit = { owb_census_mutant_pct >= 7 } value = owb_census_mutant_2 }
+            else_if = { limit = { owb_census_mutant_pct >= 3 } value = owb_census_mutant_3 }
+            else_if = { limit = { owb_census_mutant_count > 0 } value = owb_census_mutant_4 }
+            else = { value = owb_census_absent }
+        }
+    }
+    tooltip_key = {
+        if = { limit = { population > 0 } value = OWB_CENSUS_TT }
+        else = { value = OWB_CENSUS_EMPTY }
+    }
+    legend_key = { desc = "OWB_CENSUS_MUTANT_BAND_0" color = owb_census_mutant_0 }
+    legend_key = { desc = "OWB_CENSUS_MUTANT_BAND_1" color = owb_census_mutant_1 }
+    legend_key = { desc = "OWB_CENSUS_MUTANT_BAND_2" color = owb_census_mutant_2 }
+    legend_key = { desc = "OWB_CENSUS_MUTANT_BAND_3" color = owb_census_mutant_3 }
+    legend_key = { desc = "OWB_CENSUS_MUTANT_BAND_4" color = owb_census_mutant_4 }
+    legend_key = { desc = "OWB_CENSUS_ZERO" color = owb_census_absent }
+    small_map_names = location
+    medium_map_names = location
+    large_map_names = location
+    small_tooltip_context = location
+    medium_tooltip_context = location
+    large_tooltip_context = location
+    flatmap_behaviour = Always
+    force_brown_in_flatmap = only_in_rg_colorblind_mode
+    use_fow = no
+    category = population
+    index = 1
+    map_markers = {
+        market_marker = no
+        fort_marker = no
+        toll_marker = no
+        unit_marker = no
+    }
+    gradient_parameters = {
+        zoom_step = 2
+        gradient_alpha_inside = 1
+        gradient_alpha_outside = 1
+        gradient_width = 0.875
+        gradient_color_mult = 0.9
+        edge_width = 0
+        edge_sharpness = 0
+        edge_alpha = 0
+        edge_color_mult = 0
+        before_lighting_blend = 0.5
+        after_lighting_blend = 0.5
+    }
+    color_and_names_refresh_counters = { LocationPopulationChanged }
+}
+
+owb_census_robot = {
+    map_color = {
+        if = {
+            limit = { population > 0 }
+            if = { limit = { owb_census_robot_pct >= 1.4 } value = owb_census_robot_0 }
+            else_if = { limit = { owb_census_robot_pct >= 1 } value = owb_census_robot_1 }
+            else_if = { limit = { owb_census_robot_pct >= 0.6 } value = owb_census_robot_2 }
+            else_if = { limit = { owb_census_robot_pct >= 0.3 } value = owb_census_robot_3 }
+            else_if = { limit = { owb_census_robot_count > 0 } value = owb_census_robot_4 }
+            else = { value = owb_census_absent }
+        }
+    }
+    tooltip_key = {
+        if = { limit = { population > 0 } value = OWB_CENSUS_TT }
+        else = { value = OWB_CENSUS_EMPTY }
+    }
+    legend_key = { desc = "OWB_CENSUS_ROBOT_BAND_0" color = owb_census_robot_0 }
+    legend_key = { desc = "OWB_CENSUS_ROBOT_BAND_1" color = owb_census_robot_1 }
+    legend_key = { desc = "OWB_CENSUS_ROBOT_BAND_2" color = owb_census_robot_2 }
+    legend_key = { desc = "OWB_CENSUS_ROBOT_BAND_3" color = owb_census_robot_3 }
+    legend_key = { desc = "OWB_CENSUS_ROBOT_BAND_4" color = owb_census_robot_4 }
+    legend_key = { desc = "OWB_CENSUS_ZERO" color = owb_census_absent }
+    small_map_names = location
+    medium_map_names = location
+    large_map_names = location
+    small_tooltip_context = location
+    medium_tooltip_context = location
+    large_tooltip_context = location
+    flatmap_behaviour = Always
+    force_brown_in_flatmap = only_in_rg_colorblind_mode
+    use_fow = no
+    category = population
+    index = 1
+    map_markers = {
+        market_marker = no
+        fort_marker = no
+        toll_marker = no
+        unit_marker = no
+    }
+    gradient_parameters = {
+        zoom_step = 2
+        gradient_alpha_inside = 1
+        gradient_alpha_outside = 1
+        gradient_width = 0.875
+        gradient_color_mult = 0.9
+        edge_width = 0
+        edge_sharpness = 0
+        edge_alpha = 0
+        edge_color_mult = 0
+        before_lighting_blend = 0.5
+        after_lighting_blend = 0.5
+    }
+    color_and_names_refresh_counters = { LocationPopulationChanged }
+}

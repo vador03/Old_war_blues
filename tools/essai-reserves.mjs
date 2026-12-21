@@ -107,7 +107,7 @@ countries = {
     }
 }`);
 put('main_menu/setup/2265/03_markets.txt','market_manager = { add_market = london }');
-const types = ['laborers','soldiers','owb_human_sailors', ...groups.slice(1).flatMap(r=>['workers','soldiers','sailors'].map(t=>'owb_'+r+'_'+t))];
+const types = ['laborers','soldiers', ...groups.slice(1).flatMap(r=>['workers','soldiers','sailors'].map(t=>'owb_'+r+'_'+t))];
 put('main_menu/setup/2265/06_pops.txt',`locations = {
   london = {
     define_pop = { type = peasants size = 25 culture = english religion = catholic }

@@ -109,8 +109,7 @@ for (let i = 2; i < lines.length; i++) {
     const pop = /^    define_pop = \{ type = (\w+) size = (\d+)\.(\d{3}) culture = (\S+) religion = (\S+) \}$/.exec(lines[i]);
     assert(pop, id + ' ligne ' + (i + 1));
     const [, job, thousands, units, culture, religion] = pop;
-    // Les CSV de référence conservent les cultures d'origine. Pour les dix îles,
-    // contrôler explicitement la nouvelle culture et comparer les mêmes effectifs.
+    // Vérifier le rattachement au scénario et la référence géographique séparément.
     let referenceCulture = culture;
     if (enclave.has(id)) {
       assert.equal(culture, 'Enclave_culture', id);
@@ -124,7 +123,7 @@ for (let i = 2; i < lines.length; i++) {
     unique.add(job + pair);
     if (job.endsWith('_sailors')) assert.equal(r.port_geographique, 'Oui', id);
     sum(types, job, size);
-    sum(pairs, pair, size);
+    sum(pairs, culture+'/'+religion, size);
     sum(races, job.startsWith('owb_robot_') ? 'robots' : job.startsWith('owb_ghoul_') ? 'ghouls' : job.startsWith('owb_mutant_') ? 'super_mutants' : 'humans', size);
     n += size;
     count++;
@@ -143,7 +142,11 @@ for (let i = 2; i < lines.length; i++) {
   for (const job of jobs) assert.equal(+r[job], types[job] || 0, id);
   assert.deepEqual(types, packed(r.pop_type_breakdown), id);
   assert.deepEqual(pairs, packed(r.couples_et_effectifs), id);
-  assert.deepEqual(new Set(Object.keys(pairs)), ref.pairs, id);
+  const expectedPairs = [...ref.pairs].map(pair=>{
+    const [c,re]=pair.split('/');
+    return (enclave.has(id)?'Enclave_culture':c)+'/'+(cathedral.has(id)?'OWB_Master':re);
+  });
+  assert.deepEqual(new Set(Object.keys(pairs)), new Set(expectedPairs), id);
   assert.equal(check.has(id), r.a_verifier === 'Oui', id);
   if (n < 100) assert(check.get(id)?.motif.includes('Camp'), id);
   if (check.has(id)) assert.equal(+check.get(id).population_estimate_2265, n, id);

@@ -8,6 +8,8 @@ Le DDS fourni remplace les cinq icônes de monnaie utilisées pour les ressource
 
 ## Fichiers
 
+- `loading_screen/sound/banks/windows/sb_logic.bnk` synchronise les quatre événements musicaux communs aux deux banques. Les autres objets de démarrage d’EU5 sont conservés.
+
 - `loading_screen/sound/banks/windows/sb_music_logic.bnk` contient les événements, les morceaux et la sélection automatique. Les objets sont adaptés à la version Wwise 172 du jeu installé.
 - `loading_screen/sound/banks/windows/owb_music_media.bnk` précharge le début des morceaux.
 - `loading_screen/sound/banks/windows/Media/*.wem` contient les 232 fichiers audio convertis.

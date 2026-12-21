@@ -32,8 +32,8 @@ const rights = [
   ['eradication','Extermination','Extermination',0,0,-10,-0.15]
 ];
 const labels = Object.fromEntries(actors.map(([r,fr,en]) => [r,[fr,en]]));
-const pop = (r,role) => r === 'human' && role !== 'sailors' ?
-  (role === 'workers' ? 'laborers' : role) : 'owb_' + r + '_' + role;
+const pop = (r,role) => r === 'human' ?
+  (['workers','sailors'].includes(role) ? 'laborers' : role) : 'owb_' + r + '_' + role;
 const num = t => 'num_pop_type_in_country:' + t;
 const policy = (r,k) => 'owb_' + r + '_' + k;
 const stock = (r,b) => 'owb_' + r + '_' + b;
@@ -65,7 +65,6 @@ const modLabels = {
   conversion_blocked:['Conversion interdite','Conversion blocked'],assimilation_blocked:['Assimilation interdite','Assimilation blocked']
 };
 const colors = {
-  human:['','','67 152 228',''],
   ghoul:['206 151 71','182 95 43','238 187 107','145 84 58'],
   robot:['118 165 186','78 104 144','147 211 220','83 101 118'],
   mutant:['116 162 75','76 117 62','152 188 85','85 103 51']
@@ -85,7 +84,7 @@ function popModifiers(type) {
 }
 
 function population(r,fr,en) {
-  const types = Object.keys(roles).map(role => pop(r,role));
+  const types = [...new Set(Object.keys(roles).map(role => pop(r,role)))];
   if (r === 'human') types.push('peasants','nobles','clergy','burghers','tribesmen');
   sv('owb_' + r + '_population', types.map(t => 'add = '+num(t)).join('\n    ') + '\n    multiply = 1000\n    floor = yes');
   const labor = num(pop(r,'workers'));
@@ -198,8 +197,15 @@ function reserve(actor,b,index) {
   trigger(k+'_open', `owb_${r}_service > 0\n    ` + gate.join('\n    '));
   sv(k+'_active',`value = total_sub_unit_type_count:${u}
     multiply = ${cost}`);
-  sv(k+'_cap',`value = ${num(pop(r,sea ? 'sailors' : 'soldiers'))}
-    multiply = ${sea ? 600 : 500}
+  // Les marins humains sont des travailleurs portuaires ordinaires.
+  const capacityBase = sea && r === 'human' ? `value = 0
+    every_owned_location = {
+        limit = { is_port = yes }
+        add = num_pop_type:laborers
+    }
+    multiply = 81` : `value = ${num(pop(r,sea ? 'sailors' : 'soldiers'))}
+    multiply = ${sea ? 600 : 500}`;
+  sv(k+'_cap',`${capacityBase}
     add = { value = owb_${r}_workers multiply = ${sea ? 10 : 40} }
     multiply = owb_${r}_service
     ${sea ? 'if = { limit = { num_of_ports = 0 } value = 0 }' : ''}
@@ -417,8 +423,9 @@ function gui() {
     local(prefix+'_filter',fr,en);
     sv(prefix+'_rights', 'value = 0\n    '+rights.slice(1).map(([k],i)=>
       `if = { limit = { has_policy = ${policy(r,k)} } value = ${i+1} }`).join('\n    '));
-    for (const role of Object.keys(roles)) sv(prefix+'_count_'+role,`value = ${role === 'workers' ? prefix+'_workers' : num(pop(r,role))} multiply = 1000 floor = yes`);
-    const numbers = [show(prefix+'_population'),...Object.keys(roles).map(role=>show(prefix+'_count_'+role))].join('   ·   ');
+    const separate = role => !(r==='human' && role==='sailors');
+    for (const role of Object.keys(roles).filter(separate)) sv(prefix+'_count_'+role,`value = ${role === 'workers' ? prefix+'_workers' : num(pop(r,role))} multiply = 1000 floor = yes`);
+    const numbers = [show(prefix+'_population'),...Object.keys(roles).map(role=>separate(role)?show(prefix+'_count_'+role):'—')].join('   ·   ');
     local(prefix+'_counts', numbers, numbers);
     rows.census.push(`vbox = {
       visible = "[Or(${vars}.NotExistOrHasValue('owb_group','all'), ${vars}.HasValue('owb_group','${r}'))]"
@@ -431,7 +438,7 @@ function gui() {
       vbox = {
           layoutpolicy_horizontal = expanding
           visible = "[${vars}.HasValue('owb_group','${r}')]"
-          ${Object.entries(roles).map(([role,translations]) => label(local(prefix+'_detail_'+role,...translations.map(t=>t+'    '+show(prefix+'_count_'+role))))).join('\n')}
+          ${Object.entries(roles).map(([role,translations]) => label(local(prefix+'_detail_'+role,...(separate(role)?translations.map(t=>t+'    '+show(prefix+'_count_'+role)):['Marins compris dans les travailleurs','Sailors included in workers'])))).join('\n')}
           ${label(local(prefix+'_detail_land','Terre    '+show(prefix+'_land_ready'),'Land    '+show(prefix+'_land_ready')))}
           ${label(local(prefix+'_detail_sea','Marine    '+show(prefix+'_sea_ready'),'Navy    '+show(prefix+'_sea_ready')))}
       }

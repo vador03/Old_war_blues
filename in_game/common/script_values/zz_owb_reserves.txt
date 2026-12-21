@@ -1,7 +1,6 @@
 ﻿owb_human_population = {
     add = num_pop_type_in_country:laborers
     add = num_pop_type_in_country:soldiers
-    add = num_pop_type_in_country:owb_human_sailors
     add = num_pop_type_in_country:slaves
     add = num_pop_type_in_country:peasants
     add = num_pop_type_in_country:nobles
@@ -88,8 +87,12 @@ owb_human_sea_active = {
 }
 
 owb_human_sea_cap = {
-    value = num_pop_type_in_country:owb_human_sailors
-    multiply = 600
+    value = 0
+    every_owned_location = {
+        limit = { is_port = yes }
+        add = num_pop_type:laborers
+    }
+    multiply = 81
     add = { value = owb_human_workers multiply = 10 }
     multiply = owb_human_service
     if = { limit = { num_of_ports = 0 } value = 0 }
@@ -487,10 +490,6 @@ owb_human_count_workers = {
 
 owb_human_count_soldiers = {
     value = num_pop_type_in_country:soldiers multiply = 1000 floor = yes
-}
-
-owb_human_count_sailors = {
-    value = num_pop_type_in_country:owb_human_sailors multiply = 1000 floor = yes
 }
 
 owb_human_count_slaves = {

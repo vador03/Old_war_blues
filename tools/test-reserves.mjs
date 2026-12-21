@@ -56,6 +56,9 @@ function number(expr){
     switch(k) {
       case 'value':x=number(v);break;
       case 'add':x+=number(v);break;
+      case 'every_owned_location':
+        if (test(first(v,'limit'))) x+=number(first(v,'add'));
+        break;
       case 'subtract':x-=number(v);break;
       case 'multiply':x*=number(v);break;
       case 'min':x=Math.max(x,number(v));break;
@@ -131,20 +134,21 @@ const panel=read('in_game/gui/army_builder.gui');
 for (const r of races) {
   for (const [role,land,sea] of [['workers',40,10],['soldiers',500,0],['sailors',0,600],['slaves',0,0]]) {
     init();
-    const type=r==='human'&&role!=='sailors'?(role==='workers'?'laborers':role):'owb_'+r+'_'+role;
+    if (r==='human' && role==='sailors') continue;
+    const type=r==='human'?(role==='workers'?'laborers':role):'owb_'+r+'_'+role;
     state.population=0;
     state.pops={[type]:1};
     assert.equal(number('owb_'+r+'_population'),1000);
     for (const k of pools) {
       const [,group,branch]=k.split('_');
-      const expected=group===r?(branch==='land'?land:sea):0;
+      const expected=group===r?(branch==='land'?land:sea+(type==='laborers'?81:0)):0;
       assert.equal(number(k+'_cap'),expected,type+' → '+k);
     }
     state.ports=0;
     assert.equal(number('owb_'+r+'_sea_cap'),0);
   }
 }
-console.log('OK · contributions de 16 populations isolées aux huit plafonds');
+console.log('OK · contributions de 15 populations isolées aux huit plafonds');
 const workers=['laborers','owb_ghoul_workers','owb_robot_workers','owb_mutant_workers'];
 for (const [i,r] of races.entries()) {
   for (const [status,stability,satisfaction,labor] of [
@@ -189,13 +193,14 @@ for (const k of pools) {
   assert.equal(first(first(opt,'trigger'),k+'_eligible'),'yes');
   const run=()=>execute(first(opt,'hidden_effect'));
   init();
+  const readyBefore = Math.min(300,number(k+'_cap'));
   assert.ok(test(first(gui[k+'_order'],'is_valid')));
   run();
   assert.equal(state.count[u],1);
   assert.equal(state.gold,200-price);
-  for(const other of pools)assert.equal(state.stock[other],other===k?300-cost:300);
+  for(const other of pools)assert.equal(state.stock[other],other===k?readyBefore-cost:300);
   assert.equal(number(k+'_active'),cost);
-  assert.equal(number(k+'_ready'),300-cost);
+  assert.equal(number(k+'_ready'),readyBefore-cost);
   for(const blocked of ['gold','short','enslaved','eradication','occupation','failure','noPops',...(sea?['noPort','navTech']:[]),...(special?['tech','facility']:[])]) {
     init();
     if(blocked==='gold')state.gold=price-1;
@@ -229,7 +234,8 @@ const popTypes=parse(readScript('pop_types').replace(/rgb \{ (\d+ \d+ \d+) \}/g,
   assert.ok(!colors.has(rgb)); colors.add(rgb);
   return 'rgb_'+rgb.replaceAll(' ','_');
 })), demands=parse(readScript('goods_demand'));
-assert.equal(colors.size,13);
+assert.equal(colors.size,12);
+assert(!Object.keys(popTypes).some(k=>k.startsWith('owb_human_')));
 const modifierKeys = ['modifier_type_definitions','modifier_icons'].map(dir=>new Set(
   [...read('main_menu/common/'+dir+'/zz_owb_reserves.txt').matchAll(/^(\w+)\s*=\s*\{/gm)].map(m=>m[1])));
 assert.deepEqual(modifierKeys[0],modifierKeys[1]);

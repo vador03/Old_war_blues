@@ -1,0 +1,79 @@
+﻿owb_census_human_count = {
+    value = num_pop_type:laborers
+    add = num_pop_type:soldiers
+    add = num_pop_type:slaves
+    add = num_pop_type:peasants
+    add = num_pop_type:nobles
+    add = num_pop_type:clergy
+    add = num_pop_type:burghers
+    add = num_pop_type:tribesmen
+    multiply = 1000
+}
+
+owb_census_human_pct = {
+    value = 0
+    if = {
+        limit = { population > 0 }
+        value = owb_census_human_count
+        divide = population
+        divide = 10
+        max = 100
+    }
+}
+
+owb_census_ghoul_count = {
+    value = num_pop_type:owb_ghoul_workers
+    add = num_pop_type:owb_ghoul_soldiers
+    add = num_pop_type:owb_ghoul_sailors
+    add = num_pop_type:owb_ghoul_slaves
+    multiply = 1000
+}
+
+owb_census_ghoul_pct = {
+    value = 0
+    if = {
+        limit = { population > 0 }
+        value = owb_census_ghoul_count
+        divide = population
+        divide = 10
+        max = 100
+    }
+}
+
+owb_census_mutant_count = {
+    value = num_pop_type:owb_mutant_workers
+    add = num_pop_type:owb_mutant_soldiers
+    add = num_pop_type:owb_mutant_sailors
+    add = num_pop_type:owb_mutant_slaves
+    multiply = 1000
+}
+
+owb_census_mutant_pct = {
+    value = 0
+    if = {
+        limit = { population > 0 }
+        value = owb_census_mutant_count
+        divide = population
+        divide = 10
+        max = 100
+    }
+}
+
+owb_census_robot_count = {
+    value = num_pop_type:owb_robot_workers
+    add = num_pop_type:owb_robot_soldiers
+    add = num_pop_type:owb_robot_sailors
+    add = num_pop_type:owb_robot_slaves
+    multiply = 1000
+}
+
+owb_census_robot_pct = {
+    value = 0
+    if = {
+        limit = { population > 0 }
+        value = owb_census_robot_count
+        divide = population
+        divide = 10
+        max = 100
+    }
+}

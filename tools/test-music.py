@@ -50,6 +50,35 @@ parsed=ET.fromstring(dump)
 objects=parsed.findall('.//list[@name="listLoadedItem"]/object')
 byid={int(o.find('field[@name="ulID"]').get('value')):o for o in objects}
 pool=byid[995813412]
+order={oid:i for i,oid in enumerate(byid)}
+for t in manifest:
+    ids=t['ids']
+    assert order[ids['_track']] < order[ids['_seg']] < order[995813412] < order[ids['_play']] < order[ids['']]
+for oid,obj in byid.items():
+    for key in ['ulChildID','ulActionID']:
+        for child in obj.findall('.//field[@name="'+key+'"]'):
+            assert order[int(child.get('value'))]<order[oid],(oid,key)
+def items(file):
+    body=dict(chunks(file.read_bytes()))[b'HIRC']; pos=4
+    result={}
+    for _ in range(struct.unpack_from('<I',body)[0]):
+        kind,size,oid=struct.unpack_from('<BII',body,pos)
+        assert oid not in result
+        result[oid]=(kind,body[pos+9:pos+size+5])
+        pos+=size+5
+    assert pos==len(body)
+    return result
+startup=items(BANK/'sb_logic.bnk')
+original=items(Path('D:/SteamLibrary/steamapps/common/Europa Universalis V/game/loading_screen/sound/banks/windows/sb_logic.bnk'))
+shared={481652823,905463613,2817961853,3561993834}
+for key in shared:
+    assert startup[key]==records[key]
+for key in original.keys()-shared:
+    assert startup[key]==original[key]
+auto=struct.unpack_from('<I',events[481652823],1)[0]
+assert int(byid[auto].find('.//field[@name="idExt"]').get('value'))==995813412
+assert startup.keys()-original.keys()=={569466241,auto}
+for key in (auto,569466241): assert startup[key]==records[key]
 assert {int(f.get('value')) for f in pool.findall('.//field[@name="SegmentID"]') if f.get('value')!='0'}=={t['ids']['_seg'] for t in manifest}
 for t in manifest:
     track=byid[t['ids']['_track']]

@@ -4,6 +4,16 @@
 
 Ces aperçus montrent les ressources graphiques. Le jeu ajoute les textes et les commandes à l’écran.
 
+## Cartes de population
+
+![Humains, goules, super-mutants, robots](owb-census.png)
+
+Les quatre modes se trouvent dans **Population**. Une teinte claire indique une proportion élevée du groupe sélectionné. Le gris indique son absence dans un lieu habité. Les seuils de la légende varient d’un groupe à l’autre pour rendre les minorités visibles. L’infobulle affiche l’effectif et le pourcentage des quatre groupes dans la localité. Les huit types de population de base sont humains. Les trois autres groupes comprennent chacun les travailleurs, soldats, marins et esclaves.
+
+Les commandes `node tools/population-map.cjs` et `node tools/census-icons.cjs` reconstruisent les cartes puis les icônes. La seconde utilise `@napi-rs/canvas`. La vérification hors jeu se fait avec `node tools/test-census.cjs`.
+
+L’[icône de goule](owb-ghoul.png) a été adaptée à partir du fichier fourni avec l’outil intégré imagegen. La consigne utilisée était « Détoure uniquement la tête de goule fournie. Supprime tout le fond blanc et gris, conserve la silhouette, le contour noir, les couleurs, le regard et le style du dessin. Icône carrée centrée sur fond transparent, sans ajout ni ombre extérieure. »
+
 ## Publier une actualité dans The Radiant Times
 
 Ajouter cette ligne dans le bloc de l’événement, au même niveau que `type`, avant les options.

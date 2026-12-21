@@ -1,10 +1,4 @@
-﻿owb_human_sailors_demand = {
-    hidden = yes
-    copy_from = pop_demand
-    category = pop_needs
-}
-
-owb_ghoul_workers_demand = {
+﻿owb_ghoul_workers_demand = {
     hidden = yes
     copy_from = pop_demand
     category = pop_needs

@@ -44,6 +44,8 @@ const database=folder=>{
   return result;
 };
 const types=database('pop_types'),cultures=database('cultures'),religions=database('religions');
+const enclave=words('hilo ka_u kaua_i kohala kona lahaina maui moloka_i o_ahu tabuaeran');
+const cathedral=words('ineseno tepotahal tachi koyeti yawdanshi tulumni hometwoli');
 assert(!fs.existsSync(path.join(mod,M)),'Carte modifiée, réexaminer les correspondances.');
 assert(!fs.existsSync(path.join(mod,V,'06_pops.txt')),'La référence de 1337 a changé.');
 assert(/countries\s*=\s*\{\s*countries\s*=\s*\{\s*\}/.test(slurp(path.join(mod,'main_menu/setup/2265/10_countries.txt'))),'Vérifier les nouvelles factions');
@@ -215,6 +217,11 @@ for(const [id,[mapX,mapY]] of points){
   const [top,veg,climate,raw]=['topography','vegetation','climate','raw_material'].map(k=>choice(template,k));
   const pairs=[...source.pairs];
   if(!pairs.length)pairs.push([choice(template,'culture')+' '+choice(template,'religion'),1]);
+  // Conserver les changements de culture et de religion du scénario 2265.
+  for (const pair of pairs) {
+    if (enclave.has(id)) pair[0]='Enclave_culture '+pair[0].split(' ')[1];
+    if (cathedral.has(id)) pair[0]=pair[0].split(' ')[0]+' OWB_Master';
+  }
   for(const [pair] of pairs){
     const [c,r]=pair.split(' ');
     assert(cultures.has(c)&&religions.has(r),id+' '+pair);
@@ -288,7 +295,7 @@ assert.equal(sum(rows.map(r=>r.total)),40000000);
 
 // Les emplois restent des types de population. Les couples culture/religion
 // sont répartis séparément, avec conservation des deux marges entières.
-const jobKeys=['peasants','laborers','burghers','tribesmen','soldiers','owb_human_sailors','slaves','clergy','nobles',
+const jobKeys=['peasants','laborers','burghers','tribesmen','soldiers','slaves','clergy','nobles',
   ...['ghoul','mutant','robot'].flatMap(g=>['workers','soldiers','sailors','slaves'].map(j=>'owb_'+g+'_'+j))];
 for(const job of jobKeys)assert(types.has(job),job);
 // Parc initial récupéré. Les ateliers sont des hypothèses de scénario.
@@ -336,7 +343,7 @@ function compose(r){
     burghers:urban?15+town*2:port||total>950?5:0,
     tribesmen:tribes*(urban?13:43)+(r.isolated?15:0),
     soldiers:militia?(force?9:frontier?5:2)+noise('garde'+id)*3:0,
-    owb_human_sailors:sail?(raw==='fish'?8:4):0,
+    port_labor:sail?(raw==='fish'?8:4):0,
     slaves:enslaved?3:0,clergy:total>=750&&source.jobs.has('clergy')?1:0,
     nobles:urban&&source.jobs.has('nobles')&&total>=1700?1:0
   });
@@ -350,16 +357,29 @@ function compose(r){
   // Répartir chaque métier au prorata des couples encore disponibles.
   // Traiter le métier majoritaire en dernier pour absorber tous les arrondis.
   const blocks=[];
+  const workers=new Map();
   for(const [role,n] of [...jobs].sort((a,b)=>a[1]-b[1])){
     const counts=divide(n,groups.map(g=>g.left));
     groups.forEach((g,i)=>{
       if(!counts[i])return;
       g.left-=counts[i];assert(g.left>=0);
       const [c,re]=g.pair.split(' ');
+      if (jobs.has('port_labor') && (role==='port_labor'||role==='laborers')) {
+        workers.set(g.pair,(workers.get(g.pair)||0)+counts[i]);
+        return;
+      }
       blocks.push('    define_pop = { type = '+role+' size = '+size(counts[i])+' culture = '+c+' religion = '+re+' }');
     });
   }
   assert(groups.every(g=>!g.left));
+  if(jobs.has('port_labor')){
+    jobs.set('laborers',(jobs.get('laborers')||0)+jobs.get('port_labor'));
+    jobs.delete('port_labor');
+  }
+  for(const [pair,n] of workers){
+    const [c,re]=pair.split(' ');
+    blocks.push('    define_pop = { type = laborers size = '+size(n)+' culture = '+c+' religion = '+re+' }');
+  }
   // Ajouter les machines après le calcul biologique pour préserver chaque bloc existant.
   if (robot) {
     const owner = groups.reduce((a,b)=>a.n >= b.n ? a : b);

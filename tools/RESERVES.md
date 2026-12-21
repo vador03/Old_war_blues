@@ -25,7 +25,7 @@ Le jeu installé présente les types dans `game/in_game/common/pop_types/00_defa
 
 | Groupe | Travail | Armée | Marine | Esclaves |
 |---|---|---|---|---|
-| Humains | `laborers` et `peasants` | `soldiers` | `owb_human_sailors` | `slaves` |
+| Humains | `laborers` et `peasants` | `soldiers` | `laborers` des ports | `slaves` |
 | Goules | `owb_ghoul_workers` | `owb_ghoul_soldiers` | `owb_ghoul_sailors` | `owb_ghoul_slaves` |
 | Robots | `owb_robot_workers` | `owb_robot_soldiers` | `owb_robot_sailors` | `owb_robot_slaves` |
 | Super-mutants | `owb_mutant_workers` | `owb_mutant_soldiers` | `owb_mutant_sailors` | `owb_mutant_slaves` |
@@ -39,14 +39,14 @@ london = {
 }
 ```
 
-Les 13 types ajoutés n’ont pas de promotion automatique définie. Ils ont chacun une couleur, une entrée dans les besoins en marchandises et 20 définitions de modificateurs. Le générateur utilise les modèles de `game/main_menu/common/modifier_type_definitions/00_modifier_types.txt` et les références d’icônes du jeu. Les robots ont une croissance naturelle désactivée, une consommation alimentaire fixée à zéro et seulement des outils dans leurs besoins. Les unités robotiques fixent aussi leur consommation par point d’effectif à zéro. L’entretien et la logistique partagés du moteur restent à mesurer.
+Les 12 types ajoutés n’ont pas de promotion automatique définie. Ils ont chacun une couleur, une entrée dans les besoins en marchandises et 20 définitions de modificateurs. Le générateur utilise les modèles de `game/main_menu/common/modifier_type_definitions/00_modifier_types.txt` et les références d’icônes du jeu. Les robots ont une croissance naturelle désactivée, une consommation alimentaire fixée à zéro et seulement des outils dans leurs besoins. Les unités robotiques fixent aussi leur consommation par point d’effectif à zéro. L’entretien et la logistique partagés du moteur restent à mesurer.
 
 ### Calcul des réserves
 
 Le jeu expose notamment `num_pop_type_in_country` dans `common/cabinet_actions/settle_tribesmen.txt`, `num_pop_type` dans les institutions, `total_sub_unit_type_count` dans `common/government_reforms/country_specific.txt` et `create_sub_unit` dans `events/debug/qa_debug.txt` sous `game/in_game`. Les compteurs de réserve sont huit variables de pays. Leur séparation dans les scripts ne prouve pas l’indépendance des ressources internes du moteur.
 
 - Pour 1 000 soldats, compter 500 places terrestres. Pour 1 000 travailleurs, en ajouter 40.
-- Pour 1 000 marins, compter 600 places navales. Pour 1 000 travailleurs, en ajouter 10. Sans port, le plafond naval vaut zéro.
+- Les huit types d’EU5 sont humains. Les travailleurs humains dans les ports apportent 81 places navales supplémentaires pour 1 000 habitants de ce métier. Ce taux conserve approximativement la capacité maritime globale après le regroupement des 361 328 marins humains avec les travailleurs. Pour les trois autres groupes, 1 000 marins apportent 600 places. Chaque groupe reçoit aussi 10 places pour 1 000 travailleurs. Sans port, le plafond naval vaut zéro.
 - Multiplier par le taux légal de service, déduire les effectifs nominaux déjà engagés puis arrondir à l’entier inférieur, avec un minimum de zéro.
 - Le premier mois ouvre la moitié du plafond. Les mois suivants récupèrent 2 % du plafond arrondis vers le haut, sans le dépasser. Une interdiction rend le stock indisponible immédiatement et le ramène à zéro au prochain passage mensuel.
 - Les effectifs engagés comptent les formations au complet, même après des pertes. Une dissolution libère de la capacité sans créditer automatiquement le stock.

@@ -1,16 +1,4 @@
-﻿owb_human_sailors = {
-    color = rgb { 67 152 228 }
-    power_per_pop = 0.05
-    grow = yes
-    pop_food_consumption = 1
-    assimilation_conversion_factor = 0.5
-    migration_factor = 0.05
-    promotion_factor = 0
-    city_graphics = 0.05
-    peasants_estate = {}
-}
-
-owb_ghoul_workers = {
+﻿owb_ghoul_workers = {
     color = rgb { 206 151 71 }
     power_per_pop = 0.05
     grow = yes

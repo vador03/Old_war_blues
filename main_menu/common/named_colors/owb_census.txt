@@ -1,0 +1,23 @@
+﻿colors = {
+    owb_census_absent = rgb { 43 46 49 }
+    owb_census_human_0 = rgb { 255 237 185 }
+    owb_census_human_1 = rgb { 220 177 107 }
+    owb_census_human_2 = rgb { 168 122 67 }
+    owb_census_human_3 = rgb { 118 82 52 }
+    owb_census_human_4 = rgb { 80 55 39 }
+    owb_census_ghoul_0 = rgb { 217 255 147 }
+    owb_census_ghoul_1 = rgb { 142 222 110 }
+    owb_census_ghoul_2 = rgb { 82 172 96 }
+    owb_census_ghoul_3 = rgb { 50 114 74 }
+    owb_census_ghoul_4 = rgb { 33 74 54 }
+    owb_census_mutant_0 = rgb { 255 240 156 }
+    owb_census_mutant_1 = rgb { 255 160 68 }
+    owb_census_mutant_2 = rgb { 217 91 49 }
+    owb_census_mutant_3 = rgb { 174 56 48 }
+    owb_census_mutant_4 = rgb { 119 49 50 }
+    owb_census_robot_0 = rgb { 216 255 255 }
+    owb_census_robot_1 = rgb { 116 230 255 }
+    owb_census_robot_2 = rgb { 61 170 202 }
+    owb_census_robot_3 = rgb { 40 112 154 }
+    owb_census_robot_4 = rgb { 36 76 112 }
+}

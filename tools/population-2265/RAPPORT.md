@@ -51,7 +51,7 @@ Le [guide de Bethesda](https://fallout.bethesda.net/en-NZ/news/where-to-wander-a
 | yaanga | 907 | Bassin de Los Angeles, Boneyard. Habitat récupéré et convois de la RNC |
 | tovusidokado | 868 | Ouest du Nevada, communauté minière mixte inspirée de Broken Hills, emplacement approximatif |
 
-Le scénario utilise 190 995 blocs **define_pop** avec type, size, culture et religion. Une valeur de 0.001 correspond à un habitant. Les arrondis par plus grands restes préservent les totaux de chaque groupe et métier, puis ceux des couples culture et religion. Les 90 localités sans habitants de référence utilisent le couple de leur modèle géographique. Les cultures et religions héritées restent provisoires.
+Le scénario utilise 184 863 blocs **define_pop** avec type, size, culture et religion. Une valeur de 0.001 correspond à un habitant. Les arrondis par plus grands restes préservent les totaux de chaque groupe et métier, puis ceux des couples culture et religion. Les 90 localités sans habitants de référence utilisent le couple de leur modèle géographique. Les cultures et religions héritées restent provisoires.
 
 Les cultures vivrières favorisent les paysans, les mines les travailleurs, les centres les artisans et marchands. Les marins exigent un accès portuaire potentiel. Seuls certains lieux ont des soldats permanents. Les métiers humains et les types composés OWB des autres groupes alimentent les [réserves existantes](../RESERVES.md). Les colonnes de groupe et de métier décrivent les mêmes personnes. Les additionner doublerait les effectifs.
 

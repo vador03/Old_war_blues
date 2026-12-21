@@ -19,7 +19,7 @@ owb_mutant_training = {
 }
 
 owb_human_pop = {
-    OR = { pop_type = pop_type:laborers pop_type = pop_type:soldiers pop_type = pop_type:owb_human_sailors pop_type = pop_type:slaves pop_type = pop_type:peasants pop_type = pop_type:nobles pop_type = pop_type:clergy pop_type = pop_type:burghers pop_type = pop_type:tribesmen }
+    OR = { pop_type = pop_type:laborers pop_type = pop_type:soldiers pop_type = pop_type:slaves pop_type = pop_type:peasants pop_type = pop_type:nobles pop_type = pop_type:clergy pop_type = pop_type:burghers pop_type = pop_type:tribesmen }
 }
 
 owb_human_land_open = {
