@@ -224451,31 +224451,31 @@ locations = {
   deline = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.01
+		size = 0.05
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = soldiers
-		size = 0.012
+		size = 0.06
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = laborers
-		size = 0.125
+		size = 0.626
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = tribesmen
-		size = 0.15
+		size = 0.751
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = peasants
-		size = 0.202
+		type = owb_robot_workers
+		size = 1.012
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224483,25 +224483,25 @@ locations = {
   mahony = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.006
+		size = 0.024
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = laborers
-		size = 0.139
+		type = owb_robot_workers
+		size = 0.559
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = tribesmen
-		size = 0.22
+		type = owb_robot_workers
+		size = 0.885
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.297
+		size = 1.194
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224587,25 +224587,25 @@ locations = {
   tugacho = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.008
+		size = 0.163
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = laborers
-		size = 0.021
+		size = 0.429
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = tribesmen
-		size = 0.034
+		size = 0.694
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.04
+		size = 0.817
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224639,25 +224639,25 @@ locations = {
   ehdacho = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.033
+		size = 0.133
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = laborers
-		size = 0.126
+		size = 0.509
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = tribesmen
-		size = 0.201
+		size = 0.812
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = peasants
-		size = 0.298
+		type = owb_robot_workers
+		size = 1.204
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224665,25 +224665,25 @@ locations = {
   tirato = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.023
+		size = 0.094
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = laborers
-		size = 0.132
+		type = owb_robot_workers
+		size = 0.539
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = tribesmen
-		size = 0.21
+		type = owb_robot_workers
+		size = 0.857
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.284
+		size = 1.159
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224691,25 +224691,25 @@ locations = {
   colville = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.006
+		size = 0.088
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = laborers
-		size = 0.031
+		size = 0.456
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = tribesmen
-		size = 0.05
+		type = owb_robot_workers
+		size = 0.735
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.059
+		size = 0.867
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224717,19 +224717,19 @@ locations = {
   good_hope = {
 	define_pop = {
 		type = laborers
-		size = 0.149
+		size = 0.572
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = tribesmen
-		size = 0.236
+		size = 0.906
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = peasants
-		size = 0.319
+		type = owb_robot_workers
+		size = 1.225
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224737,25 +224737,25 @@ locations = {
   norman_wells = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.018
+		size = 0.083
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = laborers
-		size = 0.112
+		type = owb_robot_workers
+		size = 0.519
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = tribesmen
-		size = 0.179
+		size = 0.83
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.241
+		size = 1.117
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224763,31 +224763,31 @@ locations = {
   tuyetah = {
 	define_pop = {
 		type = soldiers
-		size = 0.018
+		size = 0.041
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.021
+		size = 0.047
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = laborers
-		size = 0.115
+		type = owb_robot_workers
+		size = 2.522
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = tribesmen
-		size = 0.184
+		size = 0.416
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.248
+		size = 0.561
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224795,31 +224795,31 @@ locations = {
   tulita = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.007
+		size = 0.03
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = soldiers
-		size = 0.02
+		size = 0.085
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = laborers
-		size = 0.125
+		size = 0.53
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = tribesmen
-		size = 0.198
+		size = 0.84
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.267
+		size = 1.132
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224827,25 +224827,25 @@ locations = {
   blackwater = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.018
+		size = 0.078
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = laborers
-		size = 0.123
+		type = owb_robot_workers
+		size = 0.533
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = tribesmen
-		size = 0.195
+		type = owb_robot_workers
+		size = 0.845
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.264
+		size = 1.144
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224955,25 +224955,25 @@ locations = {
   mackenzie = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.022
+		size = 0.087
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = laborers
-		size = 0.139
+		size = 0.547
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = tribesmen
-		size = 0.221
+		type = owb_robot_workers
+		size = 0.87
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.299
+		size = 1.177
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -224981,25 +224981,25 @@ locations = {
   tsiigehtchik = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.021
+		size = 0.081
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = laborers
-		size = 0.142
+		size = 0.55
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = tribesmen
-		size = 0.227
+		type = owb_robot_workers
+		size = 0.879
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.306
+		size = 1.185
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -225007,31 +225007,31 @@ locations = {
   aklaviq = {
 	define_pop = {
 		type = soldiers
-		size = 0.013
+		size = 0.06
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.016
+		size = 0.074
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = laborers
-		size = 0.11
+		type = owb_robot_workers
+		size = 0.509
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = tribesmen
-		size = 0.176
+		size = 0.814
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.237
+		size = 1.096
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -225039,25 +225039,25 @@ locations = {
   inuviq = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.016
+		size = 0.059
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = laborers
-		size = 0.138
+		size = 0.512
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = tribesmen
-		size = 0.22
+		type = owb_robot_workers
+		size = 0.817
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.363
+		size = 1.348
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
@@ -225065,25 +225065,25 @@ locations = {
   tuktoyukiuq = {
 	define_pop = {
 		type = owb_ghoul_workers
-		size = 0.008
+		size = 0.04
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = laborers
-		size = 0.1
+		size = 0.498
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
-		type = tribesmen
-		size = 0.158
+		type = owb_robot_workers
+		size = 0.787
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
 	define_pop = {
 		type = peasants
-		size = 0.236
+		size = 1.176
 		culture = OWB_Chinese_Red_Army
 		religion = OWB_Maoism
 	}
