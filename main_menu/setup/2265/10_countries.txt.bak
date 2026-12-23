@@ -132,5 +132,271 @@ countries = {
 			central_america_region
 		}
 	}
+
+	BENN = {
+		culture = libyan_arabic_culture
+		religion = sunni
+		country_rank = rank_county
+		own_control_core = {
+			ajdabiya    al_bayda    al_khuimat  barca       benghazi    derna
+			el_agheila  mechili     msus        qaminis     suluntah    tmimi
+		}
+		capital = benghazi
+		include = "subsaharan_muslim_monarchy"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			libyan_arabic_culture
+		}
+		discovered_regions = {
+			egypt_region
+		}
+	}
+
+	CONG = {
+		culture = ambundu
+		religion = catholic
+		country_rank = rank_county
+		own_control_core = {
+			aco              ambaca           amboim           ayo              bondo            cahenda
+			calumbo          demba            dondo            gunza_anbamba    icalo            kabafa
+			katobe_a_mubebe  kulembe          kuneni           labolo           libolo           luanda
+			lucala           malanji          matamba          mbangala         mbondo           mussende
+			muxima           muxima_ayo       nanboa_angonga   ndalatando       ndembo           ngololo
+			pove             pungo_ndongo     quibala          tamba            tende
+		}
+		capital = dondo
+		include = "expl_central_africa"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			ambundu
+			ovimbundu
+		}
+		discovered_regions = {
+			kongo_region
+		}
+	}
+
+	FANG = {
+		culture = gyele_culture
+		religion = catholic
+		country_rank = rank_county
+		own_control_core = {
+			ambam         boowe         ebibeyin      evinayong     mongomo       ogoowe_kongo
+			oyem
+		}
+		capital = mongomo
+		include = "expl_central_africa"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			gyele_culture
+		}
+		discovered_regions = {
+			central_africa_region
+		}
+	}
+
+	FEZZ = {
+		culture = libyan_arabic_culture
+		religion = sunni
+		country_rank = rank_county
+		own_control_core = {
+			al_jawf    awjila     brak       djanet     ghat       in_amenas
+			maradah    murzuk     qatrun     sabha      tazirbu    ubari
+			zawila
+		}
+		capital = sabha
+		include = "subsaharan_advanced_muslim_tribe"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			libyan_arabic_culture
+		}
+		discovered_regions = {
+			maghreb_region
+			sahel_region
+		}
+	}
+
+	LYB = {
+		culture = libyan_arabic_culture
+		religion = sunni
+		country_rank = rank_kingdom
+		own_control_core = {
+			ajim        al_kadwa    al_khums    bani_walid  chenini     douz
+			gabes       gafsa       ghadames    ghariyan    jadu        kebili
+			madas       madjul      matmata     medenine    misratah    mizda
+			nalut       nefta       ras_lanuf   sinawin     sirte       sokna
+			tarhuna     tataouine   tawurgha    tozeur      tripoli     yafran
+			zarzis      zawiya      zella       zintan      zliten      zuwarah
+		}
+		capital = tripoli
+		include = "subsaharan_monarchy"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			libyan_arabic_culture
+		}
+		discovered_regions = {
+			maghreb_region
+		}
+	}
+
+	TUN = {
+		culture = tunisian
+		religion = sunni
+		country_rank = rank_county
+		own_control_core = {
+			beja_TUN       bizerte        el_fahs        hammamet       jama_TUN       kelibia
+			mateur         medjez_el_bab  nabeul         sbikha         sejnane        souk_el_arba
+			tabarka        tebourba       tunis          zaghouan
+		}
+		capital = tunis
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			tunisian
+		}
+		discovered_regions = {
+			maghreb_region
+		}
+	}
+
+	BQS = {
+		culture = basque
+		religion = catholic
+		country_rank = rank_duchy
+		own_control_core = {
+			anana                    bayonne                  bilbao                   durango                  elizondo                 estella
+			laguardia                laredo                   mauleon                  miranda_de_ebro          olite                    onate
+			pamplona                 roncesvalles             saint_jean_pied_de_port  salvatierra              san_sebastian            sanguesa
+			tolosa                   valmaseda                viana                    villarcayo               vitoria
+		}
+		capital = vitoria
+		include = "catholic_monarchy"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			basque
+		}
+		discovered_regions = {
+			france_region
+			iberia_region
+		}
+	}
+
+	CAT = {
+		culture = catalan
+		religion = catholic
+		country_rank = rank_county
+		own_control_core = {
+			agramunt                 barcelona                berga                    besalu                   cardona                  castellon_ampurias
+			cervera                  girona                   manresa                  montblanc                ripoll                   sant_feliu
+			sitges                   tarragona                tarrega                  terrassa                 vic                      villafranca_del_penedes
+		}
+		capital = barcelona
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			catalan
+		}
+		discovered_regions = {
+			iberia_region
+		}
+	}
+
+	PAP = {
+		culture = median
+		religion = catholic
+		country_rank = rank_duchy
+		own_control_core = {
+			bracciano   palestrina  rome        sabina      tivoli      velletri
+		}
+		capital = rome
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			median
+		}
+		discovered_regions = {
+			italy_region
+		}
+	}
+
+	POR = {
+		culture = portuguese
+		religion = catholic
+		country_rank = rank_kingdom
+		own_control_core = {
+			aguiar                   albuquerque              alcacer_do_sal           alcobaca                 almonaster_la_real       alvalade
+			alvito                   aracena                  arcos_de_la_frontera     aroche                   avis                     ayamonte
+			badajoz                  barcarrota               barcelos                 beja                     besteiros                braga
+			braganca                 brozas                   cadiz                    carmona                  castelo_branco           chao_de_couce
+			chaves                   coimbra                  constantina              coria_del_rio            covilha                  crato
+			elvas                    esgueira                 estremoz                 evora                    faro                     feira
+			figueira                 guarda                   guimaraes                huelva                   idanha                   jerez_de_la_frontera
+			jerez_de_los_caballeros  lagos                    lamego                   leiria                   lisbon                   llerena
+			macedo                   meda                     medina_sidonia           merida                   mertola                  mirandela
+			moncorvo                 monesterio               montalegre               montemor                 mora_portugal            moura
+			niebla                   odemira                  ourique                  pinhel                   ponte_sor                portalegre
+			portel                   porto                    proenca_nova             puebla_de_guzman         sabugal                  salvaterra
+			sanlucar                 sanlucar_la_mayor        santarem                 seia                     serpa                    setubal
+			sevilla                  silves                   sines                    tarifa                   tavira                   tomar
+			torres_novas             torres_vedras            trancoso                 valenca                  valencia_de_alcantara    viana_do_castelo
+			vila_real                vila_vicosa              villanueva_del_fresno    viseu                    zafra
+		}
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			portuguese
+		}
+		tolerated_cultures = {
+			castilian
+		}
+		discovered_regions = {
+			iberia_region
+		}
+	}
+
+	SIC = {
+		culture = sicilian
+		religion = catholic
+		country_rank = rank_empire
+		own_control_core = {
+			argyrokastro   avlonya        ballsh         bivona         brindisi       butrint
+			caltagirone    caltanisetta   castrovillari  catania        catanzaro      cefalu
+			cephalonia     corfu          corleone       cosenza        cotrone        francavilla
+			gallipoliita   gerace         girgenti       lecce          leukas         malta
+			mazara         messina        mistretta      modica         monteleone     muravera
+			nicastro       nicosiasic     noto           palermo        palmi          paola
+			parga          patti          piazza         reggiocal      rossano        salemi
+			scalea         sciacca        sidi_fredj     syracuse       taranto        termini
+			terranovasic   tortoli        trapani        zakynthos
+		}
+		capital = palermo
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			sicilian
+		}
+		discovered_regions = {
+			balkan_region
+			italy_region
+			maghreb_region
+		}
+	}
 }
 }

@@ -19,3 +19,33 @@ HOND = {
 	color = rgb { 152 53 182 }
 	color2 = rgb { 68 24 82 }
 }
+
+BENN = {
+	color = rgb { 182 171 53 }
+	color2 = rgb { 68 24 82 }
+}
+
+CONG = {
+	color = rgb { 152 53 182 }
+	color2 = rgb { 68 24 82 }
+}
+
+FANG = {
+	color = rgb { 158 122 168 }
+	color2 = rgb { 68 24 82 }
+}
+
+FEZZ = {
+	color = rgb { 5 7 77 }
+	color2 = rgb { 68 24 82 }
+}
+
+LYB = {
+	color = rgb { 31 143 158 }
+	color2 = rgb { 68 24 82 }
+}
+
+BQS = {
+	color = rgb { 212 167 2 }
+	color2 = rgb { 68 24 82 }
+}
