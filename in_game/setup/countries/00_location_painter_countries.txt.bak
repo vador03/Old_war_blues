@@ -49,3 +49,8 @@ BQS = {
 	color = rgb { 212 167 2 }
 	color2 = rgb { 68 24 82 }
 }
+
+LOM = {
+	color = rgb { 203 31 255 }
+	color2 = rgb { 68 24 82 }
+}

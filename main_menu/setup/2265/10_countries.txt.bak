@@ -398,5 +398,28 @@ countries = {
 			maghreb_region
 		}
 	}
+
+	LOM = {
+		culture = lombard
+		religion = catholic
+		country_rank = rank_duchy
+		own_control_core = {
+			asola          bergamo        breno          brescia        casalmaggiore  clusone
+			cortenuova     cremona        goito          lecco          lodi           mantova
+			milano         monza          nozza          palazzolo      pavia          salo_ita
+			soncino        treviglio      zogno
+		}
+		capital = cremona
+		include = "catholic_monarchy"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			lombard
+		}
+		discovered_regions = {
+			italy_region
+		}
+	}
 }
 }

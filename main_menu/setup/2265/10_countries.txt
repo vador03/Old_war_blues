@@ -421,5 +421,65 @@ countries = {
 			italy_region
 		}
 	}
+
+	BYZ = {
+		culture = greek_culture
+		religion = orthodox
+		country_rank = rank_county
+		own_control_core = {
+			adranos         ahtopol         akcasehir       akyazi          atpazari        ayvacik
+			bandirma        bayramic        biga            bilecik         bukelon         burgas
+			bursa           can             canakkale       catalca         constantinople  corlu
+			demotica        edirne          edremit         elhovo          enez            eregli
+			eynegol         gallipoli       gonen           goynuk          hayrabolu       imbros
+			izmit           iznik           kavala          kesan           kirklareli      kiyikoy
+			komotini        lapseki         lemnos          luleburgaz      malgara         manyas
+			mihalic         mitilene        molyvos         ormenio         perperek        rodoscuk
+			rusokastro      silivri         silli           smolyan         sogut           sozopol
+			thasos          traianopolis    uskudar         ustra           vize            xanthia
+		}
+		capital = constantinople
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			greek_culture
+		}
+		tolerated_cultures = {
+			bulgarian
+		}
+		discovered_regions = {
+			anatolia_region
+			balkan_region
+		}
+	}
+
+	SPA = {
+		culture = greek_culture
+		religion = orthodox
+		country_rank = rank_empire
+		own_control_core = {
+			amorgos        andravida      andritsaina    argos          astros         balat
+			bodrum         candia         chalandritsa   chania         chios          cine
+			corinth        damala         elounda        ermioni        gergeri        gokabat
+			hagios_pavlos  ikaria         kalamata       kalavryta      karpathos      karytaina
+			kos            kyparissia     kythira        kythnos        leuktron       marmaris
+			milas          milos          modon          monemvasia     mugla          mykonos
+			mystras        nafplio        naxos          oitylo         patras         pontikokastro
+			rethymno       rodos          samos          siteia         tripolitsa     veligosti
+			viannos        vostitsa       xylokastro
+		}
+		capital = mystras
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			greek_culture
+		}
+		discovered_regions = {
+			anatolia_region
+			balkan_region
+		}
+	}
 }
 }

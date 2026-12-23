@@ -54,3 +54,8 @@ LOM = {
 	color = rgb { 203 31 255 }
 	color2 = rgb { 68 24 82 }
 }
+
+SPA = {
+	color = rgb { 105 9 134 }
+	color2 = rgb { 68 24 82 }
+}
