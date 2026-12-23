@@ -67,5 +67,70 @@ countries = {
 			alaska_region
 		}
 	}
+
+	BRI = {
+		culture = gallo
+		religion = catholic
+		country_rank = rank_county
+		own_control_core = {
+			beauvoir         blain            brest            carhaix          chateaulin       chatelaudren
+			guerande         hennebont        josselin         le_faou          machecoul        monfort_sur_meu
+			nantes           ploermel         quimper          quimperle        redon            rohan
+			saint_brieuc     saint_malo       st_pol_de_leon   treguier         vannes
+		}
+		capital = nantes
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			gallo
+		}
+		discovered_regions = {
+			france_region
+		}
+	}
+
+	COR = {
+		culture = corsican
+		religion = catholic
+		country_rank = rank_county
+		own_control_core = {
+			ajaccio    aleria     bastia     bonifacio  calvi      corte
+			sartene    vico
+		}
+		capital = ajaccio
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			corsican
+		}
+		discovered_regions = {
+			italy_region
+		}
+	}
+
+	HOND = {
+		culture = castilian
+		religion = catholic
+		country_rank = rank_duchy
+		own_control_core = {
+			chinda           choluteca        comayagua        cururu           danli            maniani
+			nacaome          naco             olanchito        ollalko          panamahkas       papayeca
+			sico             talanga          tecohtzincalpan  tencoa           texiguat         ticamaya
+			xoxonal          yoro
+		}
+		capital = tecohtzincalpan
+		include = "mesoamerican"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			castilian
+		}
+		discovered_regions = {
+			central_america_region
+		}
+	}
 }
 }

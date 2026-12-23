@@ -132,5 +132,142 @@ countries = {
 			central_america_region
 		}
 	}
+
+	BENN = {
+		culture = libyan_arabic_culture
+		religion = sunni
+		country_rank = rank_county
+		own_control_core = {
+			ajdabiya    al_bayda    al_khuimat  barca       benghazi    derna
+			el_agheila  mechili     msus        qaminis     suluntah    tmimi
+		}
+		capital = benghazi
+		include = "subsaharan_muslim_monarchy"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			libyan_arabic_culture
+		}
+		discovered_regions = {
+			egypt_region
+		}
+	}
+
+	CONG = {
+		culture = ambundu
+		religion = catholic
+		country_rank = rank_county
+		own_control_core = {
+			aco              ambaca           amboim           ayo              bondo            cahenda
+			calumbo          demba            dondo            gunza_anbamba    icalo            kabafa
+			katobe_a_mubebe  kulembe          kuneni           labolo           libolo           luanda
+			lucala           malanji          matamba          mbangala         mbondo           mussende
+			muxima           muxima_ayo       nanboa_angonga   ndalatando       ndembo           ngololo
+			pove             pungo_ndongo     quibala          tamba            tende
+		}
+		capital = dondo
+		include = "expl_central_africa"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			ambundu
+			ovimbundu
+		}
+		discovered_regions = {
+			kongo_region
+		}
+	}
+
+	FANG = {
+		culture = gyele_culture
+		religion = catholic
+		country_rank = rank_county
+		own_control_core = {
+			ambam         boowe         ebibeyin      evinayong     mongomo       ogoowe_kongo
+			oyem
+		}
+		capital = mongomo
+		include = "expl_central_africa"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			gyele_culture
+		}
+		discovered_regions = {
+			central_africa_region
+		}
+	}
+
+	FEZZ = {
+		culture = libyan_arabic_culture
+		religion = sunni
+		country_rank = rank_county
+		own_control_core = {
+			al_jawf    awjila     brak       djanet     ghat       in_amenas
+			maradah    murzuk     qatrun     sabha      tazirbu    ubari
+			zawila
+		}
+		capital = sabha
+		include = "subsaharan_advanced_muslim_tribe"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			libyan_arabic_culture
+		}
+		discovered_regions = {
+			maghreb_region
+			sahel_region
+		}
+	}
+
+	LYB = {
+		culture = libyan_arabic_culture
+		religion = sunni
+		country_rank = rank_kingdom
+		own_control_core = {
+			ajim        al_kadwa    al_khums    bani_walid  chenini     douz
+			gabes       gafsa       ghadames    ghariyan    jadu        kebili
+			madas       madjul      matmata     medenine    misratah    mizda
+			nalut       nefta       ras_lanuf   sinawin     sirte       sokna
+			tarhuna     tataouine   tawurgha    tozeur      tripoli     yafran
+			zarzis      zawiya      zella       zintan      zliten      zuwarah
+		}
+		capital = tripoli
+		include = "subsaharan_monarchy"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			libyan_arabic_culture
+		}
+		discovered_regions = {
+			maghreb_region
+		}
+	}
+
+	TUN = {
+		culture = tunisian
+		religion = sunni
+		country_rank = rank_county
+		own_control_core = {
+			beja_TUN       bizerte        el_fahs        hammamet       jama_TUN       kelibia
+			mateur         medjez_el_bab  nabeul         sbikha         sejnane        souk_el_arba
+			tabarka        tebourba       tunis          zaghouan
+		}
+		capital = tunis
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			tunisian
+		}
+		discovered_regions = {
+			maghreb_region
+		}
+	}
 }
 }
