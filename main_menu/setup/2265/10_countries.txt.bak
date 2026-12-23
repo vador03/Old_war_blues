@@ -1,5 +1,71 @@
 # Old War Blues - neutralisation du contenu historique.
 current_age = age_1_traditions
 countries = {
-    countries = {}
+    countries = {
+
+	BGC = {
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+		country_rank = rank_county
+		own_control_core = {
+			aklaviq       blackwater    colville      deline        ehdacho       good_hope
+			inuviq        mackenzie     mahony        norman_wells  tirato        tsiigehtchik
+			tugacho       tuktoyukiuq   tulita        tuyetah
+		}
+		capital = tulita
+		include = "Chinese_red_army"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			OWB_Chinese_Red_Army
+		}
+		discovered_regions = {
+			alaska_region
+		}
+	}
+
+	HEN = {
+		culture = Enclave_culture
+		religion = lutheran
+		country_rank = rank_county
+		own_control_core = {
+			hilo      ka_u      kaua_i    kohala    kona      lahaina
+			maui      moloka_i  o_ahu
+		}
+		capital = o_ahu
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			Enclave_culture
+		}
+		discovered_regions = {
+			polynesia_region
+		}
+	}
+
+	SCOM = {
+		culture = OWB_Chinese_Red_Army
+		religion = OWB_Maoism
+		country_rank = rank_county
+		own_control_core = {
+			edaula            fort_simpson      game_ti           hottah_ti         jean_marie_river  kakisa
+			kamut             kogluktok         kwita_tla         nahanni           qurliqtuq         sahoyue
+			tidee             tucho             turili            wecho             wekwee_ti         wha_ti
+			wrigley
+		}
+		capital = game_ti
+		include = "chinese_red_army"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			OWB_Chinese_Red_Army
+		}
+		discovered_regions = {
+			alaska_region
+		}
+	}
+}
 }

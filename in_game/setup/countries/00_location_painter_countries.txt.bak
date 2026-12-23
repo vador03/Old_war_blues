@@ -4,3 +4,13 @@ HEN = {
 	color = rgb { 152 53 182 }
 	color2 = rgb { 68 24 82 }
 }
+
+BGC = {
+	color = rgb { 62 4 16 }
+	color2 = rgb { 152 42 42 }
+}
+
+SCOM = {
+	color = rgb { 113 51 75 }
+	color2 = rgb { 68 24 82 }
+}

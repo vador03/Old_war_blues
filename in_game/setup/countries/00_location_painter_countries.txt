@@ -14,3 +14,8 @@ SCOM = {
 	color = rgb { 113 51 75 }
 	color2 = rgb { 68 24 82 }
 }
+
+HOND = {
+	color = rgb { 152 53 182 }
+	color2 = rgb { 68 24 82 }
+}
